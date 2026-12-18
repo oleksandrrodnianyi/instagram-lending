@@ -15,7 +15,7 @@ export function renderPage({ t, css, locale, url, alternates, languages, privacy
     [11, C.gone, [['anya.k', '15/30'], ['photo_lev', '8/30'], ['marta.sun', '16/30']]],
     [4, C.core, [['dasha.r', '3/30'], ['ivan_pro', '2/30'], ['kate.m', '2/30']]],
     [34, C.core, [['oleg.v', '4/30'], ['nika_art', '3/30'], ['sam.b', '2/30']]]];
-  const cards = mockData.map((m, i) => `<div class="c" style="--k:${m[1]}"><div class="n">${m[0]}</div><div class="t">${t.mock.cards[i]}</div><div class="u">${m[2].map(u => `@${u[0]} <em>${u[1]}</em>`).join('<br>')}</div></div>`).join('');
+  const cards = mockData.map((m, i) => `<div class="c" style="--k:${m[1]}"><div class="n">${m[0]}</div><div class="t">${t.mock.cards[i]}</div><div class="u">${m[2].map(u => `<bdi dir="ltr">@${u[0]}</bdi> <em>${u[1]}</em>`).join('<br>')}</div></div>`).join('');
 
   const insColors = [C.gone, C.gone, C.core, C.new, C.sleep, C.core];
   const ins = t.insights.items.map((x, i) => `<div class="ic" style="--k:${insColors[i]}"><span class="sw"></span><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
@@ -85,7 +85,7 @@ ${css}
   <div class="in">
     <a class="logo" href="#top" aria-label="${attr(t.ui.toTop)}">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
-      <span>Likes Scanner <span style="font-weight:500;color:var(--mute)">for Instagram</span></span>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
     </a>
     <div class="links">
       <a href="#insights">${t.nav.features}</a>
@@ -119,7 +119,7 @@ ${css}
       <div class="bar"><i></i><i></i><i></i><span>${t.mock.bar}</span></div>
       <div class="ab">
         <div class="tabs">${t.mock.tabs.map(x => `<b>${x}</b>`).join('')}</div>
-        <div class="ah"><strong>${t.mock.title}</strong><span class="small">${t.mock.meta}</span></div>
+        <div class="ah"><strong>${t.mock.title.replace(/@[\w.]+/g, m => `<bdi dir="ltr">${m}</bdi>`)}</strong><span class="small">${t.mock.meta}</span></div>
         <div class="seg">${seg}</div>
         <div class="cards">${cards}</div>
         <p class="small mocknote">${t.mock.note}</p>

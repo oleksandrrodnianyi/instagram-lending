@@ -190,3 +190,5 @@ footer .langs a:hover{color:var(--ink)}
 [dir=rtl] #faq summary{padding:20px 0 20px 36px}
 [dir=rtl] #faq summary::after{right:auto;left:4px}
 [dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}

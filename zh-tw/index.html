@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — 看看誰才是真正按讚的人</title>
+<meta name="description" content="分析 Instagram 貼文按讚的 Chrome 擴充功能，找出你的核心粉絲、不再按讚的人、回流的人和新粉絲。資料只保存在你的瀏覽器中。">
+<link rel="canonical" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="tr" href="https://likesscanner.com/tr">
+<link rel="alternate" hreflang="uk" href="https://likesscanner.com/uk">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="ar" href="https://likesscanner.com/ar">
+<link rel="alternate" hreflang="hi" href="https://likesscanner.com/hi">
+<link rel="alternate" hreflang="id" href="https://likesscanner.com/id">
+<link rel="alternate" hreflang="ms" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="vi" href="https://likesscanner.com/vi">
+<link rel="alternate" hreflang="th" href="https://likesscanner.com/th">
+<link rel="alternate" hreflang="ja" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="ko" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="zh-Hant" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — 看看誰才是真正按讚的人">
+<meta property="og:description" content="分析 Instagram 貼文按讚的 Chrome 擴充功能，找出你的核心粉絲、不再按讚的人、回流的人和新粉絲。資料只保存在你的瀏覽器中。">
+<meta property="og:url" content="https://likesscanner.com/zh-tw">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"分析 Instagram 貼文按讚的 Chrome 擴充功能，找出你的核心粉絲、不再按讚的人、回流的人和新粉絲。資料只保存在你的瀏覽器中。","url":"https://likesscanner.com/zh-tw","inLanguage":"zh-Hant","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"對我的帳號安全嗎？","acceptedAnswer":{"@type":"Answer","text":"擴充功能發出的請求，與你開啟個人檔案和「按讚」視窗時網站發出的請求相同，且之間會暫停。不過任何自動收集都可能違反 Instagram 的使用條款，所以請不要太頻繁地掃描。若被 Instagram 限制，掃描器會自動停止 6–24 小時。"}},{"@type":"Question","name":"需要輸入帳號和密碼嗎？","acceptedAnswer":{"@type":"Answer","text":"不需要。只要在同一個 Chrome 中登入 Instagram 即可。擴充功能永遠看不到你的密碼。"}},{"@type":"Question","name":"為什麼有些貼文的按讚者不完整？","acceptedAnswer":{"@type":"Answer","text":"對於別人的貼文，網頁版 Instagram 只會回傳約 100 個名字。其餘的無論在網站上或透過擴充功能都無法取得。這類貼文會被標示，以其為依據的結論會標為「可能」。"}},{"@type":"Question","name":"影片和 Reels 也會計算嗎？","acceptedAnswer":{"@type":"Answer","text":"目前還不會：只掃描照片和照片輪播。影片和 Reels 會被略過。"}},{"@type":"Question","name":"關閉 Chrome 時自動掃描還會運作嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。自動掃描在 Chrome 開啟時每 30 分鐘檢查一次排程，每次在會自動關閉的背景分頁中掃描一個個人檔案。"}},{"@type":"Question","name":"更新時資料會不見嗎？","acceptedAnswer":{"@type":"Answer","text":"把新版本安裝到相同資料夾，並在擴充功能頁面按下 ⟳。更新前可以在「設定」→「儲存空間」下載完整的 JSON 備份。"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — 回到頂端">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">功能</a>
+      <a href="#screens">畫面</a>
+      <a href="#privacy">隱私</a>
+      <a href="#plans">價格</a>
+      <a href="#faq">常見問題</a>
+      <details class="lang">
+        <summary aria-label="語言"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>ZH</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/th" hreflang="th" lang="th">ไทย</a></li><li><a href="/ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">安裝</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Chrome 擴充功能 · 版本 3.2</span>
+      <h1>找出誰才是真正替你的 Instagram 貼文按讚的人</h1>
+      <p class="lead">Likes Scanner for Instagram 會收集你貼文的按讚，告訴你誰是核心粉絲、誰正在疏遠、誰已經離開、誰是剛加入的新朋友。每次重新掃描，都能看到有哪些改變。</p>
+      <div class="row">
+        <a class="btn b1" href="#install">加到 Chrome</a>
+        <a class="btn b2" href="#how">運作方式</a>
+      </div>
+      <ul class="ticks"><li>資料只存在你的瀏覽器</li><li>免註冊、免密碼</li><li>匯出 CSV、JSON 和報告</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="擴充功能的總覽畫面">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · 總覽</span></div>
+      <div class="ab">
+        <div class="tabs"><b>總覽</b><b>人物</b><b>流失</b><b>貼文</b><b>報告</b></div>
+        <div class="ah"><strong>總覽 <bdi dir="ltr">@studio.mila</bdi></strong><span class="small">30 則貼文 · 174 人</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="核心 21"><span class="w">核心&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="活躍 65"><span class="w">活躍&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="新加入 15">15</div><div style="flex:24;background:var(--sleep)" title="沉寂 41"><span class="w">沉寂&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="流失 32"><span class="w">流失&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">按讚變少</div><div class="u"><bdi dir="ltr">@anya.k</bdi> <em>15/30</em><br><bdi dir="ltr">@photo_lev</bdi> <em>8/30</em><br><bdi dir="ltr">@marta.sun</bdi> <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">新的活躍粉絲</div><div class="u"><bdi dir="ltr">@dasha.r</bdi> <em>3/30</em><br><bdi dir="ltr">@ivan_pro</bdi> <em>2/30</em><br><bdi dir="ltr">@kate.m</bdi> <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">暫停後回流</div><div class="u"><bdi dir="ltr">@oleg.v</bdi> <em>4/30</em><br><bdi dir="ltr">@nika_art</bdi> <em>3/30</em><br><bdi dir="ltr">@sam.b</bdi> <em>2/30</em></div></div></div>
+        <p class="small mocknote">以示範資料呈現的範例畫面。</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>不只是按讚表格，而是關於粉絲的清楚答案</h2>
+      <p class="lead">總覽畫面直接回答那些平常得手動滑名單才能找到答案的問題。</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>按讚變少</h3><p>在最近 10 則貼文中的按讚比例，比之前下降了 30 個百分點以上。</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>不再按讚</h3><p>曾替至少 2 則貼文按讚，但最近連續 3 則以上都沒按。門檻可設為 3、5 或 10。</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>新的活躍粉絲</h3><p>在你最近 5 則貼文中第一次按讚，而且已經按了兩次。</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>回流</h3><p>中斷 3 則以上貼文後再次按讚。</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>你有追蹤，對方卻不按讚</h3><p>你追蹤的帳號中，在你最近 10 則貼文一次都沒按讚的人。</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>核心粉絲</h3><p>互動分數 60 以上的人：每則貼文都穩定支持你的人。</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>看看裡面長什麼樣子</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="上一個畫面">←</button><button class="btn b2" id="next" type="button" aria-label="下一個畫面">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="擴充功能螢幕截圖"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="「總覽」畫面"><figcaption><b>總覽</b> — 粉絲分群與主要結論</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="「人物卡片」畫面"><figcaption><b>人物卡片</b> — 按讚紀錄、分數、標籤和備註</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="「流失」畫面"><figcaption><b>流失</b> — 誰不再按讚、從哪則貼文開始</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="「貼文」畫面"><figcaption><b>貼文</b> — 最佳星期、時段和格式</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="「報告」畫面"><figcaption><b>報告</b> — HTML 報告、PDF 和 CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">以示範資料呈現的螢幕截圖。</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>每個人都會得到 0 到 100 的分數和所屬分群</h2>
+      <p class="lead" style="margin:18px 0 28px">互動分數同時考量近期活動與完整歷史，所以偶然按一次讚不會變成「核心」，錯過一則貼文也不會被歸為流失。</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>核心</b><span>分數 60 以上</span></div><div class="sr" style="--k:var(--warm)"><b>活躍</b><span>其他仍在活躍的人</span></div><div class="sr" style="--k:var(--new)"><b>新加入</b><span>在最近 5 則貼文中第一次按讚</span></div><div class="sr" style="--k:var(--sleep)"><b>沉寂</b><span>最近連續 5 則以上貼文沒有按讚</span></div><div class="sr" style="--k:var(--gone)"><b>流失</b><span>連續 10 則以上沒按讚，但之前曾替至少 2 則貼文按讚</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">分數如何計算</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>最近 10 則貼文的按讚比例</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>全部期間的按讚比例</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>最後一次按讚有多近</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">如果連續錯過 10 則貼文，「近期」部分會歸零。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>三個步驟看見粉絲的第一張全貌</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>在 Chrome 登入 Instagram</h3><p>擴充功能在你平常的登入狀態中運作，發出的請求與網站本身相同，完全不需要你的帳號或密碼。</p></div><div class="st"><span class="k">2</span><h3>貼上個人檔案連結</h3><p>選擇要檢查最近幾則貼文。50 則貼文約需 2–3 分鐘，請求之間會暫停。</p></div><div class="st"><span class="k">3</span><h3>重複掃描並比較</h3><p>快速掃描只載入新內容。自動掃描在 Chrome 開啟時，最多每 12 小時更新一次個人檔案。</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>經營粉絲所需的一切</h2></div>
+    <div class="feat"><div><b>人物卡片</b><p>幾則貼文中按了幾則讚、第一次與最後一次按讚、連續未按讚次數、趨勢、縮圖、標籤和備註。</p></div><div><b>流失</b><p>誰不再按讚、哪則貼文之後離開的人最多，以及誰回來了。</p></div><div><b>貼文分析</b><p>最佳星期、時段和格式，帶來新粉絲的貼文，以及主要由核心粉絲按讚的貼文。</p></div><div><b>掃描之間的變化</b><p>「@nickname 按讚 +1」、新貼文與無法顯示的貼文、按讚與留言數的變化。</p></div><div><b>自動掃描與續傳</b><p>個人檔案會自動更新。若 Instagram 因限制中斷掃描，剩下的部分會在 2、4、8、16 小時後補齊。</p></div><div><b>通知</b><p>「連續 3 則沒按讚」、「回流了」、「N 位新的活躍粉絲」會顯示在動態中，也會以 Chrome 系統通知提醒。</p></div><div><b>比較個人檔案</b><p>一組個人檔案的摘要，以及兩個帳號之間的粉絲重疊。</p></div><div><b>報告與匯出</b><p>7 天、30 天或全部期間的 HTML 圖表報告，可列印為 PDF,人物與貼文表格可匯出 CSV。</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>你的 Instagram 資料留在你手上</h2>
+    <p class="lead" style="margin-top:16px">這個擴充功能沒有自己的伺服器。收集到的所有資料都存在瀏覽器的 IndexedDB 中，你隨時可以一鍵匯出或刪除。詳細內容請見<a href="/privacy">隱私權政策</a>。</p>
+    <div class="pv"><div><b>不上雲端</b><p>沒有帳號、沒有分析工具，也不會把收集到的資料提供給第三方。Pro 只會向 Polar 驗證授權金鑰。</p></div><div><b>不需要密碼</b><p>使用這個 Chrome 中已登入的 Instagram 工作階段。</p></div><div><b>完整匯出</b><p>把所有個人檔案和設定備份成一個 JSON 檔。</p></div><div><b>溫和的節奏</b><p>請求之間暫停 1.5–3.5 秒；若被 Instagram 限制，掃描器會自動暫停 6–24 小時。</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>坦白說明看得到與看不到的部分</h2>
+      <p class="lead" style="margin-top:18px">對於別人的貼文，網頁版 Instagram 即使按讚的人更多，也只會顯示約 100 人。按讚總數本身則是準確的。因此每個結論都附有可信度狀態，而在不完整名單中沒出現的人，絕不會被算成「沒按讚」。</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>確定</b> — 完整的按讚名單，且追蹤檢查已完成。</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>可能</b> — 部分名單因 Instagram 的限制而不完整，或此人在最近幾次檢查中未出現。</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>未檢查</b> — 還沒有資料，因此不做結論。</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>免費開始，一次購買解鎖全部功能</h2>
+      <p class="lead">不用訂閱：Pro 只需付款一次，永久屬於你。</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">用自己的個人檔案試用</p>
+        <ul><li>1 個個人檔案</li><li>最近 20 則貼文</li><li>每則貼文最多 50 位按讚者</li><li>粉絲與追蹤中最多 100 人</li><li>所有畫面與結論</li></ul>
+        <a class="btn b2" href="#install">免費安裝</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">新年優惠 −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>一次付清</span></p>
+        <p class="lim">永久完整功能</p>
+        <ul><li>個人檔案、貼文與掃描次數不限</li><li>Instagram 提供的所有按讚者與粉絲</li><li>自動掃描、續傳與通知</li><li>評分、流失與貼文分析</li><li>比較個人檔案與群組</li><li>報告、CSV 與 JSON、備註與標籤</li><li>未來所有更新</li></ul>
+        <a class="btn b1" href="#install">以 $9.99 取得 Pro</a>
+      </div>
+    </div>
+    <p class="note"><b>Polar 付款將與 Chrome 線上應用程式商店上架同步開放。</b>付款後你會收到授權金鑰，輸入到擴充功能即可。在 Free 版收集的資料會全部保留，只是限制會解除。</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>一分鐘完成安裝</h2>
+      <p class="lead" style="margin-top:18px">目前擴充功能以壓縮檔發布，需在開發人員模式下安裝。更新時請選擇與先前相同的資料夾並按下 ⟳,已儲存的個人檔案就會全部保留。</p>
+    </div>
+    <ol class="inst"><li><div><b>解壓縮 ZIP 檔</b><p>放到一個不會刪除的固定資料夾。</p></div></li><li><div><b>開啟擴充功能頁面</b><p>輸入 <code>chrome://extensions</code>,並開啟右上角的「開發人員模式」。</p></div></li><li><div><b>載入未封裝的擴充功能</b><p>選擇包含 <code>manifest.json</code> 的資料夾。</p></div></li><li><div><b>點擊擴充功能圖示</b><p>掃描器頁面會開啟。貼上個人檔案連結並按下「掃描」。</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>常見問題</h2></div>
+    <div><details><summary>對我的帳號安全嗎？</summary><p>擴充功能發出的請求，與你開啟個人檔案和「按讚」視窗時網站發出的請求相同，且之間會暫停。不過任何自動收集都可能違反 Instagram 的使用條款，所以請不要太頻繁地掃描。若被 Instagram 限制，掃描器會自動停止 6–24 小時。</p></details><details><summary>需要輸入帳號和密碼嗎？</summary><p>不需要。只要在同一個 Chrome 中登入 Instagram 即可。擴充功能永遠看不到你的密碼。</p></details><details><summary>為什麼有些貼文的按讚者不完整？</summary><p>對於別人的貼文，網頁版 Instagram 只會回傳約 100 個名字。其餘的無論在網站上或透過擴充功能都無法取得。這類貼文會被標示，以其為依據的結論會標為「可能」。</p></details><details><summary>影片和 Reels 也會計算嗎？</summary><p>目前還不會：只掃描照片和照片輪播。影片和 Reels 會被略過。</p></details><details><summary>關閉 Chrome 時自動掃描還會運作嗎？</summary><p>不會。自動掃描在 Chrome 開啟時每 30 分鐘檢查一次排程，每次在會自動關閉的背景分頁中掃描一個個人檔案。</p></details><details><summary>更新時資料會不見嗎？</summary><p>把新版本安裝到相同資料夾，並在擴充功能頁面按下 ⟳。更新前可以在「設定」→「儲存空間」下載完整的 JSON 備份。</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>用全新角度認識你的粉絲</h2>
+      <p>第一次掃描只要幾分鐘，從第二次開始，你就能看到誰來了、誰走了。</p>
+    </div>
+    <a class="btn" href="#install">加到 Chrome</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> 是獨立工具，與 Instagram、Meta Platforms 或 Google 無關，也未獲其認可或贊助。Instagram 是 Meta Platforms, Inc. 的商標。</p>
+    <p><a href="/privacy">隱私權政策</a></p>
+    <p>自動收集資料可能違反 Instagram 的使用條款。請用於你自己的個人檔案，並避免過於頻繁地掃描。</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>
