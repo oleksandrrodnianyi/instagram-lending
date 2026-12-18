@@ -1,0 +1,157 @@
+{
+  "langName": "Tiếng Việt",
+  "meta": {
+    "title": "Likes Scanner for Instagram — xem ai thật sự thích bài đăng của bạn",
+    "description": "Tiện ích Chrome phân tích lượt thích trên bài đăng Instagram của bạn và cho thấy khán giả cốt lõi, ai đã ngừng thích, ai quay lại và người hâm mộ mới. Dữ liệu ở lại trong trình duyệt của bạn.",
+    "ogLocale": "vi_VN"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — lên đầu trang", "language": "Ngôn ngữ", "skip": "Chuyển đến nội dung" },
+  "nav": { "features": "Tính năng", "screens": "Màn hình", "privacy": "Quyền riêng tư", "plans": "Bảng giá", "faq": "Hỏi đáp", "install": "Cài đặt" },
+  "hero": {
+    "pill": "Tiện ích Chrome · phiên bản 3.2",
+    "h1": "Tìm hiểu ai thật sự thích bài đăng Instagram của bạn",
+    "lead": "Likes Scanner for Instagram thu thập lượt thích trên các bài đăng của bạn và cho thấy ai là khán giả cốt lõi, ai đang nguội dần, ai đã rời đi và ai vừa mới đến. Mỗi lần quét mới đều cho thấy điều gì đã thay đổi.",
+    "cta1": "Thêm vào Chrome",
+    "cta2": "Cách hoạt động",
+    "ticks": ["Dữ liệu chỉ nằm trong trình duyệt của bạn", "Không cần đăng ký hay mật khẩu", "Xuất ra CSV, JSON và báo cáo"]
+  },
+  "mock": {
+    "aria": "Màn hình Tổng quan trong tiện ích",
+    "bar": "Likes Scanner · Tổng quan",
+    "tabs": ["Tổng quan", "Mọi người", "Rời bỏ", "Bài đăng", "Báo cáo"],
+    "title": "Tổng quan @studio.mila",
+    "meta": "30 bài đăng · 174 người",
+    "note": "Màn hình mẫu với dữ liệu minh họa.",
+    "segs": ["cốt lõi", "tích cực", "mới", "ngủ đông", "rời đi"],
+    "cards": ["Thích ít hơn", "Fan tích cực mới", "Quay lại sau thời gian vắng"]
+  },
+  "insights": {
+    "h2": "Không phải bảng lượt thích, mà là câu trả lời rõ ràng về khán giả",
+    "lead": "Màn hình Tổng quan trả lời ngay những câu hỏi mà thường bạn phải tự cuộn danh sách để tìm.",
+    "items": [
+      ["Thích ít hơn", "Tỷ lệ thích của họ trên 10 bài gần nhất giảm từ 30 điểm phần trăm trở lên so với trước."],
+      ["Đã ngừng thích", "Đã thích ít nhất 2 bài nhưng bỏ qua 3 bài gần nhất trở lên liên tiếp. Ngưỡng có thể là 3, 5 hoặc 10."],
+      ["Fan tích cực mới", "Lần đầu thích trong 5 bài gần nhất của bạn và đã thích hai lần."],
+      ["Đã quay lại", "Thích trở lại sau khi vắng từ 3 bài trở lên."],
+      ["Bạn theo dõi họ, họ không thích", "Những tài khoản bạn theo dõi mà không thích bài nào trong 10 bài gần nhất."],
+      ["Khán giả cốt lõi", "Những người có điểm tương tác từ 60 trở lên: những người đều đặn ủng hộ mọi bài đăng."]
+    ]
+  },
+  "screens": {
+    "h2": "Bên trong trông như thế này",
+    "prev": "Màn hình trước",
+    "next": "Màn hình tiếp theo",
+    "galAria": "Ảnh chụp màn hình tiện ích",
+    "note": "Ảnh chụp với dữ liệu minh họa.",
+    "alt": "Màn hình “{name}”",
+    "shots": [
+      ["Tổng quan", "phân khúc và các kết luận chính về khán giả"],
+      ["Thẻ người dùng", "lịch sử thích, điểm, thẻ và ghi chú"],
+      ["Rời bỏ", "ai đã ngừng thích và từ bài nào"],
+      ["Bài đăng", "ngày, giờ và định dạng tốt nhất"],
+      ["Báo cáo", "báo cáo HTML, PDF và CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Mỗi người nhận điểm từ 0 đến 100 và một phân khúc",
+    "lead": "Điểm tương tác tính cả hoạt động gần đây lẫn toàn bộ lịch sử, nên một lượt thích ngẫu nhiên không biến ai thành “cốt lõi”, và một bài bị bỏ lỡ không xếp ai vào nhóm rời đi.",
+    "items": [
+      ["Cốt lõi", "điểm từ 60 trở lên"],
+      ["Tích cực", "những người hoạt động còn lại"],
+      ["Mới", "lượt thích đầu tiên trong 5 bài gần nhất"],
+      ["Ngủ đông", "5 bài gần nhất trở lên liên tiếp không thích"],
+      ["Rời đi", "từ 10 bài trở lên liên tiếp, dù trước đây đã thích ít nhất 2 bài"]
+    ],
+    "scoreLabel": "Cách tính điểm",
+    "bars": ["Tỷ lệ thích trên 10 bài gần nhất", "Tỷ lệ thích trong toàn bộ thời gian", "Mức độ gần đây của lượt thích cuối"],
+    "scoreNote": "Phần “gần đây” về 0 nếu người đó đã bỏ qua 10 bài liên tiếp."
+  },
+  "how": {
+    "h2": "Ba bước để có bức tranh đầu tiên về khán giả",
+    "steps": [
+      ["Đăng nhập Instagram trên Chrome", "Tiện ích hoạt động trong phiên thông thường của bạn và gửi đúng những yêu cầu mà chính trang web gửi. Nó không bao giờ cần tên đăng nhập hay mật khẩu của bạn."],
+      ["Dán liên kết hồ sơ", "Chọn số bài gần nhất cần kiểm tra. 50 bài mất khoảng 2–3 phút, có nghỉ giữa các yêu cầu."],
+      ["Lặp lại và so sánh", "Quét nhanh chỉ tải phần mới. Quét tự động cập nhật một hồ sơ tối đa 12 giờ một lần khi Chrome đang mở."]
+    ]
+  },
+  "features": {
+    "h2": "Mọi thứ bạn cần để làm việc với khán giả",
+    "items": [
+      ["Thẻ người dùng", "Đã thích bao nhiêu bài trên tổng số, lượt thích đầu và cuối, chuỗi bỏ lỡ, xu hướng, ảnh thu nhỏ, thẻ và ghi chú."],
+      ["Rời bỏ", "Ai đã ngừng thích, sau bài nào nhiều người rời đi nhất và ai đã quay lại."],
+      ["Phân tích bài đăng", "Ngày, giờ và định dạng tốt nhất, bài đăng thu hút người mới và bài chủ yếu được khán giả cốt lõi thích."],
+      ["Thay đổi giữa các lần quét", "“+1 lượt thích từ @nickname”, bài mới và bài không còn khả dụng, thay đổi về lượt thích và bình luận."],
+      ["Quét tự động và tiếp tục", "Hồ sơ tự cập nhật. Nếu Instagram ngắt lượt quét vì giới hạn, phần còn lại sẽ được tải sau 2, 4, 8 và 16 giờ."],
+      ["Thông báo", "“Bỏ qua 3 bài liên tiếp”, “đã quay lại”, “N người tích cực mới” trong bảng tin và dưới dạng thông báo hệ thống của Chrome."],
+      ["So sánh hồ sơ", "Tóm tắt cho một nhóm hồ sơ và phần khán giả trùng nhau giữa hai tài khoản."],
+      ["Báo cáo và xuất dữ liệu", "Báo cáo HTML cho 7 ngày, 30 ngày hoặc toàn bộ thời gian kèm biểu đồ, in ra PDF, bảng người và bài đăng ở dạng CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Dữ liệu Instagram của bạn ở lại với bạn",
+    "lead": "Tiện ích không có máy chủ riêng. Mọi thứ nó thu thập được lưu trong IndexedDB của trình duyệt, và bạn có thể xuất hoặc xóa chỉ bằng một cú nhấp bất cứ lúc nào. Chi tiết trong <a href=\"{privacyUrl}\">chính sách quyền riêng tư</a>.",
+    "items": [
+      ["Không đám mây", "Không tài khoản, không phân tích, không chia sẻ dữ liệu thu thập với bên thứ ba. Với Pro, chỉ khóa giấy phép được kiểm tra trên Polar."],
+      ["Không mật khẩu", "Dùng phiên Instagram đã mở sẵn trong Chrome này."],
+      ["Xuất đầy đủ", "Sao lưu toàn bộ hồ sơ và cài đặt vào một tệp JSON duy nhất."],
+      ["Nhịp độ cẩn thận", "Nghỉ 1,5–3,5 giây giữa các yêu cầu; nếu Instagram giới hạn, công cụ tự tạm dừng 6–24 giờ."]
+    ]
+  },
+  "honest": {
+    "h2": "Minh bạch về những gì thấy được và không thấy được",
+    "lead": "Với bài đăng của người khác, Instagram trên web chỉ hiển thị khoảng 100 người đã thích, kể cả khi có nhiều hơn. Còn số lượt thích thì chính xác. Vì vậy mỗi kết luận đều có mức độ tin cậy, và việc ai đó vắng mặt trong một danh sách chưa đầy đủ không bao giờ bị tính là “không thích”.",
+    "items": [
+      ["chắc chắn", "danh sách thích đầy đủ và đã kiểm tra xong người theo dõi."],
+      ["có thể", "một số danh sách chưa đầy đủ do giới hạn của Instagram, hoặc người đó không xuất hiện trong các lần kiểm tra gần đây."],
+      ["chưa kiểm tra", "chưa có dữ liệu nên không đưa ra kết luận."]
+    ]
+  },
+  "plans": {
+    "h2": "Bắt đầu miễn phí, mở khóa mọi thứ với một lần mua",
+    "lead": "Không đăng ký định kỳ: Pro chỉ trả một lần và là của bạn mãi mãi.",
+    "free": {
+      "lim": "Để thử trên hồ sơ của chính bạn",
+      "items": ["1 hồ sơ", "20 bài đăng gần nhất", "Tối đa 50 lượt thích mỗi bài", "Tối đa 100 người theo dõi và đang theo dõi", "Tất cả màn hình và kết luận"],
+      "btn": "Cài đặt miễn phí"
+    },
+    "pro": {
+      "tag": "Ưu đãi năm mới −67%",
+      "once": "thanh toán một lần",
+      "lim": "Toàn quyền truy cập vĩnh viễn",
+      "items": ["Không giới hạn hồ sơ, bài đăng và lượt quét", "Mọi lượt thích và người theo dõi mà Instagram trả về", "Quét tự động, tiếp tục và thông báo", "Chấm điểm, rời bỏ và phân tích bài đăng", "So sánh hồ sơ và nhóm", "Báo cáo, CSV và JSON, ghi chú và thẻ", "Mọi bản cập nhật trong tương lai"],
+      "btn": "Mua Pro với giá $9.99"
+    },
+    "note": "<b>Thanh toán qua Polar sẽ mở cùng lúc với bản phát hành trên Chrome Web Store.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
+  },
+  "install": {
+    "h2": "Cài đặt trong một phút",
+    "lead": "Hiện tại tiện ích được phát hành dưới dạng tệp nén và cài ở chế độ nhà phát triển. Khi cập nhật, hãy chọn đúng thư mục như trước và nhấn ⟳ để giữ nguyên mọi hồ sơ đã lưu.",
+    "steps": [
+      ["Giải nén tệp ZIP", "Vào một thư mục cố định mà bạn sẽ không xóa."],
+      ["Mở trang tiện ích", "Gõ <code>chrome://extensions</code> và bật “Chế độ dành cho nhà phát triển” ở góc trên bên phải."],
+      ["Tải tiện ích đã giải nén", "Chọn thư mục chứa <code>manifest.json</code>."],
+      ["Nhấp vào biểu tượng tiện ích", "Trang công cụ quét sẽ mở. Dán liên kết hồ sơ và nhấn “Quét”."]
+    ]
+  },
+  "faq": {
+    "h2": "Câu hỏi thường gặp",
+    "items": [
+      ["Có an toàn cho tài khoản của tôi không?", "Tiện ích gửi đúng những yêu cầu mà trang web gửi khi bạn mở một hồ sơ và cửa sổ “Lượt thích”, có nghỉ giữa các yêu cầu. Tuy vậy, mọi hình thức thu thập tự động đều có thể vi phạm điều khoản của Instagram, vì thế đừng quét quá thường xuyên. Nếu Instagram giới hạn, công cụ tự dừng 6–24 giờ."],
+      ["Tôi có cần nhập tên đăng nhập và mật khẩu không?", "Không. Bạn chỉ cần đăng nhập Instagram trong cùng trình duyệt Chrome. Tiện ích không bao giờ thấy mật khẩu của bạn."],
+      ["Vì sao một số bài không hiện đủ người thích?", "Với bài của người khác, Instagram trên web chỉ trả về khoảng 100 tên. Phần còn lại không thể lấy được, cả trên trang web lẫn qua tiện ích. Những bài như vậy được đánh dấu, và kết luận dựa trên chúng mang trạng thái “có thể”."],
+      ["Video và Reels có được tính không?", "Chưa: chỉ quét ảnh và băng chuyền ảnh. Video và Reels được bỏ qua."],
+      ["Quét tự động có chạy khi đóng Chrome không?", "Không. Quét tự động kiểm tra lịch mỗi 30 phút khi Chrome đang mở và mỗi lần quét một hồ sơ trong một tab nền tự đóng lại."],
+      ["Tôi có mất dữ liệu khi cập nhật không?", "Hãy cài phiên bản mới vào cùng thư mục và nhấn ⟳ trên trang tiện ích. Trước khi cập nhật, bạn có thể tải bản sao lưu JSON đầy đủ trong “Cài đặt” → “Bộ nhớ”."]
+    ]
+  },
+  "cta": {
+    "h2": "Nhìn khán giả của bạn theo cách mới",
+    "p": "Lần quét đầu chỉ mất vài phút, và từ lần thứ hai bạn sẽ thấy ai đang đến và ai đang rời đi.",
+    "btn": "Thêm vào Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> là công cụ độc lập. Công cụ không liên kết, không được chứng thực hay tài trợ bởi Instagram, Meta Platforms hoặc Google. Instagram là nhãn hiệu của Meta Platforms, Inc.",
+    "privacyLink": "Chính sách quyền riêng tư",
+    "tos": "Việc thu thập dữ liệu tự động có thể vi phạm điều khoản của Instagram. Hãy dùng cho hồ sơ của chính bạn và đừng quét quá thường xuyên."
+  }
+}

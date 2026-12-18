@@ -1,0 +1,157 @@
+{
+  "langName": "Bahasa Melayu",
+  "meta": {
+    "title": "Likes Scanner for Instagram — lihat siapa yang benar-benar suka hantaran anda",
+    "description": "Sambungan Chrome yang menganalisis suka pada hantaran Instagram anda dan menunjukkan khalayak teras, siapa berhenti menyukai, siapa kembali dan peminat baharu. Data kekal dalam pelayar anda.",
+    "ogLocale": "ms_MY"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — ke atas", "language": "Bahasa", "skip": "Langkau ke kandungan" },
+  "nav": { "features": "Ciri", "screens": "Paparan", "privacy": "Privasi", "plans": "Harga", "faq": "Soalan", "install": "Pasang" },
+  "hero": {
+    "pill": "Sambungan Chrome · versi 3.2",
+    "h1": "Ketahui siapa yang benar-benar menyukai hantaran Instagram anda",
+    "lead": "Likes Scanner for Instagram mengumpul suka pada hantaran anda dan menunjukkan siapa khalayak teras anda, siapa yang semakin dingin, siapa yang sudah pergi dan siapa yang baru tiba. Setiap imbasan baharu menunjukkan apa yang berubah.",
+    "cta1": "Tambah ke Chrome",
+    "cta2": "Cara ia berfungsi",
+    "ticks": ["Data kekal dalam pelayar anda", "Tanpa pendaftaran, tanpa kata laluan", "Eksport ke CSV, JSON dan laporan"]
+  },
+  "mock": {
+    "aria": "Paparan Gambaran keseluruhan dalam sambungan",
+    "bar": "Likes Scanner · Gambaran keseluruhan",
+    "tabs": ["Gambaran", "Orang", "Keciciran", "Hantaran", "Laporan"],
+    "title": "Gambaran @studio.mila",
+    "meta": "30 hantaran · 174 orang",
+    "note": "Contoh paparan dengan data demo.",
+    "segs": ["teras", "aktif", "baharu", "pasif", "pergi"],
+    "cards": ["Kurang menyukai", "Peminat aktif baharu", "Kembali selepas berehat"]
+  },
+  "insights": {
+    "h2": "Bukan jadual suka, tetapi jawapan jelas tentang khalayak anda",
+    "lead": "Paparan Gambaran keseluruhan terus menjawab soalan yang biasanya memerlukan anda menatal senarai secara manual.",
+    "items": [
+      ["Kurang menyukai", "Bahagian suka mereka pada 10 hantaran terakhir turun 30 mata peratusan atau lebih berbanding sebelumnya."],
+      ["Berhenti menyukai", "Pernah menyukai sekurang-kurangnya 2 hantaran, tetapi terlepas 3 hantaran terakhir atau lebih berturut-turut. Ambang boleh ditetapkan 3, 5 atau 10."],
+      ["Peminat aktif baharu", "Pertama kali menyukai salah satu daripada 5 hantaran terakhir anda dan sudah menyukai dua kali."],
+      ["Kembali", "Menyukai semula selepas berehat selama 3 hantaran atau lebih."],
+      ["Anda mengikuti, mereka tidak menyukai", "Akaun yang anda ikuti tanpa satu suka pun pada 10 hantaran terakhir anda."],
+      ["Khalayak teras", "Orang dengan skor penglibatan 60 ke atas: mereka yang konsisten menyokong setiap hantaran."]
+    ]
+  },
+  "screens": {
+    "h2": "Beginilah rupanya di dalam",
+    "prev": "Paparan sebelumnya",
+    "next": "Paparan seterusnya",
+    "galAria": "Tangkapan skrin sambungan",
+    "note": "Tangkapan skrin dengan data demo.",
+    "alt": "Paparan “{name}”",
+    "shots": [
+      ["Gambaran", "segmen dan rumusan utama tentang khalayak"],
+      ["Kad individu", "sejarah suka, skor, tag dan nota"],
+      ["Keciciran", "siapa berhenti menyukai dan sejak hantaran mana"],
+      ["Hantaran", "hari, masa dan format terbaik"],
+      ["Laporan", "laporan HTML, PDF dan CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Setiap orang mendapat skor 0 hingga 100 dan segmen tersendiri",
+    "lead": "Skor penglibatan mengambil kira aktiviti terkini dan seluruh sejarah, jadi satu suka secara rawak tidak menjadikan seseorang “teras”, dan satu hantaran yang terlepas tidak menjadikannya “pergi”.",
+    "items": [
+      ["Teras", "skor 60 ke atas"],
+      ["Aktif", "semua yang aktif selebihnya"],
+      ["Baharu", "suka pertama dalam 5 hantaran terakhir"],
+      ["Pasif", "5 hantaran terkini atau lebih berturut-turut tanpa suka"],
+      ["Pergi", "10 atau lebih berturut-turut, walaupun sebelum ini menyukai sekurang-kurangnya 2 hantaran"]
+    ],
+    "scoreLabel": "Cara skor dikira",
+    "bars": ["Bahagian suka pada 10 hantaran terakhir", "Bahagian suka sepanjang masa", "Betapa baharunya suka terakhir"],
+    "scoreNote": "Komponen kebaharuan menjadi sifar jika seseorang terlepas 10 hantaran berturut-turut."
+  },
+  "how": {
+    "h2": "Tiga langkah ke gambaran pertama khalayak anda",
+    "steps": [
+      ["Log masuk ke Instagram dalam Chrome", "Sambungan berfungsi dalam sesi biasa anda dan menghantar permintaan yang sama seperti laman web itu sendiri. Ia tidak pernah memerlukan nama pengguna atau kata laluan anda."],
+      ["Tampal pautan profil", "Pilih berapa banyak hantaran terkini untuk disemak. 50 hantaran mengambil masa kira-kira 2–3 minit, dengan jeda antara permintaan."],
+      ["Ulang dan bandingkan", "Imbasan pantas hanya memuatkan yang baharu. Imbasan automatik mengemas kini profil paling kerap sekali setiap 12 jam selagi Chrome dibuka."]
+    ]
+  },
+  "features": {
+    "h2": "Semua yang anda perlukan untuk bekerja dengan khalayak",
+    "items": [
+      ["Kad individu", "Berapa hantaran disukai daripada berapa, suka pertama dan terakhir, siri terlepas, trend, imej kecil, tag dan nota."],
+      ["Keciciran", "Siapa berhenti menyukai, selepas hantaran mana paling ramai pergi dan siapa yang kembali."],
+      ["Analitik hantaran", "Hari, masa dan format terbaik, hantaran yang membawa orang baharu dan hantaran yang kebanyakannya disukai khalayak teras."],
+      ["Perubahan antara imbasan", "“+1 suka daripada @nickname”, hantaran baharu dan tidak tersedia, perubahan suka dan komen."],
+      ["Imbasan automatik dan sambung semula", "Profil dikemas kini sendiri. Jika Instagram menghentikan imbasan kerana had, bakinya dimuatkan selepas 2, 4, 8 dan 16 jam."],
+      ["Pemberitahuan", "“Tidak menyukai 3 hantaran berturut-turut”, “kembali”, “N aktif baharu” dalam suapan dan sebagai pemberitahuan sistem Chrome."],
+      ["Bandingkan profil", "Ringkasan bagi sekumpulan profil dan pertindihan khalayak antara dua akaun."],
+      ["Laporan dan eksport", "Laporan HTML untuk 7 hari, 30 hari atau sepanjang masa dengan carta, cetak ke PDF, jadual orang dan hantaran dalam CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Data Instagram anda kekal bersama anda",
+    "lead": "Sambungan ini tiada pelayan sendiri. Semua yang dikumpulnya disimpan dalam IndexedDB pelayar anda, dan anda boleh mengeksport atau memadamnya dengan satu klik pada bila-bila masa. Butiran dalam <a href=\"{privacyUrl}\">dasar privasi</a>.",
+    "items": [
+      ["Tanpa awan", "Tiada akaun, tiada analitik, tiada perkongsian data yang dikumpul dengan pihak ketiga. Untuk Pro, hanya kunci lesen disemak di Polar."],
+      ["Tanpa kata laluan", "Menggunakan sesi Instagram yang sudah dibuka dalam Chrome ini."],
+      ["Eksport penuh", "Sandaran semua profil dan tetapan dalam satu fail JSON."],
+      ["Rentak berhati-hati", "Jeda 1.5–3.5 saat antara permintaan; jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam."]
+    ]
+  },
+  "honest": {
+    "h2": "Jujur tentang apa yang boleh dan tidak boleh dilihat",
+    "lead": "Bagi hantaran orang lain, Instagram di web hanya menunjukkan kira-kira 100 orang yang menyukai, walaupun jumlahnya lebih. Kiraan suka itu sendiri tepat. Sebab itu setiap rumusan mempunyai status kebolehpercayaan, dan seseorang yang tiada dalam senarai tidak lengkap tidak pernah dikira sebagai “tidak menyukai”.",
+    "items": [
+      ["pasti", "senarai suka lengkap dan semakan pengikut selesai."],
+      ["mungkin", "sesetengah senarai tidak lengkap kerana had Instagram, atau orang itu tiada dalam semakan terkini."],
+      ["belum disemak", "belum ada data, jadi tiada rumusan dibuat."]
+    ]
+  },
+  "plans": {
+    "h2": "Mula secara percuma, buka semuanya dengan satu pembelian",
+    "lead": "Tanpa langganan: Pro dibayar sekali dan menjadi milik anda selama-lamanya.",
+    "free": {
+      "lim": "Untuk mencuba pada profil anda sendiri",
+      "items": ["1 profil", "20 hantaran terkini", "Sehingga 50 suka setiap hantaran", "Sehingga 100 pengikut dan yang diikuti", "Semua paparan dan rumusan"],
+      "btn": "Pasang secara percuma"
+    },
+    "pro": {
+      "tag": "Diskaun Tahun Baharu −67%",
+      "once": "bayaran sekali",
+      "lim": "Akses penuh selama-lamanya",
+      "items": ["Profil, hantaran dan imbasan tanpa had", "Semua suka dan pengikut yang dipulangkan Instagram", "Imbasan automatik, sambung semula dan pemberitahuan", "Skor, keciciran dan analitik hantaran", "Bandingkan profil dan kumpulan", "Laporan, CSV dan JSON, nota dan tag", "Semua kemas kini akan datang"],
+      "btn": "Dapatkan Pro dengan $9.99"
+    },
+    "note": "<b>Pembayaran melalui Polar dibuka serentak dengan pelancaran di Chrome Web Store.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."
+  },
+  "install": {
+    "h2": "Siap dipasang dalam seminit",
+    "lead": "Buat masa ini sambungan diedarkan sebagai arkib dan dipasang dalam mod pembangun. Semasa mengemas kini, pilih folder yang sama seperti sebelum ini dan tekan ⟳ supaya semua profil yang disimpan kekal.",
+    "steps": [
+      ["Nyahzip arkib ZIP", "Ke dalam mana-mana folder kekal yang tidak akan anda padam."],
+      ["Buka halaman sambungan", "Taip <code>chrome://extensions</code> dan hidupkan “Mod pembangun” di bahagian atas kanan."],
+      ["Muatkan sambungan yang dinyahpek", "Pilih folder yang mengandungi <code>manifest.json</code>."],
+      ["Klik ikon sambungan", "Halaman pengimbas akan dibuka. Tampal pautan profil dan tekan “Imbas”."]
+    ]
+  },
+  "faq": {
+    "h2": "Soalan lazim",
+    "items": [
+      ["Adakah ia selamat untuk akaun saya?", "Sambungan menghantar permintaan yang sama seperti laman web apabila anda membuka profil dan tetingkap “Suka”, dengan jeda di antaranya. Namun, sebarang pengumpulan data automatik mungkin bercanggah dengan terma Instagram, jadi jangan imbas terlalu kerap. Jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam."],
+      ["Perlukah saya memasukkan nama pengguna dan kata laluan?", "Tidak. Anda hanya perlu log masuk ke Instagram dalam Chrome yang sama. Sambungan tidak pernah melihat kata laluan anda."],
+      ["Mengapa sesetengah hantaran tidak menunjukkan semua yang menyukai?", "Bagi hantaran orang lain, Instagram di web hanya memulangkan kira-kira 100 nama. Selebihnya tidak boleh diperoleh, sama ada di laman web atau melalui sambungan. Hantaran sebegini ditanda, dan rumusan daripadanya mendapat status “mungkin”."],
+      ["Adakah video dan Reels dikira?", "Belum lagi: foto dan karusel foto diimbas. Video dan Reels dilangkau."],
+      ["Adakah imbasan automatik berfungsi apabila Chrome ditutup?", "Tidak. Imbasan automatik menyemak jadual setiap 30 minit selagi Chrome dibuka dan mengimbas satu profil setiap kali dalam tab latar yang tertutup sendiri."],
+      ["Adakah data saya hilang semasa kemas kini?", "Pasang versi baharu dalam folder yang sama dan tekan ⟳ pada halaman sambungan. Sebelum mengemas kini, anda boleh memuat turun sandaran JSON penuh di “Tetapan” → “Storan”."]
+    ]
+  },
+  "cta": {
+    "h2": "Lihat khalayak anda dengan pandangan baharu",
+    "p": "Imbasan pertama mengambil masa beberapa minit, dan mulai imbasan kedua anda akan nampak siapa yang datang dan siapa yang pergi.",
+    "btn": "Tambah ke Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> ialah alat bebas. Ia tidak bergabung dengan, disokong atau ditaja oleh Instagram, Meta Platforms atau Google. Instagram ialah tanda dagangan Meta Platforms, Inc.",
+    "privacyLink": "Dasar privasi",
+    "tos": "Pengumpulan data automatik mungkin bercanggah dengan terma Instagram. Gunakannya untuk profil anda sendiri dan jangan imbas terlalu kerap."
+  }
+}
