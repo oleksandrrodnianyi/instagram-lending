@@ -1,0 +1,157 @@
+{
+  "langName": "Português",
+  "meta": {
+    "title": "Likes Scanner for Instagram — veja quem curte de verdade",
+    "description": "Extensão do Chrome que analisa as curtidas dos seus posts no Instagram e mostra seu público fiel, quem parou de curtir, quem voltou e os novos fãs. Os dados ficam no seu navegador.",
+    "ogLocale": "pt_BR"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — voltar ao topo", "language": "Idioma", "skip": "Ir para o conteúdo" },
+  "nav": { "features": "Recursos", "screens": "Telas", "privacy": "Privacidade", "plans": "Preços", "faq": "Dúvidas", "install": "Instalar" },
+  "hero": {
+    "pill": "Extensão do Chrome · versão 3.2",
+    "h1": "Descubra quem curte de verdade seus posts no Instagram",
+    "lead": "O Likes Scanner for Instagram reúne as curtidas dos seus posts e mostra quem é o seu público fiel, quem está esfriando, quem foi embora e quem acabou de chegar. Cada nova varredura mostra o que mudou.",
+    "cta1": "Adicionar ao Chrome",
+    "cta2": "Como funciona",
+    "ticks": ["Os dados ficam no seu navegador", "Sem cadastro e sem senhas", "Exporte para CSV, JSON e relatórios"]
+  },
+  "mock": {
+    "aria": "Tela Visão geral da extensão",
+    "bar": "Likes Scanner · Visão geral",
+    "tabs": ["Visão geral", "Pessoas", "Perdas", "Posts", "Relatórios"],
+    "title": "Visão geral @studio.mila",
+    "meta": "30 posts · 174 pessoas",
+    "note": "Tela de exemplo com dados de demonstração.",
+    "segs": ["fiéis", "ativos", "novos", "inativos", "perdidos"],
+    "cards": ["Curtindo menos", "Novos fãs ativos", "Voltaram após uma pausa"]
+  },
+  "insights": {
+    "h2": "Não é uma planilha de curtidas, são respostas claras sobre seu público",
+    "lead": "A tela Visão geral responde às perguntas que normalmente fazem você percorrer listas na mão.",
+    "items": [
+      ["Curtindo menos", "A porcentagem de curtidas nos últimos 10 posts caiu 30 pontos percentuais ou mais em relação a antes."],
+      ["Pararam de curtir", "Curtiram pelo menos 2 posts, mas pularam os 3 últimos ou mais seguidos. O limite pode ser 3, 5 ou 10."],
+      ["Novos fãs ativos", "Curtiram pela primeira vez nos seus últimos 5 posts e já curtiram duas vezes."],
+      ["Voltaram", "Voltaram a curtir depois de uma pausa de 3 posts ou mais."],
+      ["Você segue, mas eles não curtem", "Contas que você segue e que não curtiram nenhum dos seus últimos 10 posts."],
+      ["Público fiel", "Pessoas com pontuação de engajamento 60 ou mais: as que apoiam cada post sem falhar."]
+    ]
+  },
+  "screens": {
+    "h2": "Veja como é por dentro",
+    "prev": "Tela anterior",
+    "next": "Próxima tela",
+    "galAria": "Capturas de tela da extensão",
+    "note": "Capturas com dados de demonstração.",
+    "alt": "Tela “{name}”",
+    "shots": [
+      ["Visão geral", "segmentos e principais conclusões sobre o público"],
+      ["Ficha da pessoa", "histórico de curtidas, pontuação, tags e nota"],
+      ["Perdas", "quem parou de curtir e a partir de qual post"],
+      ["Posts", "melhor dia, horário e formato"],
+      ["Relatórios", "relatório HTML, PDF e CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Cada pessoa recebe uma pontuação de 0 a 100 e um segmento",
+    "lead": "A pontuação considera tanto a atividade recente quanto todo o histórico, então uma curtida aleatória não torna ninguém “fiel”, e um post sem curtida não marca a pessoa como perdida.",
+    "items": [
+      ["Fiéis", "pontuação de 60 ou mais"],
+      ["Ativos", "os demais que estão ativos"],
+      ["Novos", "primeira curtida nos últimos 5 posts"],
+      ["Inativos", "5 ou mais posts recentes seguidos sem curtida"],
+      ["Perdidos", "10 ou mais seguidos, embora antes tenham curtido pelo menos 2 posts"]
+    ],
+    "scoreLabel": "Como a pontuação é calculada",
+    "bars": ["Porcentagem de curtidas nos últimos 10 posts", "Porcentagem de curtidas em todo o histórico", "Quão recente é a última curtida"],
+    "scoreNote": "A parte de recência zera se a pessoa pulou 10 posts seguidos."
+  },
+  "how": {
+    "h2": "Três passos até o primeiro retrato do seu público",
+    "steps": [
+      ["Entre no Instagram pelo Chrome", "A extensão funciona dentro da sua sessão normal e faz as mesmas requisições que o próprio site. Ela nunca precisa do seu login ou senha."],
+      ["Cole o link de um perfil", "Escolha quantos posts recentes analisar. 50 posts levam cerca de 2–3 minutos, com pausas entre as requisições."],
+      ["Repita e compare", "A varredura rápida carrega só o que é novo. A varredura automática atualiza um perfil no máximo a cada 12 horas enquanto o Chrome está aberto."]
+    ]
+  },
+  "features": {
+    "h2": "Tudo o que você precisa para trabalhar com seu público",
+    "items": [
+      ["Ficha da pessoa", "Quantos posts curtiu e de quantos, primeira e última curtida, sequência sem curtir, tendência, miniaturas, tags e uma nota."],
+      ["Perdas", "Quem parou de curtir, depois de qual post mais gente saiu e quem voltou."],
+      ["Análise de posts", "Melhor dia, horário e formato, posts que trouxeram gente nova e posts curtidos principalmente pelo público fiel."],
+      ["Mudanças entre varreduras", "“+1 curtida de @nickname”, posts novos e indisponíveis, mudanças em curtidas e comentários."],
+      ["Varredura automática e retomada", "Os perfis se atualizam sozinhos. Se o Instagram interromper uma varredura por limite, o restante é carregado após 2, 4, 8 e 16 horas."],
+      ["Notificações", "“Não curtiu 3 posts seguidos”, “voltou”, “N novos ativos” no feed e como notificações do Chrome."],
+      ["Comparação de perfis", "Resumo de um grupo de perfis e sobreposição de público entre duas contas."],
+      ["Relatórios e exportação", "Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF e tabelas de pessoas e posts em CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Seus dados do Instagram ficam com você",
+    "lead": "A extensão não tem servidor próprio. Tudo o que ela coleta fica no IndexedDB do seu navegador, e você pode exportar ou apagar tudo com um clique a qualquer momento. Detalhes na <a href=\"{privacyUrl}\">política de privacidade</a>.",
+    "items": [
+      ["Sem nuvem", "Sem contas, sem analytics e sem compartilhar os dados coletados com terceiros. No Pro, só a chave de licença é verificada na Polar."],
+      ["Sem senha", "Usa a sessão do Instagram que já está aberta neste Chrome."],
+      ["Exportação completa", "Backup de todos os perfis e configurações em um único arquivo JSON."],
+      ["Ritmo cuidadoso", "Pausas de 1,5–3,5 s entre requisições; se o Instagram limitar, a ferramenta pausa sozinha por 6–24 horas."]
+    ]
+  },
+  "honest": {
+    "h2": "Transparência sobre o que dá e o que não dá para ver",
+    "lead": "Em posts de outras pessoas, o Instagram na web mostra cerca de 100 pessoas que curtiram, mesmo quando há mais. O contador de curtidas é exato. Por isso cada conclusão tem um nível de confiabilidade, e alguém ausente de uma lista incompleta nunca é contado como “não curtiu”.",
+    "items": [
+      ["confirmado", "lista completa de curtidas e verificações de seguidores concluídas."],
+      ["provável", "algumas listas estão incompletas por causa do limite do Instagram, ou a pessoa não apareceu nas últimas verificações."],
+      ["não verificado", "ainda não há dados, então nenhuma conclusão é tirada."]
+    ]
+  },
+  "plans": {
+    "h2": "Comece grátis e libere tudo com uma única compra",
+    "lead": "Sem assinatura: o Pro é pago uma vez e fica com você para sempre.",
+    "free": {
+      "lim": "Para testar no seu próprio perfil",
+      "items": ["1 perfil", "Os 20 posts mais recentes", "Até 50 curtidas por post", "Até 100 seguidores e seguindo", "Todas as telas e conclusões"],
+      "btn": "Instalar grátis"
+    },
+    "pro": {
+      "tag": "Promoção de Ano-Novo −67%",
+      "once": "pagamento único",
+      "lim": "Acesso completo para sempre",
+      "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, CSV e JSON, notas e tags", "Todas as atualizações futuras"],
+      "btn": "Garantir o Pro por $9.99"
+    },
+    "note": "<b>O pagamento via Polar será liberado junto com o lançamento na Chrome Web Store.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
+  },
+  "install": {
+    "h2": "Instale em um minuto",
+    "lead": "Por enquanto a extensão é distribuída como arquivo compactado e instalada no modo de desenvolvedor. Ao atualizar, escolha a mesma pasta de antes e clique em ⟳ para manter todos os perfis salvos.",
+    "steps": [
+      ["Descompacte o arquivo ZIP", "Em qualquer pasta permanente que você não vá apagar."],
+      ["Abra a página de extensões", "Digite <code>chrome://extensions</code> e ative o “Modo do desenvolvedor” no canto superior direito."],
+      ["Carregue a extensão descompactada", "Selecione a pasta que contém <code>manifest.json</code>."],
+      ["Clique no ícone da extensão", "A página do scanner abre. Cole o link de um perfil e clique em “Analisar”."]
+    ]
+  },
+  "faq": {
+    "h2": "Perguntas frequentes",
+    "items": [
+      ["É seguro para a minha conta?", "A extensão faz as mesmas requisições que o site faz quando você abre um perfil e a janela de “Curtidas”, com pausas entre elas. Ainda assim, qualquer coleta automática pode contrariar os termos do Instagram, então não faça varreduras com frequência demais. Se o Instagram limitar, a ferramenta para sozinha por 6–24 horas."],
+      ["Preciso informar login e senha?", "Não. Basta estar conectado ao Instagram no mesmo Chrome. A extensão nunca vê a sua senha."],
+      ["Por que faltam curtidas em alguns posts?", "Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”."],
+      ["Vídeos e Reels entram na análise?", "Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados."],
+      ["A varredura automática funciona com o Chrome fechado?", "Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha."],
+      ["Vou perder dados ao atualizar?", "Instale a nova versão na mesma pasta e clique em ⟳ na página de extensões. Antes de atualizar, você pode baixar um backup completo em JSON em “Configurações” → “Armazenamento”."]
+    ]
+  },
+  "cta": {
+    "h2": "Veja seu público com outros olhos",
+    "p": "A primeira varredura leva alguns minutos, e a partir da segunda você já vê quem está chegando e quem está indo embora.",
+    "btn": "Adicionar ao Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> é uma ferramenta independente. Não é afiliada, endossada nem patrocinada pelo Instagram, pela Meta Platforms ou pelo Google. Instagram é uma marca registrada da Meta Platforms, Inc.",
+    "privacyLink": "Política de privacidade",
+    "tos": "A coleta automática de dados pode contrariar os termos do Instagram. Use em seus próprios perfis e não faça varreduras com frequência demais."
+  }
+}

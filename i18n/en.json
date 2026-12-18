@@ -1,0 +1,168 @@
+{
+  "langName": "English",
+  "meta": {
+    "title": "Likes Scanner for Instagram — see who really likes your posts",
+    "description": "Chrome extension that scans likes on your Instagram posts and shows your core audience, who stopped liking, who came back and new fans. Data stays in your browser.",
+    "ogLocale": "en_US"
+  },
+  "ui": {
+    "toTop": "Likes Scanner for Instagram — back to top",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "features": "Features",
+    "screens": "Screens",
+    "privacy": "Privacy",
+    "plans": "Pricing",
+    "faq": "FAQ",
+    "install": "Install"
+  },
+  "hero": {
+    "pill": "Chrome extension · version 3.2",
+    "h1": "Find out who really likes your Instagram posts",
+    "lead": "Likes Scanner for Instagram collects the likes on your Instagram posts and shows who your core audience is, who is cooling off, who has left and who just arrived. Every new scan shows what changed.",
+    "cta1": "Add to Chrome",
+    "cta2": "How it works",
+    "ticks": ["Data stays in your browser", "No sign-up, no passwords", "Export to CSV, JSON and reports"]
+  },
+  "mock": {
+    "aria": "The Overview screen in the extension",
+    "bar": "Likes Scanner · Overview",
+    "tabs": ["Overview", "People", "Churn", "Posts", "Reports"],
+    "title": "Overview @studio.mila",
+    "meta": "30 posts · 174 people",
+    "note": "Example screen with demo data.",
+    "segs": ["core", "warm", "new", "dormant", "lost"],
+    "cards": ["Liking less", "New active fans", "Came back after a break"]
+  },
+  "insights": {
+    "h2": "Not a spreadsheet of likes, but clear answers about your audience",
+    "lead": "The Overview screen answers the questions people usually scroll through lists by hand to figure out.",
+    "items": [
+      ["Liking less", "Their share of likes on the last 10 posts dropped by 30 percentage points or more compared with before."],
+      ["Stopped liking", "Liked at least 2 posts but skipped the last 3 or more in a row. You can set the threshold to 3, 5 or 10."],
+      ["New active fans", "Liked for the first time within your last 5 posts and have already liked twice."],
+      ["Came back", "Liking again after a break of 3 or more posts."],
+      ["You follow them, they don't like", "Accounts you follow that haven't liked any of your last 10 posts."],
+      ["Core audience", "People with an engagement score of 60 or higher: the ones who reliably support every post."]
+    ]
+  },
+  "screens": {
+    "h2": "See what's inside",
+    "prev": "Previous screen",
+    "next": "Next screen",
+    "galAria": "Extension screenshots",
+    "note": "Screenshots with demo data.",
+    "alt": "The “{name}” screen",
+    "shots": [
+      ["Overview", "audience segments and key takeaways"],
+      ["Person card", "like history, score, tags and notes"],
+      ["Churn", "who stopped liking and after which post"],
+      ["Posts", "best day, time and format"],
+      ["Reports", "HTML report, PDF and CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Everyone gets a score from 0 to 100 and a segment",
+    "lead": "The engagement score weighs both recent activity and the whole history, so one random like doesn't make someone “core”, and one missed post doesn't mark them as lost.",
+    "items": [
+      ["Core", "score of 60 or higher"],
+      ["Warm", "everyone else who is active"],
+      ["New", "first like within the last 5 posts"],
+      ["Dormant", "5 or more recent posts in a row without a like"],
+      ["Lost", "10 or more in a row, despite having liked at least 2 posts before"]
+    ],
+    "scoreLabel": "How the score is calculated",
+    "bars": ["Share of likes on the last 10 posts", "Share of likes over all time", "How recent the last like is"],
+    "scoreNote": "Recency drops to zero if a person has missed 10 posts in a row."
+  },
+  "how": {
+    "h2": "Three steps to your first audience picture",
+    "steps": [
+      ["Log in to Instagram in Chrome", "The extension works inside your normal session and makes the same requests as the website itself. It never needs your login or password."],
+      ["Paste a profile link", "Choose how many recent posts to check. 50 posts take about 2–3 minutes, with pauses between requests."],
+      ["Scan again and compare", "A quick scan only loads what's new. Auto-scan refreshes a profile at most once every 12 hours while Chrome is open."]
+    ]
+  },
+  "features": {
+    "h2": "Everything you need to work with your audience",
+    "items": [
+      ["Person card", "How many posts they liked out of how many, first and last like, missed streak, trend, thumbnail strip, tags and a note."],
+      ["Churn", "Who stopped liking, after which post the most people left, and who came back."],
+      ["Post analytics", "Best day, time and format, posts that brought in new people, and posts liked mostly by your core."],
+      ["Changes between scans", "“+1 like from @nickname”, new and unavailable posts, changes in likes and comments."],
+      ["Auto-scan and resume", "Profiles update on their own. If Instagram cuts a scan short with a limit, the rest is loaded after 2, 4, 8 and 16 hours."],
+      ["Notifications", "“Skipped 3 posts in a row”, “came back”, “N new active fans” in the feed and as Chrome system notifications."],
+      ["Profile comparison", "Summary for a group of profiles and the audience overlap between two accounts."],
+      ["Reports and export", "HTML report for 7 days, 30 days or all time with charts, print to PDF, people and posts tables in CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Your Instagram data stays with you",
+    "lead": "The extension has no server of its own. Everything it collects is stored in your browser's IndexedDB, and you can export or delete it with one click at any time. Details are in the <a href=\"{privacyUrl}\">privacy policy</a>.",
+    "items": [
+      ["No cloud", "No accounts, no analytics, no sharing of collected data with third parties. For Pro, only the license key is checked with Polar."],
+      ["No password", "It uses the Instagram session that's already open in this Chrome."],
+      ["Full export", "Back up all profiles and settings into a single JSON file."],
+      ["Gentle pace", "1.5–3.5 s pauses between requests; if Instagram rate-limits you, the scanner pauses itself for 6–24 hours."]
+    ]
+  },
+  "honest": {
+    "h2": "Honest about what can and can't be seen",
+    "lead": "For other people's posts, Instagram on the web shows roughly 100 likers even when there are more. The like count itself is accurate. That's why every conclusion has a reliability status, and someone missing from an incomplete list is never counted as “didn't like”.",
+    "items": [
+      ["confirmed", "the full list of likers and completed follow checks."],
+      ["likely", "some lists are incomplete because of Instagram's limit, or the person was missing from recent checks."],
+      ["not checked", "no data yet, so no conclusion is drawn."]
+    ]
+  },
+  "plans": {
+    "h2": "Start free, unlock everything with one purchase",
+    "lead": "No subscription: Pro is paid once and stays with you forever.",
+    "free": {
+      "lim": "To try it on your own profile",
+      "items": ["1 profile", "20 most recent posts", "Up to 50 likers per post", "Up to 100 followers and followings", "All screens and insights"],
+      "btn": "Install for free"
+    },
+    "pro": {
+      "tag": "New Year sale −67%",
+      "once": "one-time payment",
+      "lim": "Full access forever",
+      "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, CSV and JSON, notes and tags", "All future updates"],
+      "btn": "Get Pro for $9.99"
+    },
+    "note": "<b>Payment via Polar opens together with the Chrome Web Store release.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying."
+  },
+  "install": {
+    "h2": "Install in a minute",
+    "lead": "For now the extension is distributed as an archive and installed in developer mode. When updating, choose the same folder as before and press ⟳ so that all saved profiles stay in place.",
+    "steps": [
+      ["Unzip the archive", "Into any permanent folder you won't delete."],
+      ["Open the extensions page", "Type <code>chrome://extensions</code> and turn on “Developer mode” in the top right corner."],
+      ["Load the unpacked extension", "Select the folder that contains <code>manifest.json</code>."],
+      ["Click the extension icon", "The scanner page opens. Paste a profile link and press “Scan”."]
+    ]
+  },
+  "faq": {
+    "h2": "Frequently asked questions",
+    "items": [
+      ["Is it safe for my account?", "The extension makes the same requests the website makes when you open a profile and the “Likes” window, and it pauses between them. Still, any automated collection may conflict with Instagram's terms, so don't scan too often. If Instagram limits you, the scanner stops on its own for 6–24 hours."],
+      ["Do I need to enter my login and password?", "No. You only need to be logged in to Instagram in the same Chrome. The extension never sees your password."],
+      ["Why are some likers missing on certain posts?", "For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status."],
+      ["Are videos and Reels included?", "Not yet: photos and photo carousels are scanned. Videos and Reels are skipped."],
+      ["Does auto-scan work when Chrome is closed?", "No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself."],
+      ["Will I lose data when updating?", "Install the new version into the same folder and press ⟳ on the extensions page. Before updating you can download a full JSON backup under “Settings” → “Storage”."]
+    ]
+  },
+  "cta": {
+    "h2": "See your audience in a new light",
+    "p": "The first scan takes a couple of minutes, and from the second one on you'll see who's arriving and who's leaving.",
+    "btn": "Add to Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> is an independent tool. It is not affiliated with, endorsed or sponsored by Instagram, Meta Platforms or Google. Instagram is a trademark of Meta Platforms, Inc.",
+    "privacyLink": "Privacy policy",
+    "tos": "Automated data collection may conflict with Instagram's terms. Use it for your own profiles and don't run scans too often."
+  }
+}

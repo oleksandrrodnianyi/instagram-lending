@@ -1,0 +1,157 @@
+{
+  "langName": "Italiano",
+  "meta": {
+    "title": "Likes Scanner for Instagram — chi mette davvero like ai tuoi post",
+    "description": "Estensione per Chrome che analizza i like dei tuoi post su Instagram e mostra il pubblico più fedele, chi ha smesso di mettere like, chi è tornato e i nuovi fan. I dati restano nel tuo browser.",
+    "ogLocale": "it_IT"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — torna su", "language": "Lingua", "skip": "Vai al contenuto" },
+  "nav": { "features": "Funzioni", "screens": "Schermate", "privacy": "Privacy", "plans": "Prezzi", "faq": "Domande", "install": "Installa" },
+  "hero": {
+    "pill": "Estensione per Chrome · versione 3.2",
+    "h1": "Scopri chi mette davvero like ai tuoi post su Instagram",
+    "lead": "Likes Scanner for Instagram raccoglie i like dei tuoi post e ti mostra chi è il tuo pubblico più fedele, chi si sta raffreddando, chi se n'è andato e chi è appena arrivato. Ogni nuova scansione mostra cosa è cambiato.",
+    "cta1": "Aggiungi a Chrome",
+    "cta2": "Come funziona",
+    "ticks": ["I dati restano nel tuo browser", "Senza registrazione né password", "Esportazione in CSV, JSON e report"]
+  },
+  "mock": {
+    "aria": "La schermata Panoramica dell'estensione",
+    "bar": "Likes Scanner · Panoramica",
+    "tabs": ["Panoramica", "Persone", "Abbandoni", "Post", "Report"],
+    "title": "Panoramica @studio.mila",
+    "meta": "30 post · 174 persone",
+    "note": "Schermata di esempio con dati dimostrativi.",
+    "segs": ["fedeli", "attivi", "nuovi", "dormienti", "persi"],
+    "cards": ["Mettono meno like", "Nuovi fan attivi", "Tornati dopo una pausa"]
+  },
+  "insights": {
+    "h2": "Non una tabella di like, ma risposte chiare sul tuo pubblico",
+    "lead": "La Panoramica risponde subito alle domande per cui di solito si scorrono le liste a mano.",
+    "items": [
+      ["Mettono meno like", "La loro quota di like sugli ultimi 10 post è calata di 30 punti percentuali o più rispetto a prima."],
+      ["Hanno smesso di mettere like", "Hanno messo like ad almeno 2 post, ma hanno saltato gli ultimi 3 o più di fila. La soglia può essere 3, 5 o 10."],
+      ["Nuovi fan attivi", "Hanno messo il primo like tra i tuoi ultimi 5 post e l'hanno già fatto due volte."],
+      ["Sono tornati", "Mettono di nuovo like dopo una pausa di 3 post o più."],
+      ["Li segui, ma non mettono like", "Account che segui senza nemmeno un like sui tuoi ultimi 10 post."],
+      ["Pubblico fedele", "Persone con un punteggio di coinvolgimento di 60 o più: quelle che sostengono ogni post con costanza."]
+    ]
+  },
+  "screens": {
+    "h2": "Ecco com'è dentro",
+    "prev": "Schermata precedente",
+    "next": "Schermata successiva",
+    "galAria": "Screenshot dell'estensione",
+    "note": "Screenshot con dati dimostrativi.",
+    "alt": "Schermata «{name}»",
+    "shots": [
+      ["Panoramica", "segmenti e principali conclusioni sul pubblico"],
+      ["Scheda persona", "storico dei like, punteggio, tag e nota"],
+      ["Abbandoni", "chi ha smesso di mettere like e da quale post"],
+      ["Post", "giorno, orario e formato migliori"],
+      ["Report", "report HTML, PDF e CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Ogni persona riceve un punteggio da 0 a 100 e un segmento",
+    "lead": "Il punteggio considera sia l'attività recente sia tutta la storia: un like casuale non rende nessuno «fedele» e un post saltato non lo fa finire tra i persi.",
+    "items": [
+      ["Fedeli", "punteggio di 60 o più"],
+      ["Attivi", "tutti gli altri attivi"],
+      ["Nuovi", "primo like tra gli ultimi 5 post"],
+      ["Dormienti", "5 o più post recenti di fila senza like"],
+      ["Persi", "10 o più di fila, pur avendo messo like ad almeno 2 post in passato"]
+    ],
+    "scoreLabel": "Come si calcola il punteggio",
+    "bars": ["Quota di like sugli ultimi 10 post", "Quota di like su tutto lo storico", "Quanto è recente l'ultimo like"],
+    "scoreNote": "La componente di recenza si azzera se la persona ha saltato 10 post di fila."
+  },
+  "how": {
+    "h2": "Tre passi per la prima fotografia del tuo pubblico",
+    "steps": [
+      ["Accedi a Instagram in Chrome", "L'estensione lavora nella tua sessione normale e fa le stesse richieste del sito. Non le servono mai nome utente e password."],
+      ["Incolla il link di un profilo", "Scegli quanti post recenti controllare. 50 post richiedono circa 2–3 minuti, con pause tra le richieste."],
+      ["Ripeti e confronta", "La scansione rapida carica solo le novità. La scansione automatica aggiorna un profilo al massimo ogni 12 ore, finché Chrome è aperto."]
+    ]
+  },
+  "features": {
+    "h2": "Tutto ciò che serve per lavorare con il tuo pubblico",
+    "items": [
+      ["Scheda persona", "Quanti post ha apprezzato su quanti, primo e ultimo like, serie senza like, tendenza, miniature, tag e nota."],
+      ["Abbandoni", "Chi ha smesso di mettere like, dopo quale post se n'è andata più gente e chi è tornato."],
+      ["Analisi dei post", "Giorno, orario e formato migliori, post che hanno portato persone nuove e post apprezzati soprattutto dal pubblico fedele."],
+      ["Cambiamenti tra le scansioni", "«+1 like da @nickname», post nuovi e non disponibili, variazioni di like e commenti."],
+      ["Scansione automatica e ripresa", "I profili si aggiornano da soli. Se Instagram interrompe una scansione per un limite, il resto viene caricato dopo 2, 4, 8 e 16 ore."],
+      ["Notifiche", "«3 post di fila senza like», «è tornato», «N nuovi attivi» nel feed e come notifiche di sistema di Chrome."],
+      ["Confronto tra profili", "Riepilogo di un gruppo di profili e sovrapposizione del pubblico tra due account."],
+      ["Report ed esportazione", "Report HTML per 7 giorni, 30 giorni o tutto il periodo con grafici, stampa in PDF, tabelle di persone e post in CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "I tuoi dati di Instagram restano con te",
+    "lead": "L'estensione non ha un proprio server. Tutto ciò che raccoglie resta nell'IndexedDB del tuo browser e puoi esportarlo o eliminarlo con un clic in qualsiasi momento. Dettagli nell'<a href=\"{privacyUrl}\">informativa sulla privacy</a>.",
+    "items": [
+      ["Niente cloud", "Nessun account, nessuna analisi, nessuna condivisione dei dati raccolti con terzi. Per Pro viene verificata solo la chiave di licenza su Polar."],
+      ["Niente password", "Usa la sessione di Instagram già aperta in questo Chrome."],
+      ["Esportazione completa", "Backup di tutti i profili e delle impostazioni in un unico file JSON."],
+      ["Ritmo prudente", "Pause di 1,5–3,5 s tra le richieste; se Instagram applica un limite, lo scanner si ferma da solo per 6–24 ore."]
+    ]
+  },
+  "honest": {
+    "h2": "Trasparenza su cosa si vede e cosa no",
+    "lead": "Per i post altrui, Instagram sul web mostra circa 100 persone che hanno messo like, anche se sono di più. Il contatore dei like invece è esatto. Per questo ogni conclusione ha un livello di affidabilità, e chi manca da un elenco incompleto non viene mai considerato come «non ha messo like».",
+    "items": [
+      ["certo", "elenco completo dei like e verifiche dei follower concluse."],
+      ["probabile", "alcuni elenchi sono incompleti per il limite di Instagram, oppure la persona non compariva nelle ultime verifiche."],
+      ["non verificato", "non ci sono ancora dati, quindi non si trae alcuna conclusione."]
+    ]
+  },
+  "plans": {
+    "h2": "Inizia gratis, sblocca tutto con un solo acquisto",
+    "lead": "Nessun abbonamento: Pro si paga una volta sola ed è tuo per sempre.",
+    "free": {
+      "lim": "Per provarlo sul tuo profilo",
+      "items": ["1 profilo", "Gli ultimi 20 post", "Fino a 50 like per post", "Fino a 100 follower e seguiti", "Tutte le schermate e le conclusioni"],
+      "btn": "Installa gratis"
+    },
+    "pro": {
+      "tag": "Offerta di Capodanno −67%",
+      "once": "pagamento unico",
+      "lim": "Accesso completo per sempre",
+      "items": ["Profili, post e scansioni illimitati", "Tutti i like e i follower che Instagram restituisce", "Scansione automatica, ripresa e notifiche", "Punteggio, abbandoni e analisi dei post", "Confronto tra profili e gruppi", "Report, CSV e JSON, note e tag", "Tutti gli aggiornamenti futuri"],
+      "btn": "Passa a Pro per $9.99"
+    },
+    "note": "<b>Il pagamento tramite Polar sarà attivo con l'uscita sul Chrome Web Store.</b> Dopo il pagamento riceverai una chiave di licenza da inserire nell'estensione. Tutto ciò che hai raccolto con Free resta al suo posto; semplicemente i limiti non valgono più."
+  },
+  "install": {
+    "h2": "Si installa in un minuto",
+    "lead": "Per ora l'estensione viene distribuita come archivio e si installa in modalità sviluppatore. Quando aggiorni, scegli la stessa cartella di prima e premi ⟳ così tutti i profili salvati restano al loro posto.",
+    "steps": [
+      ["Estrai l'archivio ZIP", "In una cartella permanente che non cancellerai."],
+      ["Apri la pagina delle estensioni", "Digita <code>chrome://extensions</code> e attiva la «Modalità sviluppatore» in alto a destra."],
+      ["Carica l'estensione decompressa", "Seleziona la cartella che contiene <code>manifest.json</code>."],
+      ["Fai clic sull'icona dell'estensione", "Si apre la pagina dello scanner. Incolla il link di un profilo e premi «Scansiona»."]
+    ]
+  },
+  "faq": {
+    "h2": "Domande frequenti",
+    "items": [
+      ["È sicuro per il mio account?", "L'estensione fa le stesse richieste che fa il sito quando apri un profilo e la finestra «Mi piace», con pause tra una e l'altra. Tuttavia qualsiasi raccolta automatica può violare le condizioni di Instagram, quindi non scansionare troppo spesso. Se Instagram applica un limite, lo scanner si ferma da solo per 6–24 ore."],
+      ["Devo inserire nome utente e password?", "No. Basta aver effettuato l'accesso a Instagram nello stesso Chrome. L'estensione non vede mai la tua password."],
+      ["Perché in alcuni post mancano dei like?", "Per i post altrui, Instagram sul web restituisce circa 100 nomi. Gli altri non si possono ottenere né sul sito né con l'estensione. Questi post vengono segnalati e le relative conclusioni ricevono lo stato «probabile»."],
+      ["Video e Reels sono inclusi?", "Non ancora: vengono analizzati foto e caroselli di foto. Video e Reels vengono saltati."],
+      ["La scansione automatica funziona con Chrome chiuso?", "No. Controlla la pianificazione ogni 30 minuti mentre Chrome è aperto e scansiona un profilo per volta in una scheda in background che si chiude da sola."],
+      ["Perderò i dati aggiornando?", "Installa la nuova versione nella stessa cartella e premi ⟳ nella pagina delle estensioni. Prima di aggiornare puoi scaricare un backup completo in JSON da «Impostazioni» → «Archiviazione»."]
+    ]
+  },
+  "cta": {
+    "h2": "Guarda il tuo pubblico con occhi nuovi",
+    "p": "La prima scansione richiede un paio di minuti e dalla seconda vedrai chi arriva e chi se ne va.",
+    "btn": "Aggiungi a Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> è uno strumento indipendente. Non è affiliato, approvato o sponsorizzato da Instagram, Meta Platforms o Google. Instagram è un marchio di Meta Platforms, Inc.",
+    "privacyLink": "Informativa sulla privacy",
+    "tos": "La raccolta automatica di dati può violare le condizioni di Instagram. Usalo per i tuoi profili e non avviare scansioni troppo spesso."
+  }
+}

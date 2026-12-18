@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — 내 게시물에 진짜 좋아요를 누르는 사람</title>
+<meta name="description" content="Instagram 게시물의 좋아요를 분석하는 Chrome 확장 프로그램. 핵심 팬, 좋아요를 멈춘 사람, 다시 돌아온 사람, 새로운 팬을 보여줍니다. 데이터는 브라우저에만 남습니다.">
+<link rel="canonical" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="tr" href="https://likesscanner.com/tr">
+<link rel="alternate" hreflang="uk" href="https://likesscanner.com/uk">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="ar" href="https://likesscanner.com/ar">
+<link rel="alternate" hreflang="hi" href="https://likesscanner.com/hi">
+<link rel="alternate" hreflang="id" href="https://likesscanner.com/id">
+<link rel="alternate" hreflang="ms" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="vi" href="https://likesscanner.com/vi">
+<link rel="alternate" hreflang="th" href="https://likesscanner.com/th">
+<link rel="alternate" hreflang="ja" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="ko" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="zh-Hant" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — 내 게시물에 진짜 좋아요를 누르는 사람">
+<meta property="og:description" content="Instagram 게시물의 좋아요를 분석하는 Chrome 확장 프로그램. 핵심 팬, 좋아요를 멈춘 사람, 다시 돌아온 사람, 새로운 팬을 보여줍니다. 데이터는 브라우저에만 남습니다.">
+<meta property="og:url" content="https://likesscanner.com/ko">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Instagram 게시물의 좋아요를 분석하는 Chrome 확장 프로그램. 핵심 팬, 좋아요를 멈춘 사람, 다시 돌아온 사람, 새로운 팬을 보여줍니다. 데이터는 브라우저에만 남습니다.","url":"https://likesscanner.com/ko","inLanguage":"ko","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"내 계정에 안전한가요?","acceptedAnswer":{"@type":"Answer","text":"확장 프로그램은 프로필과 ‘좋아요’ 창을 열 때 사이트가 보내는 것과 같은 요청을 간격을 두고 보냅니다. 그래도 자동화된 수집은 Instagram 약관에 어긋날 수 있으니 너무 자주 스캔하지 마세요. Instagram이 제한하면 스캐너가 스스로 6~24시간 멈춥니다."}},{"@type":"Question","name":"아이디와 비밀번호를 입력해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 같은 Chrome에서 Instagram에 로그인되어 있기만 하면 됩니다. 확장 프로그램은 비밀번호를 절대 보지 않습니다."}},{"@type":"Question","name":"일부 게시물에서 좋아요한 사람이 다 안 보이는 이유는?","acceptedAnswer":{"@type":"Answer","text":"다른 사람의 게시물에서 웹 버전 Instagram은 약 100명의 이름만 돌려줍니다. 나머지는 사이트에서도 확장 프로그램으로도 가져올 수 없습니다. 이런 게시물은 표시되며, 이를 근거로 한 결론은 ‘가능성 높음’ 상태가 됩니다."}},{"@type":"Question","name":"동영상과 릴스도 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"아직은 아닙니다. 사진과 사진 캐러셀을 스캔하고, 동영상과 릴스는 건너뜁니다."}},{"@type":"Question","name":"Chrome을 닫아도 자동 스캔이 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 자동 스캔은 Chrome이 열려 있는 동안 30분마다 일정을 확인하고, 한 번에 프로필 하나를 저절로 닫히는 백그라운드 탭에서 스캔합니다."}},{"@type":"Question","name":"업데이트하면 데이터가 사라지나요?","acceptedAnswer":{"@type":"Answer","text":"새 버전을 같은 폴더에 설치하고 확장 프로그램 페이지에서 ⟳를 누르세요. 업데이트 전에 ‘설정’ → ‘저장소’에서 전체 JSON 백업을 내려받을 수 있습니다."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — 맨 위로">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">기능</a>
+      <a href="#screens">화면</a>
+      <a href="#privacy">개인정보</a>
+      <a href="#plans">요금</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <details class="lang">
+        <summary aria-label="언어"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>KO</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/th" hreflang="th" lang="th">ไทย</a></li><li><a href="/ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko" hreflang="ko" lang="ko" aria-current="page">한국어</a></li><li><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">설치</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Chrome 확장 프로그램 · 버전 3.2</span>
+      <h1>내 Instagram 게시물에 진짜 좋아요를 누르는 사람은 누구일까요</h1>
+      <p class="lead">Likes Scanner for Instagram은 게시물의 좋아요를 모아 누가 핵심 팬인지, 누가 멀어지고 있는지, 누가 떠났는지, 누가 새로 왔는지 보여줍니다. 스캔할 때마다 무엇이 바뀌었는지 알 수 있습니다.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Chrome에 추가</a>
+        <a class="btn b2" href="#how">작동 방식</a>
+      </div>
+      <ul class="ticks"><li>데이터는 브라우저에만 저장</li><li>가입도 비밀번호도 필요 없음</li><li>CSV, JSON, 보고서로 내보내기</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="확장 프로그램의 개요 화면">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · 개요</span></div>
+      <div class="ab">
+        <div class="tabs"><b>개요</b><b>사람</b><b>이탈</b><b>게시물</b><b>보고서</b></div>
+        <div class="ah"><strong>개요 <bdi dir="ltr">@studio.mila</bdi></strong><span class="small">게시물 30개 · 174명</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="핵심 21"><span class="w">핵심&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="활동 65"><span class="w">활동&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="신규 15">15</div><div style="flex:24;background:var(--sleep)" title="휴면 41"><span class="w">휴면&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="이탈 32"><span class="w">이탈&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">좋아요가 줄어든 사람</div><div class="u"><bdi dir="ltr">@anya.k</bdi> <em>15/30</em><br><bdi dir="ltr">@photo_lev</bdi> <em>8/30</em><br><bdi dir="ltr">@marta.sun</bdi> <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">새로운 활동 팬</div><div class="u"><bdi dir="ltr">@dasha.r</bdi> <em>3/30</em><br><bdi dir="ltr">@ivan_pro</bdi> <em>2/30</em><br><bdi dir="ltr">@kate.m</bdi> <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">공백 후 돌아온 사람</div><div class="u"><bdi dir="ltr">@oleg.v</bdi> <em>4/30</em><br><bdi dir="ltr">@nika_art</bdi> <em>3/30</em><br><bdi dir="ltr">@sam.b</bdi> <em>2/30</em></div></div></div>
+        <p class="small mocknote">데모 데이터로 만든 예시 화면입니다.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>좋아요 표가 아니라 팔로워에 대한 명확한 답</h2>
+      <p class="lead">개요 화면은 보통 목록을 직접 스크롤하며 찾아야 하는 질문에 바로 답합니다.</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>좋아요가 줄어든 사람</h3><p>최근 게시물 10개에서의 좋아요 비율이 이전보다 30%p 이상 떨어진 사람.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>좋아요를 멈춘 사람</h3><p>게시물 2개 이상에 좋아요를 눌렀지만 최근 3개 이상을 연속으로 건너뛴 사람. 기준은 3, 5, 10 중에서 고를 수 있습니다.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>새로운 활동 팬</h3><p>최근 게시물 5개에서 처음 좋아요를 누르고 벌써 두 번 누른 사람.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>돌아온 사람</h3><p>게시물 3개 이상의 공백 후 다시 좋아요를 누르는 사람.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>내가 팔로우하지만 좋아요는 안 누르는 사람</h3><p>내가 팔로우하는데 최근 게시물 10개에 좋아요를 한 번도 누르지 않은 계정.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>핵심 팬</h3><p>참여 점수가 60 이상인 사람: 모든 게시물을 꾸준히 응원하는 사람들입니다.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>내부는 이렇게 생겼습니다</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="이전 화면">←</button><button class="btn b2" id="next" type="button" aria-label="다음 화면">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="확장 프로그램 스크린샷"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="‘개요’ 화면"><figcaption><b>개요</b> — 세그먼트와 팔로워에 대한 핵심 결론</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="‘사람 카드’ 화면"><figcaption><b>사람 카드</b> — 좋아요 기록, 점수, 태그, 메모</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="‘이탈’ 화면"><figcaption><b>이탈</b> — 누가 어느 게시물부터 좋아요를 멈췄는지</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="‘게시물’ 화면"><figcaption><b>게시물</b> — 가장 좋은 요일, 시간, 형식</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="‘보고서’ 화면"><figcaption><b>보고서</b> — HTML 보고서, PDF, CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">데모 데이터로 만든 스크린샷입니다.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>모든 사람에게 0~100점의 점수와 세그먼트가 매겨집니다</h2>
+      <p class="lead" style="margin:18px 0 28px">참여 점수는 최근 활동과 전체 기록을 모두 반영합니다. 우연한 좋아요 한 번으로 ‘핵심’이 되지 않고, 게시물 하나를 놓쳤다고 이탈로 분류되지도 않습니다.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>핵심</b><span>점수 60 이상</span></div><div class="sr" style="--k:var(--warm)"><b>활동</b><span>그 밖의 활동 중인 사람</span></div><div class="sr" style="--k:var(--new)"><b>신규</b><span>최근 게시물 5개에서 첫 좋아요</span></div><div class="sr" style="--k:var(--sleep)"><b>휴면</b><span>최근 게시물 5개 이상 연속으로 좋아요 없음</span></div><div class="sr" style="--k:var(--gone)"><b>이탈</b><span>이전에 게시물 2개 이상에 좋아요를 눌렀지만 10개 이상 연속으로 좋아요 없음</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">점수 계산 방식</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>최근 게시물 10개의 좋아요 비율</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>전체 기간의 좋아요 비율</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>마지막 좋아요가 얼마나 최근인지</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">게시물 10개를 연속으로 건너뛰면 최근성 점수는 0이 됩니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>세 단계로 팔로워의 첫 그림을 확인하세요</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Chrome에서 Instagram에 로그인</h3><p>확장 프로그램은 평소 세션 안에서 작동하며 사이트와 똑같은 요청을 보냅니다. 아이디나 비밀번호는 전혀 필요 없습니다.</p></div><div class="st"><span class="k">2</span><h3>프로필 링크 붙여넣기</h3><p>확인할 최근 게시물 수를 고르세요. 게시물 50개는 요청 사이에 쉬는 시간을 두고 약 2~3분이 걸립니다.</p></div><div class="st"><span class="k">3</span><h3>반복하고 비교하기</h3><p>빠른 스캔은 새로운 것만 불러옵니다. 자동 스캔은 Chrome이 열려 있는 동안 프로필을 최대 12시간에 한 번 업데이트합니다.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>팔로워 관리에 필요한 모든 것</h2></div>
+    <div class="feat"><div><b>사람 카드</b><p>몇 개 중 몇 개의 게시물에 좋아요를 눌렀는지, 첫 좋아요와 마지막 좋아요, 연속 건너뜀, 추세, 썸네일, 태그, 메모.</p></div><div><b>이탈</b><p>누가 좋아요를 멈췄는지, 어떤 게시물 이후 가장 많이 떠났는지, 누가 돌아왔는지.</p></div><div><b>게시물 분석</b><p>가장 좋은 요일, 시간, 형식, 새로운 사람을 데려온 게시물, 주로 핵심 팬이 좋아요를 누른 게시물.</p></div><div><b>스캔 간 변화</b><p>‘@nickname님이 좋아요 +1’, 새 게시물과 볼 수 없게 된 게시물, 좋아요와 댓글 수 변화.</p></div><div><b>자동 스캔과 이어서 받기</b><p>프로필이 알아서 업데이트됩니다. Instagram 제한으로 스캔이 중단되면 나머지는 2, 4, 8, 16시간 후에 불러옵니다.</p></div><div><b>알림</b><p>‘3개 연속 좋아요 없음’, ‘돌아옴’, ‘새로운 활동 N명’을 피드와 Chrome 시스템 알림으로 알려드립니다.</p></div><div><b>프로필 비교</b><p>여러 프로필의 요약과 두 계정 간 팔로워 겹침.</p></div><div><b>보고서와 내보내기</b><p>7일, 30일, 전체 기간의 그래프 포함 HTML 보고서, PDF 인쇄, 사람과 게시물 표를 CSV로.</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Instagram 데이터는 내 곁에 남습니다</h2>
+    <p class="lead" style="margin-top:16px">이 확장 프로그램에는 자체 서버가 없습니다. 수집한 모든 데이터는 브라우저의 IndexedDB에 저장되며, 언제든 클릭 한 번으로 내보내거나 삭제할 수 있습니다. 자세한 내용은 <a href="/privacy">개인정보처리방침</a>을 확인하세요.</p>
+    <div class="pv"><div><b>클라우드 없음</b><p>계정도 분석 도구도 없고, 수집한 데이터를 제3자와 공유하지 않습니다. Pro는 라이선스 키만 Polar에서 확인합니다.</p></div><div><b>비밀번호 없음</b><p>이 Chrome에 이미 열려 있는 Instagram 세션을 사용합니다.</p></div><div><b>전체 내보내기</b><p>모든 프로필과 설정을 JSON 파일 하나로 백업.</p></div><div><b>신중한 속도</b><p>요청 사이 1.5~3.5초 휴식. Instagram이 제한하면 스캐너가 스스로 6~24시간 멈춥니다.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>보이는 것과 보이지 않는 것을 솔직하게</h2>
+      <p class="lead" style="margin-top:18px">다른 사람의 게시물에서 웹 버전 Instagram은 실제로 더 많아도 좋아요를 누른 사람을 약 100명까지만 보여줍니다. 좋아요 수 자체는 정확합니다. 그래서 모든 결론에는 신뢰도가 표시되며, 불완전한 목록에 없다는 이유로 ‘좋아요를 누르지 않음’으로 처리하지 않습니다.</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>확실</b> — 좋아요 목록이 완전하고 팔로우 확인이 끝났습니다.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>가능성 높음</b> — Instagram 제한으로 일부 목록이 불완전하거나, 최근 확인에서 그 사람이 보이지 않았습니다.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>확인 안 됨</b> — 아직 데이터가 없어 결론을 내리지 않습니다.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>무료로 시작하고, 한 번의 구매로 모두 잠금 해제</h2>
+      <p class="lead">구독 없음: Pro는 한 번만 결제하면 평생 사용할 수 있습니다.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">내 프로필로 체험해 보기</p>
+        <ul><li>프로필 1개</li><li>최근 게시물 20개</li><li>게시물당 좋아요 최대 50명</li><li>팔로워와 팔로잉 최대 100명</li><li>모든 화면과 결론</li></ul>
+        <a class="btn b2" href="#install">무료로 설치</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">새해 할인 −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>일회성 결제</span></p>
+        <p class="lim">평생 모든 기능 이용</p>
+        <ul><li>프로필, 게시물, 스캔 무제한</li><li>Instagram이 제공하는 모든 좋아요와 팔로워</li><li>자동 스캔, 이어서 받기, 알림</li><li>점수, 이탈, 게시물 분석</li><li>프로필 비교와 그룹</li><li>보고서, CSV와 JSON, 메모와 태그</li><li>앞으로의 모든 업데이트</li></ul>
+        <a class="btn b1" href="#install">$9.99에 Pro 받기</a>
+      </div>
+    </div>
+    <p class="note"><b>Polar 결제는 Chrome 웹 스토어 출시와 함께 열립니다.</b> 결제 후 받은 라이선스 키를 확장 프로그램에 입력하세요. Free에서 모은 데이터는 그대로 남고, 제한만 사라집니다.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>1분이면 설치 완료</h2>
+      <p class="lead" style="margin-top:18px">현재 확장 프로그램은 압축 파일로 배포되며 개발자 모드로 설치합니다. 업데이트할 때는 이전과 같은 폴더를 선택하고 ⟳를 누르면 저장된 프로필이 모두 유지됩니다.</p>
+    </div>
+    <ol class="inst"><li><div><b>ZIP 파일 압축 풀기</b><p>삭제하지 않을 고정 폴더에 풀어 주세요.</p></div></li><li><div><b>확장 프로그램 페이지 열기</b><p><code>chrome://extensions</code>를 입력하고 오른쪽 위의 ‘개발자 모드’를 켭니다.</p></div></li><li><div><b>압축 해제된 확장 프로그램 로드</b><p><code>manifest.json</code>이 있는 폴더를 선택합니다.</p></div></li><li><div><b>확장 프로그램 아이콘 클릭</b><p>스캐너 페이지가 열립니다. 프로필 링크를 붙여넣고 ‘스캔’을 누르세요.</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>자주 묻는 질문</h2></div>
+    <div><details><summary>내 계정에 안전한가요?</summary><p>확장 프로그램은 프로필과 ‘좋아요’ 창을 열 때 사이트가 보내는 것과 같은 요청을 간격을 두고 보냅니다. 그래도 자동화된 수집은 Instagram 약관에 어긋날 수 있으니 너무 자주 스캔하지 마세요. Instagram이 제한하면 스캐너가 스스로 6~24시간 멈춥니다.</p></details><details><summary>아이디와 비밀번호를 입력해야 하나요?</summary><p>아니요. 같은 Chrome에서 Instagram에 로그인되어 있기만 하면 됩니다. 확장 프로그램은 비밀번호를 절대 보지 않습니다.</p></details><details><summary>일부 게시물에서 좋아요한 사람이 다 안 보이는 이유는?</summary><p>다른 사람의 게시물에서 웹 버전 Instagram은 약 100명의 이름만 돌려줍니다. 나머지는 사이트에서도 확장 프로그램으로도 가져올 수 없습니다. 이런 게시물은 표시되며, 이를 근거로 한 결론은 ‘가능성 높음’ 상태가 됩니다.</p></details><details><summary>동영상과 릴스도 포함되나요?</summary><p>아직은 아닙니다. 사진과 사진 캐러셀을 스캔하고, 동영상과 릴스는 건너뜁니다.</p></details><details><summary>Chrome을 닫아도 자동 스캔이 되나요?</summary><p>아니요. 자동 스캔은 Chrome이 열려 있는 동안 30분마다 일정을 확인하고, 한 번에 프로필 하나를 저절로 닫히는 백그라운드 탭에서 스캔합니다.</p></details><details><summary>업데이트하면 데이터가 사라지나요?</summary><p>새 버전을 같은 폴더에 설치하고 확장 프로그램 페이지에서 ⟳를 누르세요. 업데이트 전에 ‘설정’ → ‘저장소’에서 전체 JSON 백업을 내려받을 수 있습니다.</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>내 팔로워를 새로운 시선으로 보세요</h2>
+      <p>첫 스캔은 몇 분이면 끝나고, 두 번째부터는 누가 오고 누가 떠나는지 보이기 시작합니다.</p>
+    </div>
+    <a class="btn" href="#install">Chrome에 추가</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b>은 독립적인 도구입니다. Instagram, Meta Platforms, Google과 제휴하거나 그들의 승인 또는 후원을 받지 않았습니다. Instagram은 Meta Platforms, Inc.의 상표입니다.</p>
+    <p><a href="/privacy">개인정보처리방침</a></p>
+    <p>자동화된 데이터 수집은 Instagram 약관에 어긋날 수 있습니다. 내 프로필에 사용하고 너무 자주 스캔하지 마세요.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

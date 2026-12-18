@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — lihat siapa yang benar-benar suka hantaran anda</title>
+<meta name="description" content="Sambungan Chrome yang menganalisis suka pada hantaran Instagram anda dan menunjukkan khalayak teras, siapa berhenti menyukai, siapa kembali dan peminat baharu. Data kekal dalam pelayar anda.">
+<link rel="canonical" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="tr" href="https://likesscanner.com/tr">
+<link rel="alternate" hreflang="uk" href="https://likesscanner.com/uk">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="ar" href="https://likesscanner.com/ar">
+<link rel="alternate" hreflang="hi" href="https://likesscanner.com/hi">
+<link rel="alternate" hreflang="id" href="https://likesscanner.com/id">
+<link rel="alternate" hreflang="ms" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="vi" href="https://likesscanner.com/vi">
+<link rel="alternate" hreflang="th" href="https://likesscanner.com/th">
+<link rel="alternate" hreflang="ja" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="ko" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="zh-Hant" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — lihat siapa yang benar-benar suka hantaran anda">
+<meta property="og:description" content="Sambungan Chrome yang menganalisis suka pada hantaran Instagram anda dan menunjukkan khalayak teras, siapa berhenti menyukai, siapa kembali dan peminat baharu. Data kekal dalam pelayar anda.">
+<meta property="og:url" content="https://likesscanner.com/ms">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="ms_MY">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Sambungan Chrome yang menganalisis suka pada hantaran Instagram anda dan menunjukkan khalayak teras, siapa berhenti menyukai, siapa kembali dan peminat baharu. Data kekal dalam pelayar anda.","url":"https://likesscanner.com/ms","inLanguage":"ms","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ms","mainEntity":[{"@type":"Question","name":"Adakah ia selamat untuk akaun saya?","acceptedAnswer":{"@type":"Answer","text":"Sambungan menghantar permintaan yang sama seperti laman web apabila anda membuka profil dan tetingkap “Suka”, dengan jeda di antaranya. Namun, sebarang pengumpulan data automatik mungkin bercanggah dengan terma Instagram, jadi jangan imbas terlalu kerap. Jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam."}},{"@type":"Question","name":"Perlukah saya memasukkan nama pengguna dan kata laluan?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Anda hanya perlu log masuk ke Instagram dalam Chrome yang sama. Sambungan tidak pernah melihat kata laluan anda."}},{"@type":"Question","name":"Mengapa sesetengah hantaran tidak menunjukkan semua yang menyukai?","acceptedAnswer":{"@type":"Answer","text":"Bagi hantaran orang lain, Instagram di web hanya memulangkan kira-kira 100 nama. Selebihnya tidak boleh diperoleh, sama ada di laman web atau melalui sambungan. Hantaran sebegini ditanda, dan rumusan daripadanya mendapat status “mungkin”."}},{"@type":"Question","name":"Adakah video dan Reels dikira?","acceptedAnswer":{"@type":"Answer","text":"Belum lagi: foto dan karusel foto diimbas. Video dan Reels dilangkau."}},{"@type":"Question","name":"Adakah imbasan automatik berfungsi apabila Chrome ditutup?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Imbasan automatik menyemak jadual setiap 30 minit selagi Chrome dibuka dan mengimbas satu profil setiap kali dalam tab latar yang tertutup sendiri."}},{"@type":"Question","name":"Adakah data saya hilang semasa kemas kini?","acceptedAnswer":{"@type":"Answer","text":"Pasang versi baharu dalam folder yang sama dan tekan ⟳ pada halaman sambungan. Sebelum mengemas kini, anda boleh memuat turun sandaran JSON penuh di “Tetapan” → “Storan”."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — ke atas">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">Ciri</a>
+      <a href="#screens">Paparan</a>
+      <a href="#privacy">Privasi</a>
+      <a href="#plans">Harga</a>
+      <a href="#faq">Soalan</a>
+      <details class="lang">
+        <summary aria-label="Bahasa"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>MS</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ms" hreflang="ms" lang="ms" aria-current="page">Bahasa Melayu</a></li><li><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/th" hreflang="th" lang="th">ไทย</a></li><li><a href="/ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">Pasang</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Sambungan Chrome · versi 3.2</span>
+      <h1>Ketahui siapa yang benar-benar menyukai hantaran Instagram anda</h1>
+      <p class="lead">Likes Scanner for Instagram mengumpul suka pada hantaran anda dan menunjukkan siapa khalayak teras anda, siapa yang semakin dingin, siapa yang sudah pergi dan siapa yang baru tiba. Setiap imbasan baharu menunjukkan apa yang berubah.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Tambah ke Chrome</a>
+        <a class="btn b2" href="#how">Cara ia berfungsi</a>
+      </div>
+      <ul class="ticks"><li>Data kekal dalam pelayar anda</li><li>Tanpa pendaftaran, tanpa kata laluan</li><li>Eksport ke CSV, JSON dan laporan</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="Paparan Gambaran keseluruhan dalam sambungan">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Gambaran keseluruhan</span></div>
+      <div class="ab">
+        <div class="tabs"><b>Gambaran</b><b>Orang</b><b>Keciciran</b><b>Hantaran</b><b>Laporan</b></div>
+        <div class="ah"><strong>Gambaran <bdi dir="ltr">@studio.mila</bdi></strong><span class="small">30 hantaran · 174 orang</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="teras 21"><span class="w">teras&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="aktif 65"><span class="w">aktif&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="baharu 15">15</div><div style="flex:24;background:var(--sleep)" title="pasif 41"><span class="w">pasif&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="pergi 32"><span class="w">pergi&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">Kurang menyukai</div><div class="u"><bdi dir="ltr">@anya.k</bdi> <em>15/30</em><br><bdi dir="ltr">@photo_lev</bdi> <em>8/30</em><br><bdi dir="ltr">@marta.sun</bdi> <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">Peminat aktif baharu</div><div class="u"><bdi dir="ltr">@dasha.r</bdi> <em>3/30</em><br><bdi dir="ltr">@ivan_pro</bdi> <em>2/30</em><br><bdi dir="ltr">@kate.m</bdi> <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">Kembali selepas berehat</div><div class="u"><bdi dir="ltr">@oleg.v</bdi> <em>4/30</em><br><bdi dir="ltr">@nika_art</bdi> <em>3/30</em><br><bdi dir="ltr">@sam.b</bdi> <em>2/30</em></div></div></div>
+        <p class="small mocknote">Contoh paparan dengan data demo.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>Bukan jadual suka, tetapi jawapan jelas tentang khalayak anda</h2>
+      <p class="lead">Paparan Gambaran keseluruhan terus menjawab soalan yang biasanya memerlukan anda menatal senarai secara manual.</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Kurang menyukai</h3><p>Bahagian suka mereka pada 10 hantaran terakhir turun 30 mata peratusan atau lebih berbanding sebelumnya.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Berhenti menyukai</h3><p>Pernah menyukai sekurang-kurangnya 2 hantaran, tetapi terlepas 3 hantaran terakhir atau lebih berturut-turut. Ambang boleh ditetapkan 3, 5 atau 10.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Peminat aktif baharu</h3><p>Pertama kali menyukai salah satu daripada 5 hantaran terakhir anda dan sudah menyukai dua kali.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>Kembali</h3><p>Menyukai semula selepas berehat selama 3 hantaran atau lebih.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>Anda mengikuti, mereka tidak menyukai</h3><p>Akaun yang anda ikuti tanpa satu suka pun pada 10 hantaran terakhir anda.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Khalayak teras</h3><p>Orang dengan skor penglibatan 60 ke atas: mereka yang konsisten menyokong setiap hantaran.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>Beginilah rupanya di dalam</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Paparan sebelumnya">←</button><button class="btn b2" id="next" type="button" aria-label="Paparan seterusnya">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Tangkapan skrin sambungan"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="Paparan “Gambaran”"><figcaption><b>Gambaran</b> — segmen dan rumusan utama tentang khalayak</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="Paparan “Kad individu”"><figcaption><b>Kad individu</b> — sejarah suka, skor, tag dan nota</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="Paparan “Keciciran”"><figcaption><b>Keciciran</b> — siapa berhenti menyukai dan sejak hantaran mana</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="Paparan “Hantaran”"><figcaption><b>Hantaran</b> — hari, masa dan format terbaik</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="Paparan “Laporan”"><figcaption><b>Laporan</b> — laporan HTML, PDF dan CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">Tangkapan skrin dengan data demo.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>Setiap orang mendapat skor 0 hingga 100 dan segmen tersendiri</h2>
+      <p class="lead" style="margin:18px 0 28px">Skor penglibatan mengambil kira aktiviti terkini dan seluruh sejarah, jadi satu suka secara rawak tidak menjadikan seseorang “teras”, dan satu hantaran yang terlepas tidak menjadikannya “pergi”.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>Teras</b><span>skor 60 ke atas</span></div><div class="sr" style="--k:var(--warm)"><b>Aktif</b><span>semua yang aktif selebihnya</span></div><div class="sr" style="--k:var(--new)"><b>Baharu</b><span>suka pertama dalam 5 hantaran terakhir</span></div><div class="sr" style="--k:var(--sleep)"><b>Pasif</b><span>5 hantaran terkini atau lebih berturut-turut tanpa suka</span></div><div class="sr" style="--k:var(--gone)"><b>Pergi</b><span>10 atau lebih berturut-turut, walaupun sebelum ini menyukai sekurang-kurangnya 2 hantaran</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">Cara skor dikira</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>Bahagian suka pada 10 hantaran terakhir</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>Bahagian suka sepanjang masa</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>Betapa baharunya suka terakhir</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">Komponen kebaharuan menjadi sifar jika seseorang terlepas 10 hantaran berturut-turut.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>Tiga langkah ke gambaran pertama khalayak anda</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Log masuk ke Instagram dalam Chrome</h3><p>Sambungan berfungsi dalam sesi biasa anda dan menghantar permintaan yang sama seperti laman web itu sendiri. Ia tidak pernah memerlukan nama pengguna atau kata laluan anda.</p></div><div class="st"><span class="k">2</span><h3>Tampal pautan profil</h3><p>Pilih berapa banyak hantaran terkini untuk disemak. 50 hantaran mengambil masa kira-kira 2–3 minit, dengan jeda antara permintaan.</p></div><div class="st"><span class="k">3</span><h3>Ulang dan bandingkan</h3><p>Imbasan pantas hanya memuatkan yang baharu. Imbasan automatik mengemas kini profil paling kerap sekali setiap 12 jam selagi Chrome dibuka.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>Semua yang anda perlukan untuk bekerja dengan khalayak</h2></div>
+    <div class="feat"><div><b>Kad individu</b><p>Berapa hantaran disukai daripada berapa, suka pertama dan terakhir, siri terlepas, trend, imej kecil, tag dan nota.</p></div><div><b>Keciciran</b><p>Siapa berhenti menyukai, selepas hantaran mana paling ramai pergi dan siapa yang kembali.</p></div><div><b>Analitik hantaran</b><p>Hari, masa dan format terbaik, hantaran yang membawa orang baharu dan hantaran yang kebanyakannya disukai khalayak teras.</p></div><div><b>Perubahan antara imbasan</b><p>“+1 suka daripada @nickname”, hantaran baharu dan tidak tersedia, perubahan suka dan komen.</p></div><div><b>Imbasan automatik dan sambung semula</b><p>Profil dikemas kini sendiri. Jika Instagram menghentikan imbasan kerana had, bakinya dimuatkan selepas 2, 4, 8 dan 16 jam.</p></div><div><b>Pemberitahuan</b><p>“Tidak menyukai 3 hantaran berturut-turut”, “kembali”, “N aktif baharu” dalam suapan dan sebagai pemberitahuan sistem Chrome.</p></div><div><b>Bandingkan profil</b><p>Ringkasan bagi sekumpulan profil dan pertindihan khalayak antara dua akaun.</p></div><div><b>Laporan dan eksport</b><p>Laporan HTML untuk 7 hari, 30 hari atau sepanjang masa dengan carta, cetak ke PDF, jadual orang dan hantaran dalam CSV.</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Data Instagram anda kekal bersama anda</h2>
+    <p class="lead" style="margin-top:16px">Sambungan ini tiada pelayan sendiri. Semua yang dikumpulnya disimpan dalam IndexedDB pelayar anda, dan anda boleh mengeksport atau memadamnya dengan satu klik pada bila-bila masa. Butiran dalam <a href="/privacy">dasar privasi</a>.</p>
+    <div class="pv"><div><b>Tanpa awan</b><p>Tiada akaun, tiada analitik, tiada perkongsian data yang dikumpul dengan pihak ketiga. Untuk Pro, hanya kunci lesen disemak di Polar.</p></div><div><b>Tanpa kata laluan</b><p>Menggunakan sesi Instagram yang sudah dibuka dalam Chrome ini.</p></div><div><b>Eksport penuh</b><p>Sandaran semua profil dan tetapan dalam satu fail JSON.</p></div><div><b>Rentak berhati-hati</b><p>Jeda 1.5–3.5 saat antara permintaan; jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>Jujur tentang apa yang boleh dan tidak boleh dilihat</h2>
+      <p class="lead" style="margin-top:18px">Bagi hantaran orang lain, Instagram di web hanya menunjukkan kira-kira 100 orang yang menyukai, walaupun jumlahnya lebih. Kiraan suka itu sendiri tepat. Sebab itu setiap rumusan mempunyai status kebolehpercayaan, dan seseorang yang tiada dalam senarai tidak lengkap tidak pernah dikira sebagai “tidak menyukai”.</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>pasti</b> — senarai suka lengkap dan semakan pengikut selesai.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>mungkin</b> — sesetengah senarai tidak lengkap kerana had Instagram, atau orang itu tiada dalam semakan terkini.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>belum disemak</b> — belum ada data, jadi tiada rumusan dibuat.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>Mula secara percuma, buka semuanya dengan satu pembelian</h2>
+      <p class="lead">Tanpa langganan: Pro dibayar sekali dan menjadi milik anda selama-lamanya.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">Untuk mencuba pada profil anda sendiri</p>
+        <ul><li>1 profil</li><li>20 hantaran terkini</li><li>Sehingga 50 suka setiap hantaran</li><li>Sehingga 100 pengikut dan yang diikuti</li><li>Semua paparan dan rumusan</li></ul>
+        <a class="btn b2" href="#install">Pasang secara percuma</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">Diskaun Tahun Baharu −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>bayaran sekali</span></p>
+        <p class="lim">Akses penuh selama-lamanya</p>
+        <ul><li>Profil, hantaran dan imbasan tanpa had</li><li>Semua suka dan pengikut yang dipulangkan Instagram</li><li>Imbasan automatik, sambung semula dan pemberitahuan</li><li>Skor, keciciran dan analitik hantaran</li><li>Bandingkan profil dan kumpulan</li><li>Laporan, CSV dan JSON, nota dan tag</li><li>Semua kemas kini akan datang</li></ul>
+        <a class="btn b1" href="#install">Dapatkan Pro dengan $9.99</a>
+      </div>
+    </div>
+    <p class="note"><b>Pembayaran melalui Polar dibuka serentak dengan pelancaran di Chrome Web Store.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>Siap dipasang dalam seminit</h2>
+      <p class="lead" style="margin-top:18px">Buat masa ini sambungan diedarkan sebagai arkib dan dipasang dalam mod pembangun. Semasa mengemas kini, pilih folder yang sama seperti sebelum ini dan tekan ⟳ supaya semua profil yang disimpan kekal.</p>
+    </div>
+    <ol class="inst"><li><div><b>Nyahzip arkib ZIP</b><p>Ke dalam mana-mana folder kekal yang tidak akan anda padam.</p></div></li><li><div><b>Buka halaman sambungan</b><p>Taip <code>chrome://extensions</code> dan hidupkan “Mod pembangun” di bahagian atas kanan.</p></div></li><li><div><b>Muatkan sambungan yang dinyahpek</b><p>Pilih folder yang mengandungi <code>manifest.json</code>.</p></div></li><li><div><b>Klik ikon sambungan</b><p>Halaman pengimbas akan dibuka. Tampal pautan profil dan tekan “Imbas”.</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>Soalan lazim</h2></div>
+    <div><details><summary>Adakah ia selamat untuk akaun saya?</summary><p>Sambungan menghantar permintaan yang sama seperti laman web apabila anda membuka profil dan tetingkap “Suka”, dengan jeda di antaranya. Namun, sebarang pengumpulan data automatik mungkin bercanggah dengan terma Instagram, jadi jangan imbas terlalu kerap. Jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam.</p></details><details><summary>Perlukah saya memasukkan nama pengguna dan kata laluan?</summary><p>Tidak. Anda hanya perlu log masuk ke Instagram dalam Chrome yang sama. Sambungan tidak pernah melihat kata laluan anda.</p></details><details><summary>Mengapa sesetengah hantaran tidak menunjukkan semua yang menyukai?</summary><p>Bagi hantaran orang lain, Instagram di web hanya memulangkan kira-kira 100 nama. Selebihnya tidak boleh diperoleh, sama ada di laman web atau melalui sambungan. Hantaran sebegini ditanda, dan rumusan daripadanya mendapat status “mungkin”.</p></details><details><summary>Adakah video dan Reels dikira?</summary><p>Belum lagi: foto dan karusel foto diimbas. Video dan Reels dilangkau.</p></details><details><summary>Adakah imbasan automatik berfungsi apabila Chrome ditutup?</summary><p>Tidak. Imbasan automatik menyemak jadual setiap 30 minit selagi Chrome dibuka dan mengimbas satu profil setiap kali dalam tab latar yang tertutup sendiri.</p></details><details><summary>Adakah data saya hilang semasa kemas kini?</summary><p>Pasang versi baharu dalam folder yang sama dan tekan ⟳ pada halaman sambungan. Sebelum mengemas kini, anda boleh memuat turun sandaran JSON penuh di “Tetapan” → “Storan”.</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>Lihat khalayak anda dengan pandangan baharu</h2>
+      <p>Imbasan pertama mengambil masa beberapa minit, dan mulai imbasan kedua anda akan nampak siapa yang datang dan siapa yang pergi.</p>
+    </div>
+    <a class="btn" href="#install">Tambah ke Chrome</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> ialah alat bebas. Ia tidak bergabung dengan, disokong atau ditaja oleh Instagram, Meta Platforms atau Google. Instagram ialah tanda dagangan Meta Platforms, Inc.</p>
+    <p><a href="/privacy">Dasar privasi</a></p>
+    <p>Pengumpulan data automatik mungkin bercanggah dengan terma Instagram. Gunakannya untuk profil anda sendiri dan jangan imbas terlalu kerap.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms" aria-current="page">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

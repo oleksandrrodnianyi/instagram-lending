@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — 投稿に本当にいいねしているのは誰か</title>
+<meta name="description" content="Instagram の投稿へのいいねを分析する Chrome 拡張機能。コアなファン、いいねをやめた人、戻ってきた人、新しいファンがわかります。データはブラウザの中だけに保存されます。">
+<link rel="canonical" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="tr" href="https://likesscanner.com/tr">
+<link rel="alternate" hreflang="uk" href="https://likesscanner.com/uk">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="ar" href="https://likesscanner.com/ar">
+<link rel="alternate" hreflang="hi" href="https://likesscanner.com/hi">
+<link rel="alternate" hreflang="id" href="https://likesscanner.com/id">
+<link rel="alternate" hreflang="ms" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="vi" href="https://likesscanner.com/vi">
+<link rel="alternate" hreflang="th" href="https://likesscanner.com/th">
+<link rel="alternate" hreflang="ja" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="ko" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="zh-Hant" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — 投稿に本当にいいねしているのは誰か">
+<meta property="og:description" content="Instagram の投稿へのいいねを分析する Chrome 拡張機能。コアなファン、いいねをやめた人、戻ってきた人、新しいファンがわかります。データはブラウザの中だけに保存されます。">
+<meta property="og:url" content="https://likesscanner.com/ja">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Instagram の投稿へのいいねを分析する Chrome 拡張機能。コアなファン、いいねをやめた人、戻ってきた人、新しいファンがわかります。データはブラウザの中だけに保存されます。","url":"https://likesscanner.com/ja","inLanguage":"ja","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"アカウントにとって安全ですか？","acceptedAnswer":{"@type":"Answer","text":"拡張機能は、プロフィールと「いいね!」ウィンドウを開いたときにサイトが送るのと同じリクエストを、間隔を空けて送ります。ただし自動的なデータ収集は Instagram の規約に反する可能性があるため、スキャンはほどほどにしてください。Instagram に制限された場合は自動で 6〜24 時間停止します。"}},{"@type":"Question","name":"ユーザー名とパスワードの入力は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。同じ Chrome で Instagram にログインしていれば十分です。拡張機能がパスワードを見ることはありません。"}},{"@type":"Question","name":"一部の投稿でいいねした人がすべて表示されないのはなぜ？","acceptedAnswer":{"@type":"Answer","text":"他人の投稿の場合、ウェブ版 Instagram は約 100 人分の名前しか返しません。残りはサイトでも拡張機能でも取得できません。そうした投稿には印が付き、そこから導いた結論は「可能性あり」になります。"}},{"@type":"Question","name":"動画やリールも対象ですか？","acceptedAnswer":{"@type":"Answer","text":"まだ対象外です。写真と写真のカルーセルをスキャンし、動画とリールはスキップします。"}},{"@type":"Question","name":"Chrome を閉じていても自動スキャンは動きますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。自動スキャンは Chrome が開いている間 30 分ごとにスケジュールを確認し、1 回につき 1 プロフィールを自動で閉じるバックグラウンドタブでスキャンします。"}},{"@type":"Question","name":"更新でデータが消えませんか？","acceptedAnswer":{"@type":"Answer","text":"新しいバージョンを同じフォルダに入れ、拡張機能ページで ⟳ を押してください。更新前に「設定」→「ストレージ」から完全な JSON バックアップをダウンロードできます。"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — ページの先頭へ">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">機能</a>
+      <a href="#screens">画面</a>
+      <a href="#privacy">プライバシー</a>
+      <a href="#plans">料金</a>
+      <a href="#faq">よくある質問</a>
+      <details class="lang">
+        <summary aria-label="言語"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>JA</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/th" hreflang="th" lang="th">ไทย</a></li><li><a href="/ja" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="/ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">インストール</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Chrome 拡張機能 · バージョン 3.2</span>
+      <h1>Instagram の投稿に本当にいいねしているのは誰か</h1>
+      <p class="lead">Likes Scanner for Instagram は投稿へのいいねを集計し、コアなファンは誰か、離れつつあるのは誰か、去ったのは誰か、新しく来たのは誰かを表示します。スキャンするたびに、何が変わったかがわかります。</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Chrome に追加</a>
+        <a class="btn b2" href="#how">使い方</a>
+      </div>
+      <ul class="ticks"><li>データはブラウザ内だけに保存</li><li>登録もパスワードも不要</li><li>CSV・JSON・レポートで書き出し</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="拡張機能の概要画面">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · 概要</span></div>
+      <div class="ab">
+        <div class="tabs"><b>概要</b><b>ユーザー</b><b>離脱</b><b>投稿</b><b>レポート</b></div>
+        <div class="ah"><strong>概要 <bdi dir="ltr">@studio.mila</bdi></strong><span class="small">30 投稿 · 174 人</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="コア 21"><span class="w">コア&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="アクティブ 65"><span class="w">アクティブ&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="新規 15">15</div><div style="flex:24;background:var(--sleep)" title="休眠 41"><span class="w">休眠&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="離脱 32"><span class="w">離脱&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">いいねが減った</div><div class="u"><bdi dir="ltr">@anya.k</bdi> <em>15/30</em><br><bdi dir="ltr">@photo_lev</bdi> <em>8/30</em><br><bdi dir="ltr">@marta.sun</bdi> <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">新しいアクティブなファン</div><div class="u"><bdi dir="ltr">@dasha.r</bdi> <em>3/30</em><br><bdi dir="ltr">@ivan_pro</bdi> <em>2/30</em><br><bdi dir="ltr">@kate.m</bdi> <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">しばらくぶりに戻った</div><div class="u"><bdi dir="ltr">@oleg.v</bdi> <em>4/30</em><br><bdi dir="ltr">@nika_art</bdi> <em>3/30</em><br><bdi dir="ltr">@sam.b</bdi> <em>2/30</em></div></div></div>
+        <p class="small mocknote">デモデータを使った画面例です。</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>いいねの一覧表ではなく、フォロワーについての明確な答え</h2>
+      <p class="lead">概要画面は、普段なら一覧を手作業でスクロールして調べるような疑問にすぐ答えます。</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>いいねが減った</h3><p>直近 10 投稿でのいいね率が、以前と比べて 30 ポイント以上下がった人。</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>いいねをやめた</h3><p>2 投稿以上にいいねしたことがあるのに、直近 3 投稿以上を連続でスキップしている人。しきい値は 3・5・10 から選べます。</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>新しいアクティブなファン</h3><p>直近 5 投稿で初めていいねし、すでに 2 回いいねしている人。</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>戻ってきた</h3><p>3 投稿以上の空白のあと、再びいいねしている人。</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>フォローしているのにいいねしない人</h3><p>あなたがフォローしているのに、直近 10 投稿に一度もいいねしていないアカウント。</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>コアなファン</h3><p>エンゲージメントスコアが 60 以上の人。どの投稿もしっかり応援してくれる人たちです。</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>中身はこんな感じです</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="前の画面">←</button><button class="btn b2" id="next" type="button" aria-label="次の画面">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="拡張機能のスクリーンショット"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="「概要」画面"><figcaption><b>概要</b> — セグメントとフォロワーについての主な結論</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="「ユーザーカード」画面"><figcaption><b>ユーザーカード</b> — いいね履歴、スコア、タグ、メモ</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="「離脱」画面"><figcaption><b>離脱</b> — 誰がどの投稿からいいねをやめたか</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="「投稿」画面"><figcaption><b>投稿</b> — 最適な曜日・時間帯・形式</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="「レポート」画面"><figcaption><b>レポート</b> — HTML レポート、PDF、CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">デモデータを使ったスクリーンショットです。</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>一人ひとりに 0〜100 のスコアとセグメントを付与</h2>
+      <p class="lead" style="margin:18px 0 28px">エンゲージメントスコアは最近の行動とこれまでの全履歴の両方を考慮します。たまたまの 1 回のいいねで「コア」にはならず、1 投稿を見逃しただけで離脱扱いにもなりません。</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>コア</b><span>スコア 60 以上</span></div><div class="sr" style="--k:var(--warm)"><b>アクティブ</b><span>その他のアクティブな人</span></div><div class="sr" style="--k:var(--new)"><b>新規</b><span>直近 5 投稿で初めていいね</span></div><div class="sr" style="--k:var(--sleep)"><b>休眠</b><span>直近 5 投稿以上連続でいいねなし</span></div><div class="sr" style="--k:var(--gone)"><b>離脱</b><span>以前は 2 投稿以上にいいねしていたが、10 投稿以上連続でいいねなし</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">スコアの計算方法</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>直近 10 投稿でのいいね率</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>全期間でのいいね率</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>最後のいいねの新しさ</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">10 投稿連続でいいねがない場合、新しさの部分はゼロになります。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>3 ステップでフォロワーの全体像を把握</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Chrome で Instagram にログイン</h3><p>拡張機能はいつものセッションの中で動き、サイト自体と同じリクエストを送ります。ユーザー名やパスワードは一切不要です。</p></div><div class="st"><span class="k">2</span><h3>プロフィールのリンクを貼り付け</h3><p>チェックする最新投稿の数を選びます。50 投稿ならリクエストの間に休止を挟みつつ約 2〜3 分です。</p></div><div class="st"><span class="k">3</span><h3>繰り返して比較</h3><p>クイックスキャンは新しい分だけを読み込みます。自動スキャンは Chrome が開いている間、1 プロフィールにつき最大 12 時間に 1 回更新します。</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>フォロワー分析に必要なものがすべて揃っています</h2></div>
+    <div class="feat"><div><b>ユーザーカード</b><p>何投稿中何投稿にいいねしたか、最初と最後のいいね、連続スキップ数、傾向、サムネイル、タグ、メモ。</p></div><div><b>離脱</b><p>誰がいいねをやめたか、どの投稿のあとに最も多くの人が離れたか、誰が戻ってきたか。</p></div><div><b>投稿分析</b><p>最適な曜日・時間帯・形式、新しい人を呼び込んだ投稿、主にコアなファンがいいねした投稿。</p></div><div><b>スキャン間の変化</b><p>「@nickname から +1 いいね」、新規投稿や表示できなくなった投稿、いいねとコメントの増減。</p></div><div><b>自動スキャンと再開</b><p>プロフィールは自動で更新されます。Instagram の制限でスキャンが途中で止まった場合は、2・4・8・16 時間後に残りを読み込みます。</p></div><div><b>通知</b><p>「3 投稿連続でいいねなし」「戻ってきた」「新しいアクティブが N 人」をフィードと Chrome のシステム通知でお知らせ。</p></div><div><b>プロフィール比較</b><p>複数プロフィールのまとめと、2 つのアカウント間のフォロワーの重なり。</p></div><div><b>レポートと書き出し</b><p>7 日・30 日・全期間の HTML レポート（グラフ付き）、PDF 印刷、ユーザーと投稿の CSV 表。</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Instagram のデータは手元に残ります</h2>
+    <p class="lead" style="margin-top:16px">この拡張機能には独自のサーバーがありません。収集したデータはすべてブラウザの IndexedDB に保存され、いつでもワンクリックで書き出し・削除できます。詳しくは<a href="/privacy">プライバシーポリシー</a>をご覧ください。</p>
+    <div class="pv"><div><b>クラウドなし</b><p>アカウントも解析ツールもなく、収集したデータを第三者に渡すこともありません。Pro ではライセンスキーのみを Polar で確認します。</p></div><div><b>パスワード不要</b><p>この Chrome ですでに開いている Instagram のセッションを使います。</p></div><div><b>完全な書き出し</b><p>すべてのプロフィールと設定を 1 つの JSON ファイルにバックアップ。</p></div><div><b>控えめなペース</b><p>リクエストの間に 1.5〜3.5 秒の休止。Instagram に制限された場合は自動で 6〜24 時間停止します。</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>見えること・見えないことを正直に</h2>
+      <p class="lead" style="margin-top:18px">他人の投稿の場合、ウェブ版 Instagram はいいねした人を実際より多くても約 100 人までしか表示しません。いいね数そのものは正確です。そのため、すべての結論に信頼度が付き、不完全な一覧にいないことを「いいねしなかった」と見なすことはありません。</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>確実</b> — いいねした人の完全な一覧と、フォローの確認が完了している。</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>可能性あり</b> — Instagram の制限で一部の一覧が不完全、または直近の確認でその人が見当たらなかった。</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>未確認</b> — まだデータがないため、結論は出しません。</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>無料で始めて、1 回の購入ですべて解放</h2>
+      <p class="lead">サブスクなし：Pro は一度支払えばずっと使えます。</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">自分のプロフィールで試すために</p>
+        <ul><li>1 プロフィール</li><li>最新 20 投稿</li><li>1 投稿あたり最大 50 件のいいね</li><li>フォロワーとフォロー中は最大 100 件</li><li>すべての画面と結論</li></ul>
+        <a class="btn b2" href="#install">無料でインストール</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">新年セール −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>買い切り</span></p>
+        <p class="lim">ずっと使えるフルアクセス</p>
+        <ul><li>プロフィール・投稿・スキャン数が無制限</li><li>Instagram が返すすべてのいいねとフォロワー</li><li>自動スキャン、再開、通知</li><li>スコアリング、離脱、投稿分析</li><li>プロフィール比較とグループ</li><li>レポート、CSV と JSON、メモとタグ</li><li>今後のアップデートすべて</li></ul>
+        <a class="btn b1" href="#install">$9.99 で Pro を入手</a>
+      </div>
+    </div>
+    <p class="note"><b>Polar での支払いは Chrome ウェブストアでの公開と同時に開始します。</b>お支払い後にライセンスキーが届くので、拡張機能に入力してください。Free で集めたデータはそのまま残り、制限がなくなるだけです。</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>1 分でインストール</h2>
+      <p class="lead" style="margin-top:18px">現在、拡張機能はアーカイブで配布しており、デベロッパーモードでインストールします。更新時は以前と同じフォルダを選んで ⟳ を押すと、保存したプロフィールはすべてそのまま残ります。</p>
+    </div>
+    <ol class="inst"><li><div><b>ZIP ファイルを展開</b><p>削除しない常設のフォルダに展開します。</p></div></li><li><div><b>拡張機能ページを開く</b><p><code>chrome://extensions</code> と入力し、右上の「デベロッパー モード」をオンにします。</p></div></li><li><div><b>展開した拡張機能を読み込む</b><p><code>manifest.json</code> があるフォルダを選択します。</p></div></li><li><div><b>拡張機能のアイコンをクリック</b><p>スキャナーのページが開きます。プロフィールのリンクを貼り付けて「スキャン」を押します。</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>よくある質問</h2></div>
+    <div><details><summary>アカウントにとって安全ですか？</summary><p>拡張機能は、プロフィールと「いいね!」ウィンドウを開いたときにサイトが送るのと同じリクエストを、間隔を空けて送ります。ただし自動的なデータ収集は Instagram の規約に反する可能性があるため、スキャンはほどほどにしてください。Instagram に制限された場合は自動で 6〜24 時間停止します。</p></details><details><summary>ユーザー名とパスワードの入力は必要ですか？</summary><p>いいえ。同じ Chrome で Instagram にログインしていれば十分です。拡張機能がパスワードを見ることはありません。</p></details><details><summary>一部の投稿でいいねした人がすべて表示されないのはなぜ？</summary><p>他人の投稿の場合、ウェブ版 Instagram は約 100 人分の名前しか返しません。残りはサイトでも拡張機能でも取得できません。そうした投稿には印が付き、そこから導いた結論は「可能性あり」になります。</p></details><details><summary>動画やリールも対象ですか？</summary><p>まだ対象外です。写真と写真のカルーセルをスキャンし、動画とリールはスキップします。</p></details><details><summary>Chrome を閉じていても自動スキャンは動きますか？</summary><p>いいえ。自動スキャンは Chrome が開いている間 30 分ごとにスケジュールを確認し、1 回につき 1 プロフィールを自動で閉じるバックグラウンドタブでスキャンします。</p></details><details><summary>更新でデータが消えませんか？</summary><p>新しいバージョンを同じフォルダに入れ、拡張機能ページで ⟳ を押してください。更新前に「設定」→「ストレージ」から完全な JSON バックアップをダウンロードできます。</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>フォロワーを新しい視点で見てみよう</h2>
+      <p>最初のスキャンは数分で終わり、2 回目からは誰が来て誰が去ったかが見えてきます。</p>
+    </div>
+    <a class="btn" href="#install">Chrome に追加</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> は独立したツールです。Instagram、Meta Platforms、Google とは提携しておらず、承認・後援も受けていません。Instagram は Meta Platforms, Inc. の商標です。</p>
+    <p><a href="/privacy">プライバシーポリシー</a></p>
+    <p>自動的なデータ収集は Instagram の規約に反する可能性があります。自分のプロフィールに使い、スキャンはほどほどにしてください。</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

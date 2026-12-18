@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — veja quem curte de verdade</title>
+<meta name="description" content="Extensão do Chrome que analisa as curtidas dos seus posts no Instagram e mostra seu público fiel, quem parou de curtir, quem voltou e os novos fãs. Os dados ficam no seu navegador.">
+<link rel="canonical" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="tr" href="https://likesscanner.com/tr">
+<link rel="alternate" hreflang="uk" href="https://likesscanner.com/uk">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="ar" href="https://likesscanner.com/ar">
+<link rel="alternate" hreflang="hi" href="https://likesscanner.com/hi">
+<link rel="alternate" hreflang="id" href="https://likesscanner.com/id">
+<link rel="alternate" hreflang="ms" href="https://likesscanner.com/ms">
+<link rel="alternate" hreflang="vi" href="https://likesscanner.com/vi">
+<link rel="alternate" hreflang="th" href="https://likesscanner.com/th">
+<link rel="alternate" hreflang="ja" href="https://likesscanner.com/ja">
+<link rel="alternate" hreflang="ko" href="https://likesscanner.com/ko">
+<link rel="alternate" hreflang="zh-Hant" href="https://likesscanner.com/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — veja quem curte de verdade">
+<meta property="og:description" content="Extensão do Chrome que analisa as curtidas dos seus posts no Instagram e mostra seu público fiel, quem parou de curtir, quem voltou e os novos fãs. Os dados ficam no seu navegador.">
+<meta property="og:url" content="https://likesscanner.com/pt">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Extensão do Chrome que analisa as curtidas dos seus posts no Instagram e mostra seu público fiel, quem parou de curtir, quem voltou e os novos fãs. Os dados ficam no seu navegador.","url":"https://likesscanner.com/pt","inLanguage":"pt","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt","mainEntity":[{"@type":"Question","name":"É seguro para a minha conta?","acceptedAnswer":{"@type":"Answer","text":"A extensão faz as mesmas requisições que o site faz quando você abre um perfil e a janela de “Curtidas”, com pausas entre elas. Ainda assim, qualquer coleta automática pode contrariar os termos do Instagram, então não faça varreduras com frequência demais. Se o Instagram limitar, a ferramenta para sozinha por 6–24 horas."}},{"@type":"Question","name":"Preciso informar login e senha?","acceptedAnswer":{"@type":"Answer","text":"Não. Basta estar conectado ao Instagram no mesmo Chrome. A extensão nunca vê a sua senha."}},{"@type":"Question","name":"Por que faltam curtidas em alguns posts?","acceptedAnswer":{"@type":"Answer","text":"Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”."}},{"@type":"Question","name":"Vídeos e Reels entram na análise?","acceptedAnswer":{"@type":"Answer","text":"Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados."}},{"@type":"Question","name":"A varredura automática funciona com o Chrome fechado?","acceptedAnswer":{"@type":"Answer","text":"Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha."}},{"@type":"Question","name":"Vou perder dados ao atualizar?","acceptedAnswer":{"@type":"Answer","text":"Instale a nova versão na mesma pasta e clique em ⟳ na página de extensões. Antes de atualizar, você pode baixar um backup completo em JSON em “Configurações” → “Armazenamento”."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+.logo .for{font-weight:500;color:var(--mute)}
+@media(max-width:560px){.logo .for{display:none}.links{gap:10px}.lang summary{padding:0 10px}.links .btn{padding:0 12px}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — voltar ao topo">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span class="for">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">Recursos</a>
+      <a href="#screens">Telas</a>
+      <a href="#privacy">Privacidade</a>
+      <a href="#plans">Preços</a>
+      <a href="#faq">Dúvidas</a>
+      <details class="lang">
+        <summary aria-label="Idioma"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>PT</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt" aria-current="page">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/uk" hreflang="uk" lang="uk">Українська</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ar" hreflang="ar" lang="ar">العربية</a></li><li><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/th" hreflang="th" lang="th">ไทย</a></li><li><a href="/ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">Instalar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Extensão do Chrome · versão 3.2</span>
+      <h1>Descubra quem curte de verdade seus posts no Instagram</h1>
+      <p class="lead">O Likes Scanner for Instagram reúne as curtidas dos seus posts e mostra quem é o seu público fiel, quem está esfriando, quem foi embora e quem acabou de chegar. Cada nova varredura mostra o que mudou.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Adicionar ao Chrome</a>
+        <a class="btn b2" href="#how">Como funciona</a>
+      </div>
+      <ul class="ticks"><li>Os dados ficam no seu navegador</li><li>Sem cadastro e sem senhas</li><li>Exporte para CSV, JSON e relatórios</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="Tela Visão geral da extensão">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Visão geral</span></div>
+      <div class="ab">
+        <div class="tabs"><b>Visão geral</b><b>Pessoas</b><b>Perdas</b><b>Posts</b><b>Relatórios</b></div>
+        <div class="ah"><strong>Visão geral <bdi dir="ltr">@studio.mila</bdi></strong><span class="small">30 posts · 174 pessoas</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="fiéis 21"><span class="w">fiéis&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="ativos 65"><span class="w">ativos&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="novos 15">15</div><div style="flex:24;background:var(--sleep)" title="inativos 41"><span class="w">inativos&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="perdidos 32"><span class="w">perdidos&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">Curtindo menos</div><div class="u"><bdi dir="ltr">@anya.k</bdi> <em>15/30</em><br><bdi dir="ltr">@photo_lev</bdi> <em>8/30</em><br><bdi dir="ltr">@marta.sun</bdi> <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">Novos fãs ativos</div><div class="u"><bdi dir="ltr">@dasha.r</bdi> <em>3/30</em><br><bdi dir="ltr">@ivan_pro</bdi> <em>2/30</em><br><bdi dir="ltr">@kate.m</bdi> <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">Voltaram após uma pausa</div><div class="u"><bdi dir="ltr">@oleg.v</bdi> <em>4/30</em><br><bdi dir="ltr">@nika_art</bdi> <em>3/30</em><br><bdi dir="ltr">@sam.b</bdi> <em>2/30</em></div></div></div>
+        <p class="small mocknote">Tela de exemplo com dados de demonstração.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>Não é uma planilha de curtidas, são respostas claras sobre seu público</h2>
+      <p class="lead">A tela Visão geral responde às perguntas que normalmente fazem você percorrer listas na mão.</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Curtindo menos</h3><p>A porcentagem de curtidas nos últimos 10 posts caiu 30 pontos percentuais ou mais em relação a antes.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Pararam de curtir</h3><p>Curtiram pelo menos 2 posts, mas pularam os 3 últimos ou mais seguidos. O limite pode ser 3, 5 ou 10.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Novos fãs ativos</h3><p>Curtiram pela primeira vez nos seus últimos 5 posts e já curtiram duas vezes.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>Voltaram</h3><p>Voltaram a curtir depois de uma pausa de 3 posts ou mais.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>Você segue, mas eles não curtem</h3><p>Contas que você segue e que não curtiram nenhum dos seus últimos 10 posts.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Público fiel</h3><p>Pessoas com pontuação de engajamento 60 ou mais: as que apoiam cada post sem falhar.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>Veja como é por dentro</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Tela anterior">←</button><button class="btn b2" id="next" type="button" aria-label="Próxima tela">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Capturas de tela da extensão"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="Tela “Visão geral”"><figcaption><b>Visão geral</b> — segmentos e principais conclusões sobre o público</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="Tela “Ficha da pessoa”"><figcaption><b>Ficha da pessoa</b> — histórico de curtidas, pontuação, tags e nota</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="Tela “Perdas”"><figcaption><b>Perdas</b> — quem parou de curtir e a partir de qual post</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="Tela “Posts”"><figcaption><b>Posts</b> — melhor dia, horário e formato</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="Tela “Relatórios”"><figcaption><b>Relatórios</b> — relatório HTML, PDF e CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">Capturas com dados de demonstração.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>Cada pessoa recebe uma pontuação de 0 a 100 e um segmento</h2>
+      <p class="lead" style="margin:18px 0 28px">A pontuação considera tanto a atividade recente quanto todo o histórico, então uma curtida aleatória não torna ninguém “fiel”, e um post sem curtida não marca a pessoa como perdida.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>Fiéis</b><span>pontuação de 60 ou mais</span></div><div class="sr" style="--k:var(--warm)"><b>Ativos</b><span>os demais que estão ativos</span></div><div class="sr" style="--k:var(--new)"><b>Novos</b><span>primeira curtida nos últimos 5 posts</span></div><div class="sr" style="--k:var(--sleep)"><b>Inativos</b><span>5 ou mais posts recentes seguidos sem curtida</span></div><div class="sr" style="--k:var(--gone)"><b>Perdidos</b><span>10 ou mais seguidos, embora antes tenham curtido pelo menos 2 posts</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">Como a pontuação é calculada</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>Porcentagem de curtidas nos últimos 10 posts</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>Porcentagem de curtidas em todo o histórico</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>Quão recente é a última curtida</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">A parte de recência zera se a pessoa pulou 10 posts seguidos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>Três passos até o primeiro retrato do seu público</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Entre no Instagram pelo Chrome</h3><p>A extensão funciona dentro da sua sessão normal e faz as mesmas requisições que o próprio site. Ela nunca precisa do seu login ou senha.</p></div><div class="st"><span class="k">2</span><h3>Cole o link de um perfil</h3><p>Escolha quantos posts recentes analisar. 50 posts levam cerca de 2–3 minutos, com pausas entre as requisições.</p></div><div class="st"><span class="k">3</span><h3>Repita e compare</h3><p>A varredura rápida carrega só o que é novo. A varredura automática atualiza um perfil no máximo a cada 12 horas enquanto o Chrome está aberto.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>Tudo o que você precisa para trabalhar com seu público</h2></div>
+    <div class="feat"><div><b>Ficha da pessoa</b><p>Quantos posts curtiu e de quantos, primeira e última curtida, sequência sem curtir, tendência, miniaturas, tags e uma nota.</p></div><div><b>Perdas</b><p>Quem parou de curtir, depois de qual post mais gente saiu e quem voltou.</p></div><div><b>Análise de posts</b><p>Melhor dia, horário e formato, posts que trouxeram gente nova e posts curtidos principalmente pelo público fiel.</p></div><div><b>Mudanças entre varreduras</b><p>“+1 curtida de @nickname”, posts novos e indisponíveis, mudanças em curtidas e comentários.</p></div><div><b>Varredura automática e retomada</b><p>Os perfis se atualizam sozinhos. Se o Instagram interromper uma varredura por limite, o restante é carregado após 2, 4, 8 e 16 horas.</p></div><div><b>Notificações</b><p>“Não curtiu 3 posts seguidos”, “voltou”, “N novos ativos” no feed e como notificações do Chrome.</p></div><div><b>Comparação de perfis</b><p>Resumo de um grupo de perfis e sobreposição de público entre duas contas.</p></div><div><b>Relatórios e exportação</b><p>Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF e tabelas de pessoas e posts em CSV.</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Seus dados do Instagram ficam com você</h2>
+    <p class="lead" style="margin-top:16px">A extensão não tem servidor próprio. Tudo o que ela coleta fica no IndexedDB do seu navegador, e você pode exportar ou apagar tudo com um clique a qualquer momento. Detalhes na <a href="/privacy">política de privacidade</a>.</p>
+    <div class="pv"><div><b>Sem nuvem</b><p>Sem contas, sem analytics e sem compartilhar os dados coletados com terceiros. No Pro, só a chave de licença é verificada na Polar.</p></div><div><b>Sem senha</b><p>Usa a sessão do Instagram que já está aberta neste Chrome.</p></div><div><b>Exportação completa</b><p>Backup de todos os perfis e configurações em um único arquivo JSON.</p></div><div><b>Ritmo cuidadoso</b><p>Pausas de 1,5–3,5 s entre requisições; se o Instagram limitar, a ferramenta pausa sozinha por 6–24 horas.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>Transparência sobre o que dá e o que não dá para ver</h2>
+      <p class="lead" style="margin-top:18px">Em posts de outras pessoas, o Instagram na web mostra cerca de 100 pessoas que curtiram, mesmo quando há mais. O contador de curtidas é exato. Por isso cada conclusão tem um nível de confiabilidade, e alguém ausente de uma lista incompleta nunca é contado como “não curtiu”.</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>confirmado</b> — lista completa de curtidas e verificações de seguidores concluídas.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>provável</b> — algumas listas estão incompletas por causa do limite do Instagram, ou a pessoa não apareceu nas últimas verificações.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>não verificado</b> — ainda não há dados, então nenhuma conclusão é tirada.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>Comece grátis e libere tudo com uma única compra</h2>
+      <p class="lead">Sem assinatura: o Pro é pago uma vez e fica com você para sempre.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">Para testar no seu próprio perfil</p>
+        <ul><li>1 perfil</li><li>Os 20 posts mais recentes</li><li>Até 50 curtidas por post</li><li>Até 100 seguidores e seguindo</li><li>Todas as telas e conclusões</li></ul>
+        <a class="btn b2" href="#install">Instalar grátis</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">Promoção de Ano-Novo −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>pagamento único</span></p>
+        <p class="lim">Acesso completo para sempre</p>
+        <ul><li>Perfis, posts e varreduras ilimitados</li><li>Todas as curtidas e seguidores que o Instagram retorna</li><li>Varredura automática, retomada e notificações</li><li>Pontuação, perdas e análise de posts</li><li>Comparação de perfis e grupos</li><li>Relatórios, CSV e JSON, notas e tags</li><li>Todas as atualizações futuras</li></ul>
+        <a class="btn b1" href="#install">Garantir o Pro por $9.99</a>
+      </div>
+    </div>
+    <p class="note"><b>O pagamento via Polar será liberado junto com o lançamento na Chrome Web Store.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>Instale em um minuto</h2>
+      <p class="lead" style="margin-top:18px">Por enquanto a extensão é distribuída como arquivo compactado e instalada no modo de desenvolvedor. Ao atualizar, escolha a mesma pasta de antes e clique em ⟳ para manter todos os perfis salvos.</p>
+    </div>
+    <ol class="inst"><li><div><b>Descompacte o arquivo ZIP</b><p>Em qualquer pasta permanente que você não vá apagar.</p></div></li><li><div><b>Abra a página de extensões</b><p>Digite <code>chrome://extensions</code> e ative o “Modo do desenvolvedor” no canto superior direito.</p></div></li><li><div><b>Carregue a extensão descompactada</b><p>Selecione a pasta que contém <code>manifest.json</code>.</p></div></li><li><div><b>Clique no ícone da extensão</b><p>A página do scanner abre. Cole o link de um perfil e clique em “Analisar”.</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>Perguntas frequentes</h2></div>
+    <div><details><summary>É seguro para a minha conta?</summary><p>A extensão faz as mesmas requisições que o site faz quando você abre um perfil e a janela de “Curtidas”, com pausas entre elas. Ainda assim, qualquer coleta automática pode contrariar os termos do Instagram, então não faça varreduras com frequência demais. Se o Instagram limitar, a ferramenta para sozinha por 6–24 horas.</p></details><details><summary>Preciso informar login e senha?</summary><p>Não. Basta estar conectado ao Instagram no mesmo Chrome. A extensão nunca vê a sua senha.</p></details><details><summary>Por que faltam curtidas em alguns posts?</summary><p>Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”.</p></details><details><summary>Vídeos e Reels entram na análise?</summary><p>Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados.</p></details><details><summary>A varredura automática funciona com o Chrome fechado?</summary><p>Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha.</p></details><details><summary>Vou perder dados ao atualizar?</summary><p>Instale a nova versão na mesma pasta e clique em ⟳ na página de extensões. Antes de atualizar, você pode baixar um backup completo em JSON em “Configurações” → “Armazenamento”.</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>Veja seu público com outros olhos</h2>
+      <p>A primeira varredura leva alguns minutos, e a partir da segunda você já vê quem está chegando e quem está indo embora.</p>
+    </div>
+    <a class="btn" href="#install">Adicionar ao Chrome</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> é uma ferramenta independente. Não é afiliada, endossada nem patrocinada pelo Instagram, pela Meta Platforms ou pelo Google. Instagram é uma marca registrada da Meta Platforms, Inc.</p>
+    <p><a href="/privacy">Política de privacidade</a></p>
+    <p>A coleta automática de dados pode contrariar os termos do Instagram. Use em seus próprios perfis e não faça varreduras com frequência demais.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt" aria-current="page">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

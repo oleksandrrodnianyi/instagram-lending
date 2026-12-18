@@ -1,0 +1,157 @@
+{
+  "langName": "Français",
+  "meta": {
+    "title": "Likes Scanner for Instagram — qui aime vraiment vos posts",
+    "description": "Extension Chrome qui analyse les likes de vos publications Instagram et montre votre noyau d'audience, qui a arrêté de liker, qui est revenu et les nouveaux fans. Les données restent dans votre navigateur.",
+    "ogLocale": "fr_FR"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — retour en haut", "language": "Langue", "skip": "Aller au contenu" },
+  "nav": { "features": "Fonctionnalités", "screens": "Écrans", "privacy": "Confidentialité", "plans": "Tarifs", "faq": "FAQ", "install": "Installer" },
+  "hero": {
+    "pill": "Extension Chrome · version 3.2",
+    "h1": "Découvrez qui aime vraiment vos publications Instagram",
+    "lead": "Likes Scanner for Instagram rassemble les likes de vos publications et vous montre qui forme le noyau de votre audience, qui se refroidit, qui est parti et qui vient d'arriver. Chaque nouvelle analyse montre ce qui a changé.",
+    "cta1": "Ajouter à Chrome",
+    "cta2": "Comment ça marche",
+    "ticks": ["Les données restent dans votre navigateur", "Sans inscription ni mot de passe", "Export CSV, JSON et rapports"]
+  },
+  "mock": {
+    "aria": "L'écran Vue d'ensemble de l'extension",
+    "bar": "Likes Scanner · Vue d'ensemble",
+    "tabs": ["Vue d'ensemble", "Personnes", "Départs", "Publications", "Rapports"],
+    "title": "Vue d'ensemble @studio.mila",
+    "meta": "30 posts · 174 personnes",
+    "note": "Exemple d'écran avec des données de démonstration.",
+    "segs": ["noyau", "actifs", "nouveaux", "en veille", "partis"],
+    "cards": ["Likent moins", "Nouveaux fans actifs", "Revenus après une pause"]
+  },
+  "insights": {
+    "h2": "Pas un tableau de likes, mais des réponses claires sur votre audience",
+    "lead": "L'écran Vue d'ensemble répond directement aux questions pour lesquelles on fait habituellement défiler des listes à la main.",
+    "items": [
+      ["Likent moins", "Leur part de likes sur les 10 dernières publications a baissé de 30 points ou plus par rapport à avant."],
+      ["Ont arrêté de liker", "Ont liké au moins 2 publications mais ont manqué les 3 dernières ou plus d'affilée. Le seuil peut être de 3, 5 ou 10."],
+      ["Nouveaux fans actifs", "Ont liké pour la première fois parmi vos 5 dernières publications et ont déjà liké deux fois."],
+      ["Sont revenus", "Likent de nouveau après une pause de 3 publications ou plus."],
+      ["Vous les suivez, ils ne likent pas", "Les comptes que vous suivez qui n'ont liké aucune de vos 10 dernières publications."],
+      ["Noyau d'audience", "Les personnes avec un score d'engagement de 60 ou plus : celles qui soutiennent chaque publication."]
+    ]
+  },
+  "screens": {
+    "h2": "Un aperçu de l'intérieur",
+    "prev": "Écran précédent",
+    "next": "Écran suivant",
+    "galAria": "Captures d'écran de l'extension",
+    "note": "Captures avec des données de démonstration.",
+    "alt": "Écran « {name} »",
+    "shots": [
+      ["Vue d'ensemble", "segments et principaux constats sur l'audience"],
+      ["Fiche personne", "historique des likes, score, tags et note"],
+      ["Départs", "qui a arrêté de liker et à partir de quel post"],
+      ["Publications", "meilleur jour, heure et format"],
+      ["Rapports", "rapport HTML, PDF et CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Chaque personne reçoit un score de 0 à 100 et un segment",
+    "lead": "Le score d'engagement tient compte de l'activité récente comme de tout l'historique : un like isolé ne fait pas de quelqu'un un membre du « noyau », et une publication manquée ne le classe pas parmi les partis.",
+    "items": [
+      ["Noyau", "score de 60 ou plus"],
+      ["Actifs", "toutes les autres personnes actives"],
+      ["Nouveaux", "premier like parmi les 5 dernières publications"],
+      ["En veille", "5 publications récentes ou plus d'affilée sans like"],
+      ["Partis", "10 ou plus d'affilée, alors qu'ils avaient liké au moins 2 publications"]
+    ],
+    "scoreLabel": "Comment le score est calculé",
+    "bars": ["Part des likes sur les 10 dernières publications", "Part des likes sur tout l'historique", "Ancienneté du dernier like"],
+    "scoreNote": "La part « récence » retombe à zéro si la personne a manqué 10 publications d'affilée."
+  },
+  "how": {
+    "h2": "Trois étapes vers une première image de votre audience",
+    "steps": [
+      ["Connectez-vous à Instagram dans Chrome", "L'extension fonctionne dans votre session habituelle et envoie les mêmes requêtes que le site lui-même. Elle n'a jamais besoin de votre identifiant ni de votre mot de passe."],
+      ["Collez le lien d'un profil", "Choisissez combien de publications récentes vérifier. 50 publications prennent environ 2 à 3 minutes, avec des pauses entre les requêtes."],
+      ["Recommencez et comparez", "L'analyse rapide ne charge que les nouveautés. L'analyse automatique met à jour un profil au maximum une fois toutes les 12 heures, tant que Chrome est ouvert."]
+    ]
+  },
+  "features": {
+    "h2": "Tout ce qu'il faut pour travailler avec votre audience",
+    "items": [
+      ["Fiche personne", "Combien de publications likées sur combien, premier et dernier like, série sans like, tendance, miniatures, tags et note."],
+      ["Départs", "Qui a arrêté de liker, après quelle publication le plus de gens sont partis, et qui est revenu."],
+      ["Analyse des publications", "Meilleur jour, heure et format, publications qui ont attiré de nouvelles personnes et celles likées surtout par le noyau."],
+      ["Évolution entre les analyses", "« +1 like de @nickname », publications nouvelles et indisponibles, évolution des likes et des commentaires."],
+      ["Analyse automatique et reprise", "Les profils se mettent à jour seuls. Si Instagram interrompt une analyse à cause d'une limite, le reste est chargé après 2, 4, 8 et 16 heures."],
+      ["Notifications", "« 3 publications d'affilée sans like », « est revenu », « N nouveaux actifs » dans le fil et en notifications système de Chrome."],
+      ["Comparaison de profils", "Synthèse d'un groupe de profils et recoupement de l'audience entre deux comptes."],
+      ["Rapports et export", "Rapport HTML sur 7 jours, 30 jours ou toute la période avec graphiques, impression en PDF, tableaux des personnes et des publications en CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Vos données Instagram restent chez vous",
+    "lead": "L'extension n'a pas de serveur. Tout ce qu'elle collecte est stocké dans l'IndexedDB de votre navigateur, et vous pouvez l'exporter ou le supprimer en un clic à tout moment. Tous les détails dans la <a href=\"{privacyUrl}\">politique de confidentialité</a>.",
+    "items": [
+      ["Pas de cloud", "Ni compte, ni outil d'analyse, ni partage des données collectées avec des tiers. Pour Pro, seule la clé de licence est vérifiée auprès de Polar."],
+      ["Pas de mot de passe", "Elle utilise la session Instagram déjà ouverte dans ce Chrome."],
+      ["Export complet", "Sauvegarde de tous les profils et réglages dans un seul fichier JSON."],
+      ["Rythme raisonnable", "Pauses de 1,5 à 3,5 s entre les requêtes ; si Instagram vous limite, l'outil se met en pause seul pendant 6 à 24 heures."]
+    ]
+  },
+  "honest": {
+    "h2": "En toute transparence sur ce qui est visible ou non",
+    "lead": "Pour les publications des autres, Instagram sur le web n'affiche qu'environ 100 personnes ayant liké, même s'il y en a davantage. Le compteur de likes, lui, est exact. C'est pourquoi chaque constat a un niveau de fiabilité, et l'absence de quelqu'un dans une liste incomplète ne compte jamais comme « n'a pas liké ».",
+    "items": [
+      ["certain", "liste complète des likes et vérifications des abonnements terminées."],
+      ["probable", "certaines listes sont incomplètes à cause de la limite d'Instagram, ou la personne n'apparaissait pas lors des dernières vérifications."],
+      ["non vérifié", "pas encore de données, aucune conclusion n'est tirée."]
+    ]
+  },
+  "plans": {
+    "h2": "Commencez gratuitement, débloquez tout en un seul achat",
+    "lead": "Sans abonnement : Pro se paie une fois et reste à vous pour toujours.",
+    "free": {
+      "lim": "Pour essayer sur votre propre profil",
+      "items": ["1 profil", "Les 20 publications les plus récentes", "Jusqu'à 50 likes par publication", "Jusqu'à 100 abonnés et abonnements", "Tous les écrans et constats"],
+      "btn": "Installer gratuitement"
+    },
+    "pro": {
+      "tag": "Promo du Nouvel An −67 %",
+      "once": "paiement unique",
+      "lim": "Accès complet à vie",
+      "items": ["Profils, publications et analyses illimités", "Tous les likes et abonnés renvoyés par Instagram", "Analyse automatique, reprise et notifications", "Score, départs et analyse des publications", "Comparaison de profils et groupes", "Rapports, CSV et JSON, notes et tags", "Toutes les futures mises à jour"],
+      "btn": "Passer à Pro pour $9.99"
+    },
+    "note": "<b>Le paiement via Polar ouvrira en même temps que la sortie sur le Chrome Web Store.</b> Après le paiement, vous recevrez une clé de licence à saisir dans l'extension. Tout ce que vous avez collecté en Free est conservé ; les limites disparaissent simplement."
+  },
+  "install": {
+    "h2": "Installation en une minute",
+    "lead": "Pour l'instant, l'extension est distribuée sous forme d'archive et s'installe en mode développeur. Lors d'une mise à jour, choisissez le même dossier qu'avant et cliquez sur ⟳ pour conserver tous les profils enregistrés.",
+    "steps": [
+      ["Décompressez l'archive ZIP", "Dans un dossier permanent que vous ne supprimerez pas."],
+      ["Ouvrez la page des extensions", "Tapez <code>chrome://extensions</code> et activez le « Mode développeur » en haut à droite."],
+      ["Chargez l'extension non empaquetée", "Sélectionnez le dossier qui contient <code>manifest.json</code>."],
+      ["Cliquez sur l'icône de l'extension", "La page de l'outil s'ouvre. Collez le lien d'un profil et cliquez sur « Analyser »."]
+    ]
+  },
+  "faq": {
+    "h2": "Questions fréquentes",
+    "items": [
+      ["Est-ce sans risque pour mon compte ?", "L'extension envoie les mêmes requêtes que le site lorsque vous ouvrez un profil et la fenêtre « J'aime », avec des pauses entre elles. Toute collecte automatique peut néanmoins aller à l'encontre des conditions d'Instagram : n'analysez donc pas trop souvent. Si Instagram vous limite, l'outil s'arrête seul pendant 6 à 24 heures."],
+      ["Dois-je saisir mon identifiant et mon mot de passe ?", "Non. Il suffit d'être connecté à Instagram dans le même Chrome. L'extension ne voit jamais votre mot de passe."],
+      ["Pourquoi manque-t-il des likes sur certaines publications ?", "Pour les publications des autres, Instagram sur le web renvoie environ 100 noms. Le reste est inaccessible, que ce soit sur le site ou via l'extension. Ces publications sont signalées, et les constats qui en découlent ont le statut « probable »."],
+      ["Les vidéos et les Reels sont-ils pris en compte ?", "Pas encore : les photos et carrousels de photos sont analysés. Les vidéos et les Reels sont ignorés."],
+      ["L'analyse automatique fonctionne-t-elle quand Chrome est fermé ?", "Non. Elle vérifie le planning toutes les 30 minutes tant que Chrome est ouvert et analyse un profil par passage dans un onglet en arrière-plan qui se ferme tout seul."],
+      ["Vais-je perdre mes données lors d'une mise à jour ?", "Installez la nouvelle version dans le même dossier et cliquez sur ⟳ sur la page des extensions. Avant la mise à jour, vous pouvez télécharger une sauvegarde complète en JSON dans « Paramètres » → « Stockage »."]
+    ]
+  },
+  "cta": {
+    "h2": "Voyez votre audience sous un nouveau jour",
+    "p": "La première analyse prend quelques minutes, et dès la deuxième vous verrez qui arrive et qui s'en va.",
+    "btn": "Ajouter à Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> est un outil indépendant. Il n'est ni affilié, ni approuvé, ni sponsorisé par Instagram, Meta Platforms ou Google. Instagram est une marque de Meta Platforms, Inc.",
+    "privacyLink": "Politique de confidentialité",
+    "tos": "La collecte automatique de données peut aller à l'encontre des conditions d'Instagram. Utilisez l'outil pour vos propres profils et ne lancez pas d'analyses trop souvent."
+  }
+}

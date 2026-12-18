@@ -1,0 +1,157 @@
+{
+  "langName": "Bahasa Indonesia",
+  "meta": {
+    "title": "Likes Scanner for Instagram — lihat siapa yang benar-benar menyukai postinganmu",
+    "description": "Ekstensi Chrome yang menganalisis like di postingan Instagram-mu dan menunjukkan audiens inti, siapa yang berhenti memberi like, siapa yang kembali, dan penggemar baru. Data tetap di browser-mu.",
+    "ogLocale": "id_ID"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — kembali ke atas", "language": "Bahasa", "skip": "Lompat ke konten" },
+  "nav": { "features": "Fitur", "screens": "Tampilan", "privacy": "Privasi", "plans": "Harga", "faq": "FAQ", "install": "Pasang" },
+  "hero": {
+    "pill": "Ekstensi Chrome · versi 3.2",
+    "h1": "Cari tahu siapa yang benar-benar menyukai postingan Instagram-mu",
+    "lead": "Likes Scanner for Instagram mengumpulkan like dari postinganmu dan menunjukkan siapa audiens intimu, siapa yang mulai dingin, siapa yang pergi, dan siapa yang baru datang. Setiap pemindaian baru menunjukkan apa yang berubah.",
+    "cta1": "Tambahkan ke Chrome",
+    "cta2": "Cara kerjanya",
+    "ticks": ["Data hanya di browser-mu", "Tanpa daftar dan tanpa kata sandi", "Ekspor ke CSV, JSON, dan laporan"]
+  },
+  "mock": {
+    "aria": "Layar Ringkasan di ekstensi",
+    "bar": "Likes Scanner · Ringkasan",
+    "tabs": ["Ringkasan", "Orang", "Yang pergi", "Postingan", "Laporan"],
+    "title": "Ringkasan @studio.mila",
+    "meta": "30 postingan · 174 orang",
+    "note": "Contoh layar dengan data demo.",
+    "segs": ["inti", "aktif", "baru", "pasif", "pergi"],
+    "cards": ["Makin jarang memberi like", "Penggemar aktif baru", "Kembali setelah jeda"]
+  },
+  "insights": {
+    "h2": "Bukan tabel like, tapi jawaban jelas tentang audiensmu",
+    "lead": "Layar Ringkasan langsung menjawab pertanyaan yang biasanya membuatmu menggulir daftar satu per satu.",
+    "items": [
+      ["Makin jarang memberi like", "Porsi like mereka di 10 postingan terakhir turun 30 poin persentase atau lebih dibanding sebelumnya."],
+      ["Berhenti memberi like", "Pernah menyukai setidaknya 2 postingan, tetapi melewatkan 3 postingan terakhir atau lebih berturut-turut. Ambangnya bisa 3, 5, atau 10."],
+      ["Penggemar aktif baru", "Pertama kali memberi like di 5 postingan terakhirmu dan sudah memberi like dua kali."],
+      ["Kembali", "Memberi like lagi setelah jeda 3 postingan atau lebih."],
+      ["Kamu mengikuti, mereka tidak memberi like", "Akun yang kamu ikuti tanpa satu pun like di 10 postingan terakhirmu."],
+      ["Audiens inti", "Orang dengan skor keterlibatan 60 ke atas: mereka yang konsisten mendukung setiap postingan."]
+    ]
+  },
+  "screens": {
+    "h2": "Begini tampilannya di dalam",
+    "prev": "Tampilan sebelumnya",
+    "next": "Tampilan berikutnya",
+    "galAria": "Tangkapan layar ekstensi",
+    "note": "Tangkapan layar dengan data demo.",
+    "alt": "Layar “{name}”",
+    "shots": [
+      ["Ringkasan", "segmen dan kesimpulan utama tentang audiens"],
+      ["Kartu orang", "riwayat like, skor, tag, dan catatan"],
+      ["Yang pergi", "siapa yang berhenti memberi like dan sejak postingan mana"],
+      ["Postingan", "hari, jam, dan format terbaik"],
+      ["Laporan", "laporan HTML, PDF, dan CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Setiap orang mendapat skor 0 sampai 100 dan segmennya sendiri",
+    "lead": "Skor keterlibatan memperhitungkan aktivitas terbaru sekaligus seluruh riwayat, jadi satu like acak tidak menjadikan seseorang “inti”, dan satu postingan yang terlewat tidak membuatnya dianggap pergi.",
+    "items": [
+      ["Inti", "skor 60 ke atas"],
+      ["Aktif", "semua yang aktif lainnya"],
+      ["Baru", "like pertama di 5 postingan terakhir"],
+      ["Pasif", "5 postingan terbaru atau lebih berturut-turut tanpa like"],
+      ["Pergi", "10 atau lebih berturut-turut, padahal sebelumnya menyukai setidaknya 2 postingan"]
+    ],
+    "scoreLabel": "Cara skor dihitung",
+    "bars": ["Porsi like di 10 postingan terakhir", "Porsi like sepanjang waktu", "Seberapa baru like terakhir"],
+    "scoreNote": "Komponen kebaruan menjadi nol jika seseorang melewatkan 10 postingan berturut-turut."
+  },
+  "how": {
+    "h2": "Tiga langkah menuju gambaran pertama audiensmu",
+    "steps": [
+      ["Masuk ke Instagram di Chrome", "Ekstensi bekerja di sesimu yang biasa dan mengirim permintaan yang sama seperti situsnya sendiri. Ekstensi tidak pernah butuh nama pengguna atau kata sandimu."],
+      ["Tempel tautan profil", "Pilih berapa banyak postingan terbaru yang dicek. 50 postingan butuh sekitar 2–3 menit, dengan jeda di antara permintaan."],
+      ["Ulangi dan bandingkan", "Pemindaian cepat hanya memuat yang baru. Pemindaian otomatis memperbarui profil paling sering setiap 12 jam selama Chrome terbuka."]
+    ]
+  },
+  "features": {
+    "h2": "Semua yang kamu butuhkan untuk mengelola audiens",
+    "items": [
+      ["Kartu orang", "Berapa postingan yang disukai dari berapa, like pertama dan terakhir, rangkaian terlewat, tren, thumbnail, tag, dan catatan."],
+      ["Yang pergi", "Siapa yang berhenti memberi like, setelah postingan mana paling banyak orang pergi, dan siapa yang kembali."],
+      ["Analitik postingan", "Hari, jam, dan format terbaik, postingan yang mendatangkan orang baru, dan postingan yang terutama disukai audiens inti."],
+      ["Perubahan antarpemindaian", "“+1 like dari @nickname”, postingan baru dan yang tidak tersedia, perubahan like dan komentar."],
+      ["Pemindaian otomatis dan lanjutan", "Profil diperbarui sendiri. Jika Instagram memotong pemindaian karena batas, sisanya dimuat setelah 2, 4, 8, dan 16 jam."],
+      ["Notifikasi", "“Melewatkan 3 postingan berturut-turut”, “kembali”, “N aktif baru” di feed dan sebagai notifikasi sistem Chrome."],
+      ["Perbandingan profil", "Ringkasan untuk sekelompok profil dan irisan audiens dua akun."],
+      ["Laporan dan ekspor", "Laporan HTML untuk 7 hari, 30 hari, atau sepanjang waktu dengan grafik, cetak ke PDF, tabel orang dan postingan dalam CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Data Instagram-mu tetap milikmu",
+    "lead": "Ekstensi ini tidak punya server sendiri. Semua yang dikumpulkannya disimpan di IndexedDB browser-mu, dan kamu bisa mengekspor atau menghapusnya dengan satu klik kapan saja. Detailnya ada di <a href=\"{privacyUrl}\">kebijakan privasi</a>.",
+    "items": [
+      ["Tanpa cloud", "Tanpa akun, tanpa analitik, tanpa berbagi data yang dikumpulkan ke pihak ketiga. Untuk Pro, hanya kunci lisensi yang diperiksa di Polar."],
+      ["Tanpa kata sandi", "Menggunakan sesi Instagram yang sudah terbuka di Chrome ini."],
+      ["Ekspor lengkap", "Cadangan semua profil dan pengaturan dalam satu file JSON."],
+      ["Tempo hati-hati", "Jeda 1,5–3,5 detik di antara permintaan; jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."]
+    ]
+  },
+  "honest": {
+    "h2": "Jujur soal apa yang terlihat dan tidak",
+    "lead": "Untuk postingan orang lain, Instagram versi web hanya menampilkan sekitar 100 orang yang memberi like, meskipun jumlahnya lebih banyak. Jumlah like-nya sendiri akurat. Karena itu setiap kesimpulan punya status keandalan, dan seseorang yang tidak ada di daftar yang tidak lengkap tidak pernah dihitung sebagai “tidak memberi like”.",
+    "items": [
+      ["pasti", "daftar like lengkap dan pengecekan pengikut selesai."],
+      ["kemungkinan", "sebagian daftar tidak lengkap karena batas Instagram, atau orang tersebut tidak muncul di pengecekan terakhir."],
+      ["belum dicek", "belum ada data, jadi tidak ada kesimpulan."]
+    ]
+  },
+  "plans": {
+    "h2": "Mulai gratis, buka semuanya dengan satu kali beli",
+    "lead": "Tanpa langganan: Pro dibayar sekali dan jadi milikmu selamanya.",
+    "free": {
+      "lim": "Untuk mencoba di profilmu sendiri",
+      "items": ["1 profil", "20 postingan terbaru", "Hingga 50 like per postingan", "Hingga 100 pengikut dan yang diikuti", "Semua tampilan dan kesimpulan"],
+      "btn": "Pasang gratis"
+    },
+    "pro": {
+      "tag": "Diskon Tahun Baru −67%",
+      "once": "bayar sekali",
+      "lim": "Akses penuh selamanya",
+      "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, CSV dan JSON, catatan dan tag", "Semua pembaruan mendatang"],
+      "btn": "Dapatkan Pro seharga $9.99"
+    },
+    "note": "<b>Pembayaran lewat Polar dibuka bersamaan dengan rilis di Chrome Web Store.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
+  },
+  "install": {
+    "h2": "Terpasang dalam satu menit",
+    "lead": "Untuk sementara ekstensi dibagikan sebagai arsip dan dipasang dalam mode pengembang. Saat memperbarui, pilih folder yang sama seperti sebelumnya dan tekan ⟳ agar semua profil tersimpan tetap ada.",
+    "steps": [
+      ["Ekstrak arsip ZIP", "Ke folder permanen yang tidak akan kamu hapus."],
+      ["Buka halaman ekstensi", "Ketik <code>chrome://extensions</code> dan aktifkan “Mode pengembang” di kanan atas."],
+      ["Muat ekstensi yang sudah diekstrak", "Pilih folder yang berisi <code>manifest.json</code>."],
+      ["Klik ikon ekstensi", "Halaman pemindai akan terbuka. Tempel tautan profil dan tekan “Pindai”."]
+    ]
+  },
+  "faq": {
+    "h2": "Pertanyaan umum",
+    "items": [
+      ["Apakah aman untuk akunku?", "Ekstensi mengirim permintaan yang sama seperti situs saat kamu membuka profil dan jendela “Suka”, dengan jeda di antaranya. Meski begitu, pengumpulan data otomatis apa pun bisa bertentangan dengan ketentuan Instagram, jadi jangan memindai terlalu sering. Jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."],
+      ["Apakah aku perlu memasukkan nama pengguna dan kata sandi?", "Tidak. Cukup masuk ke Instagram di Chrome yang sama. Ekstensi tidak pernah melihat kata sandimu."],
+      ["Kenapa di beberapa postingan tidak semua pemberi like muncul?", "Untuk postingan orang lain, Instagram versi web hanya mengembalikan sekitar 100 nama. Sisanya tidak bisa diambil, baik di situs maupun lewat ekstensi. Postingan seperti itu ditandai, dan kesimpulan darinya mendapat status “kemungkinan”."],
+      ["Apakah video dan Reels ikut dihitung?", "Belum: yang dipindai adalah foto dan carousel foto. Video dan Reels dilewati."],
+      ["Apakah pemindaian otomatis berjalan saat Chrome ditutup?", "Tidak. Pemindaian otomatis memeriksa jadwal setiap 30 menit selama Chrome terbuka dan memindai satu profil per putaran di tab latar belakang yang menutup sendiri."],
+      ["Apakah data hilang saat memperbarui?", "Pasang versi baru di folder yang sama dan tekan ⟳ di halaman ekstensi. Sebelum memperbarui, kamu bisa mengunduh cadangan JSON lengkap di “Pengaturan” → “Penyimpanan”."]
+    ]
+  },
+  "cta": {
+    "h2": "Lihat audiensmu dengan cara baru",
+    "p": "Pemindaian pertama hanya butuh beberapa menit, dan sejak pemindaian kedua kamu akan melihat siapa yang datang dan siapa yang pergi.",
+    "btn": "Tambahkan ke Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> adalah alat independen. Tidak berafiliasi dengan, didukung, atau disponsori oleh Instagram, Meta Platforms, maupun Google. Instagram adalah merek dagang Meta Platforms, Inc.",
+    "privacyLink": "Kebijakan privasi",
+    "tos": "Pengumpulan data otomatis bisa bertentangan dengan ketentuan Instagram. Gunakan untuk profilmu sendiri dan jangan memindai terlalu sering."
+  }
+}

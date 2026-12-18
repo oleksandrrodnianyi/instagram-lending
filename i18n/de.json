@@ -1,0 +1,157 @@
+{
+  "langName": "Deutsch",
+  "meta": {
+    "title": "Likes Scanner for Instagram — wer deine Posts wirklich liked",
+    "description": "Chrome-Erweiterung, die die Likes deiner Instagram-Beiträge auswertet: Kern-Community, wer nicht mehr liked, wer zurück ist und neue Fans. Die Daten bleiben in deinem Browser.",
+    "ogLocale": "de_DE"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — nach oben", "language": "Sprache", "skip": "Zum Inhalt" },
+  "nav": { "features": "Funktionen", "screens": "Ansichten", "privacy": "Datenschutz", "plans": "Preise", "faq": "FAQ", "install": "Installieren" },
+  "hero": {
+    "pill": "Chrome-Erweiterung · Version 3.2",
+    "h1": "Finde heraus, wer deine Instagram-Beiträge wirklich liked",
+    "lead": "Likes Scanner for Instagram sammelt die Likes deiner Beiträge und zeigt, wer zu deiner Kern-Community gehört, wer abkühlt, wer weg ist und wer gerade neu dazugekommen ist. Jeder weitere Scan zeigt, was sich verändert hat.",
+    "cta1": "Zu Chrome hinzufügen",
+    "cta2": "So funktioniert's",
+    "ticks": ["Daten bleiben in deinem Browser", "Ohne Registrierung und Passwort", "Export als CSV, JSON und Bericht"]
+  },
+  "mock": {
+    "aria": "Die Übersicht in der Erweiterung",
+    "bar": "Likes Scanner · Übersicht",
+    "tabs": ["Übersicht", "Personen", "Abwanderung", "Beiträge", "Berichte"],
+    "title": "Übersicht @studio.mila",
+    "meta": "30 Beiträge · 174 Personen",
+    "note": "Beispielansicht mit Demodaten.",
+    "segs": ["Kern", "aktiv", "neu", "inaktiv", "weg"],
+    "cards": ["Liken weniger", "Neue aktive Fans", "Nach einer Pause zurück"]
+  },
+  "insights": {
+    "h2": "Keine Like-Tabelle, sondern klare Antworten über deine Community",
+    "lead": "Die Übersicht beantwortet die Fragen, für die man sonst Listen von Hand durchscrollt.",
+    "items": [
+      ["Liken weniger", "Ihr Like-Anteil bei den letzten 10 Beiträgen ist um 30 Prozentpunkte oder mehr gegenüber früher gesunken."],
+      ["Liken nicht mehr", "Haben mindestens 2 Beiträge geliked, aber die letzten 3 oder mehr in Folge ausgelassen. Die Schwelle lässt sich auf 3, 5 oder 10 setzen."],
+      ["Neue aktive Fans", "Haben bei deinen letzten 5 Beiträgen zum ersten Mal geliked und das schon zweimal."],
+      ["Sind zurück", "Liken wieder nach einer Pause von 3 oder mehr Beiträgen."],
+      ["Du folgst ihnen, sie liken nicht", "Accounts, denen du folgst, ohne einen einzigen Like bei deinen letzten 10 Beiträgen."],
+      ["Kern-Community", "Personen mit einem Engagement-Score ab 60: die, die jeden Beitrag zuverlässig unterstützen."]
+    ]
+  },
+  "screens": {
+    "h2": "So sieht es von innen aus",
+    "prev": "Vorherige Ansicht",
+    "next": "Nächste Ansicht",
+    "galAria": "Screenshots der Erweiterung",
+    "note": "Screenshots mit Demodaten.",
+    "alt": "Ansicht „{name}“",
+    "shots": [
+      ["Übersicht", "Segmente und die wichtigsten Erkenntnisse zur Community"],
+      ["Personenkarte", "Like-Verlauf, Score, Tags und Notiz"],
+      ["Abwanderung", "wer nicht mehr liked und ab welchem Beitrag"],
+      ["Beiträge", "bester Tag, beste Uhrzeit und bestes Format"],
+      ["Berichte", "HTML-Bericht, PDF und CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Jede Person bekommt einen Score von 0 bis 100 und ein Segment",
+    "lead": "Der Engagement-Score berücksichtigt aktuelle Aktivität und den gesamten Verlauf. Ein zufälliger Like macht niemanden zum „Kern“, und ein verpasster Beitrag stempelt niemanden als weg ab.",
+    "items": [
+      ["Kern", "Score ab 60"],
+      ["Aktiv", "alle übrigen Aktiven"],
+      ["Neu", "erster Like bei den letzten 5 Beiträgen"],
+      ["Inaktiv", "5 oder mehr aktuelle Beiträge in Folge ohne Like"],
+      ["Weg", "10 oder mehr in Folge, obwohl früher mindestens 2 Beiträge geliked wurden"]
+    ],
+    "scoreLabel": "So wird der Score berechnet",
+    "bars": ["Like-Anteil bei den letzten 10 Beiträgen", "Like-Anteil über den gesamten Zeitraum", "Wie aktuell der letzte Like ist"],
+    "scoreNote": "Der Aktualitätswert fällt auf null, wenn jemand 10 Beiträge in Folge ausgelassen hat."
+  },
+  "how": {
+    "h2": "In drei Schritten zum ersten Bild deiner Community",
+    "steps": [
+      ["Bei Instagram in Chrome anmelden", "Die Erweiterung arbeitet in deiner normalen Sitzung und stellt dieselben Anfragen wie die Website selbst. Login und Passwort braucht sie nie."],
+      ["Profil-Link einfügen", "Wähle, wie viele aktuelle Beiträge geprüft werden. 50 Beiträge dauern etwa 2–3 Minuten, mit Pausen zwischen den Anfragen."],
+      ["Wiederholen und vergleichen", "Der Schnellscan lädt nur Neues nach. Der Autoscan aktualisiert ein Profil höchstens alle 12 Stunden, solange Chrome geöffnet ist."]
+    ]
+  },
+  "features": {
+    "h2": "Alles, was du für die Arbeit mit deiner Community brauchst",
+    "items": [
+      ["Personenkarte", "Wie viele Beiträge von wie vielen geliked, erster und letzter Like, Serie ohne Like, Trend, Miniaturansichten, Tags und Notiz."],
+      ["Abwanderung", "Wer nicht mehr liked, nach welchem Beitrag die meisten gegangen sind und wer zurückgekommen ist."],
+      ["Beitragsanalyse", "Bester Tag, beste Uhrzeit und bestes Format, Beiträge, die neue Leute gebracht haben, und Beiträge, die vor allem der Kern geliked hat."],
+      ["Änderungen zwischen Scans", "„+1 Like von @nickname“, neue und nicht mehr verfügbare Beiträge, Änderungen bei Likes und Kommentaren."],
+      ["Autoscan und Fortsetzen", "Profile aktualisieren sich selbst. Bricht Instagram einen Scan wegen eines Limits ab, wird der Rest nach 2, 4, 8 und 16 Stunden nachgeladen."],
+      ["Benachrichtigungen", "„3 Beiträge in Folge nicht geliked“, „ist zurück“, „N neue Aktive“ im Feed und als Chrome-Systembenachrichtigung."],
+      ["Profilvergleich", "Zusammenfassung für eine Gruppe von Profilen und Überschneidung der Communities zweier Accounts."],
+      ["Berichte und Export", "HTML-Bericht für 7 Tage, 30 Tage oder den gesamten Zeitraum mit Diagrammen, Druck als PDF, Personen- und Beitragstabellen als CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Deine Instagram-Daten bleiben bei dir",
+    "lead": "Die Erweiterung hat keinen eigenen Server. Alles, was sie sammelt, liegt in der IndexedDB deines Browsers, und du kannst es jederzeit mit einem Klick exportieren oder löschen. Details in der <a href=\"{privacyUrl}\">Datenschutzerklärung</a>.",
+    "items": [
+      ["Keine Cloud", "Keine Konten, kein Tracking, keine Weitergabe der gesammelten Daten an Dritte. Bei Pro wird nur der Lizenzschlüssel bei Polar geprüft."],
+      ["Kein Passwort", "Es wird die Instagram-Sitzung genutzt, die in diesem Chrome bereits offen ist."],
+      ["Vollständiger Export", "Sicherung aller Profile und Einstellungen in einer einzigen JSON-Datei."],
+      ["Schonendes Tempo", "1,5–3,5 s Pause zwischen Anfragen; bei einem Limit durch Instagram pausiert der Scanner selbstständig 6–24 Stunden."]
+    ]
+  },
+  "honest": {
+    "h2": "Ehrlich darüber, was sichtbar ist und was nicht",
+    "lead": "Bei fremden Beiträgen zeigt Instagram im Web nur etwa 100 Personen, die geliked haben, auch wenn es mehr sind. Die Like-Zahl selbst ist exakt. Deshalb hat jede Aussage einen Verlässlichkeitsstatus, und wer in einer unvollständigen Liste fehlt, gilt nie als „hat nicht geliked“.",
+    "items": [
+      ["sicher", "vollständige Like-Liste und abgeschlossene Follower-Prüfungen."],
+      ["wahrscheinlich", "einige Listen sind wegen des Instagram-Limits unvollständig, oder die Person fehlte bei den letzten Prüfungen."],
+      ["nicht geprüft", "noch keine Daten, daher keine Aussage."]
+    ]
+  },
+  "plans": {
+    "h2": "Kostenlos starten, alles mit einem Kauf freischalten",
+    "lead": "Kein Abo: Pro wird einmal bezahlt und gehört dir für immer.",
+    "free": {
+      "lim": "Zum Ausprobieren mit deinem eigenen Profil",
+      "items": ["1 Profil", "Die 20 neuesten Beiträge", "Bis zu 50 Likes pro Beitrag", "Bis zu 100 Follower und Gefolgte", "Alle Ansichten und Auswertungen"],
+      "btn": "Kostenlos installieren"
+    },
+    "pro": {
+      "tag": "Neujahrsangebot −67 %",
+      "once": "Einmalzahlung",
+      "lim": "Voller Zugriff für immer",
+      "items": ["Unbegrenzt Profile, Beiträge und Scans", "Alle Likes und Follower, die Instagram liefert", "Autoscan, Fortsetzen und Benachrichtigungen", "Scoring, Abwanderung und Beitragsanalyse", "Profilvergleich und Gruppen", "Berichte, CSV und JSON, Notizen und Tags", "Alle künftigen Updates"],
+      "btn": "Pro für $9.99 holen"
+    },
+    "note": "<b>Die Zahlung über Polar startet zusammen mit dem Release im Chrome Web Store.</b> Nach dem Kauf erhältst du einen Lizenzschlüssel, den du in der Erweiterung eingibst. Alles, was du mit Free gesammelt hast, bleibt erhalten; die Limits fallen einfach weg."
+  },
+  "install": {
+    "h2": "In einer Minute installiert",
+    "lead": "Vorerst wird die Erweiterung als Archiv verteilt und im Entwicklermodus installiert. Wähle beim Update denselben Ordner wie zuvor und klicke auf ⟳, damit alle gespeicherten Profile erhalten bleiben.",
+    "steps": [
+      ["ZIP-Archiv entpacken", "In einen dauerhaften Ordner, den du nicht löschst."],
+      ["Erweiterungsseite öffnen", "Gib <code>chrome://extensions</code> ein und aktiviere oben rechts den „Entwicklermodus“."],
+      ["Entpackte Erweiterung laden", "Wähle den Ordner mit der Datei <code>manifest.json</code>."],
+      ["Auf das Erweiterungssymbol klicken", "Die Scanner-Seite öffnet sich. Füge einen Profil-Link ein und klicke auf „Scannen“."]
+    ]
+  },
+  "faq": {
+    "h2": "Häufige Fragen",
+    "items": [
+      ["Ist das sicher für meinen Account?", "Die Erweiterung stellt dieselben Anfragen wie die Website, wenn du ein Profil und das Fenster „Gefällt mir“ öffnest, und macht Pausen dazwischen. Trotzdem kann jede automatisierte Erfassung gegen die Nutzungsbedingungen von Instagram verstoßen, also scanne nicht zu oft. Bei einem Limit durch Instagram stoppt der Scanner selbstständig für 6–24 Stunden."],
+      ["Muss ich Login und Passwort eingeben?", "Nein. Du musst nur im selben Chrome bei Instagram angemeldet sein. Die Erweiterung sieht dein Passwort nie."],
+      ["Warum fehlen bei manchen Beiträgen Likes?", "Bei fremden Beiträgen liefert Instagram im Web etwa 100 Namen. Die übrigen lassen sich weder auf der Website noch über die Erweiterung abrufen. Solche Beiträge werden markiert, und Aussagen dazu erhalten den Status „wahrscheinlich“."],
+      ["Werden Videos und Reels berücksichtigt?", "Noch nicht: Gescannt werden Fotos und Foto-Karussells. Videos und Reels werden übersprungen."],
+      ["Funktioniert der Autoscan bei geschlossenem Chrome?", "Nein. Der Autoscan prüft den Zeitplan alle 30 Minuten, solange Chrome geöffnet ist, und scannt pro Durchlauf ein Profil in einem Hintergrund-Tab, der sich selbst schließt."],
+      ["Verliere ich bei einem Update Daten?", "Installiere die neue Version in denselben Ordner und klicke auf der Erweiterungsseite auf ⟳. Vor dem Update kannst du unter „Einstellungen“ → „Speicher“ eine vollständige JSON-Sicherung herunterladen."]
+    ]
+  },
+  "cta": {
+    "h2": "Sieh deine Community mit neuen Augen",
+    "p": "Der erste Scan dauert ein paar Minuten, ab dem zweiten siehst du, wer kommt und wer geht.",
+    "btn": "Zu Chrome hinzufügen"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> ist ein unabhängiges Tool. Es steht in keiner Verbindung zu Instagram, Meta Platforms oder Google und wird von ihnen weder unterstützt noch gesponsert. Instagram ist eine Marke der Meta Platforms, Inc.",
+    "privacyLink": "Datenschutzerklärung",
+    "tos": "Automatisierte Datenerfassung kann gegen die Nutzungsbedingungen von Instagram verstoßen. Nutze das Tool für deine eigenen Profile und scanne nicht zu oft."
+  }
+}

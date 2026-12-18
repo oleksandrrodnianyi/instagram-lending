@@ -1,0 +1,157 @@
+{
+  "langName": "Svenska",
+  "meta": {
+    "title": "Likes Scanner for Instagram — se vem som verkligen gillar dina inlägg",
+    "description": "Chrome-tillägg som analyserar gillamarkeringarna på dina Instagram-inlägg och visar din kärnpublik, vem som slutat gilla, vem som kommit tillbaka och nya fans. Datan stannar i din webbläsare.",
+    "ogLocale": "sv_SE"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — till toppen", "language": "Språk", "skip": "Hoppa till innehållet" },
+  "nav": { "features": "Funktioner", "screens": "Vyer", "privacy": "Integritet", "plans": "Priser", "faq": "Frågor", "install": "Installera" },
+  "hero": {
+    "pill": "Chrome-tillägg · version 3.2",
+    "h1": "Ta reda på vem som verkligen gillar dina Instagram-inlägg",
+    "lead": "Likes Scanner for Instagram samlar in gillamarkeringarna på dina inlägg och visar vilka som är din kärnpublik, vilka som svalnar, vilka som har lämnat och vilka som just har kommit. Varje ny skanning visar vad som har ändrats.",
+    "cta1": "Lägg till i Chrome",
+    "cta2": "Så fungerar det",
+    "ticks": ["Datan stannar i din webbläsare", "Ingen registrering, inga lösenord", "Export till CSV, JSON och rapport"]
+  },
+  "mock": {
+    "aria": "Översiktsvyn i tillägget",
+    "bar": "Likes Scanner · Översikt",
+    "tabs": ["Översikt", "Personer", "Bortfall", "Inlägg", "Rapporter"],
+    "title": "Översikt @studio.mila",
+    "meta": "30 inlägg · 174 personer",
+    "note": "Exempelvy med demodata.",
+    "segs": ["kärna", "aktiva", "nya", "vilande", "borta"],
+    "cards": ["Gillar mindre", "Nya aktiva fans", "Tillbaka efter en paus"]
+  },
+  "insights": {
+    "h2": "Ingen tabell med gillningar, utan tydliga svar om din publik",
+    "lead": "Översikten svarar direkt på de frågor man annars bläddrar igenom listor för hand för att besvara.",
+    "items": [
+      ["Gillar mindre", "Deras andel gillningar på de senaste 10 inläggen har sjunkit med 30 procentenheter eller mer jämfört med tidigare."],
+      ["Har slutat gilla", "Har gillat minst 2 inlägg men hoppat över de senaste 3 eller fler i rad. Gränsen kan sättas till 3, 5 eller 10."],
+      ["Nya aktiva fans", "Gillade för första gången bland dina senaste 5 inlägg och har redan gjort det två gånger."],
+      ["Är tillbaka", "Gillar igen efter ett uppehåll på 3 inlägg eller fler."],
+      ["Du följer dem, de gillar inte", "Konton du följer som inte har gillat något av dina senaste 10 inlägg."],
+      ["Kärnpublik", "Personer med ett engagemangsvärde på 60 eller mer: de som troget stöttar varje inlägg."]
+    ]
+  },
+  "screens": {
+    "h2": "Så ser det ut inuti",
+    "prev": "Föregående vy",
+    "next": "Nästa vy",
+    "galAria": "Skärmbilder från tillägget",
+    "note": "Skärmbilder med demodata.",
+    "alt": "Vyn ”{name}”",
+    "shots": [
+      ["Översikt", "segment och de viktigaste slutsatserna om publiken"],
+      ["Personkort", "gillningshistorik, poäng, taggar och anteckning"],
+      ["Bortfall", "vem som slutade gilla och från vilket inlägg"],
+      ["Inlägg", "bästa dag, tid och format"],
+      ["Rapporter", "HTML-rapport, PDF och CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Varje person får ett värde från 0 till 100 och ett segment",
+    "lead": "Engagemangsvärdet tar hänsyn till både färsk aktivitet och hela historiken, så en slumpmässig gillning gör ingen till ”kärna”, och ett missat inlägg räknar ingen som borta.",
+    "items": [
+      ["Kärna", "värde på 60 eller mer"],
+      ["Aktiva", "övriga aktiva"],
+      ["Nya", "första gillningen bland de senaste 5 inläggen"],
+      ["Vilande", "5 eller fler senaste inlägg i rad utan gillning"],
+      ["Borta", "10 eller fler i rad, trots att de tidigare gillat minst 2 inlägg"]
+    ],
+    "scoreLabel": "Så beräknas värdet",
+    "bars": ["Andel gillningar på de senaste 10 inläggen", "Andel gillningar under hela tiden", "Hur färsk den senaste gillningen är"],
+    "scoreNote": "Färskhetsdelen går ner till noll om personen har missat 10 inlägg i rad."
+  },
+  "how": {
+    "h2": "Tre steg till din första bild av publiken",
+    "steps": [
+      ["Logga in på Instagram i Chrome", "Tillägget arbetar i din vanliga session och gör samma förfrågningar som webbplatsen själv. Det behöver aldrig ditt användarnamn eller lösenord."],
+      ["Klistra in en profillänk", "Välj hur många av de senaste inläggen som ska kontrolleras. 50 inlägg tar ungefär 2–3 minuter, med pauser mellan förfrågningarna."],
+      ["Upprepa och jämför", "En snabbskanning hämtar bara det som är nytt. Autoskanning uppdaterar en profil högst var 12:e timme medan Chrome är öppet."]
+    ]
+  },
+  "features": {
+    "h2": "Allt du behöver för att arbeta med din publik",
+    "items": [
+      ["Personkort", "Hur många inlägg av hur många de gillat, första och senaste gillning, missade i rad, trend, miniatyrer, taggar och en anteckning."],
+      ["Bortfall", "Vem som slutade gilla, efter vilket inlägg flest lämnade och vem som kom tillbaka."],
+      ["Inläggsanalys", "Bästa dag, tid och format, inlägg som lockade nya personer och inlägg som främst kärnan gillade."],
+      ["Ändringar mellan skanningar", "”+1 gillning från @nickname”, nya och otillgängliga inlägg, ändrade gillningar och kommentarer."],
+      ["Autoskanning och återupptagning", "Profilen uppdateras av sig själv. Om Instagram avbryter en skanning med en gräns hämtas resten efter 2, 4, 8 och 16 timmar."],
+      ["Aviseringar", "”Hoppade över 3 inlägg i rad”, ”är tillbaka”, ”N nya aktiva” i flödet och som systemaviseringar i Chrome."],
+      ["Jämför profiler", "Sammanfattning för en grupp profiler och överlappningen i publik mellan två konton."],
+      ["Rapporter och export", "HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF och tabeller över personer och inlägg i CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Din Instagram-data stannar hos dig",
+    "lead": "Tillägget har ingen egen server. Allt det samlar in lagras i webbläsarens IndexedDB, och du kan när som helst exportera eller radera det med ett klick. Detaljer finns i <a href=\"{privacyUrl}\">integritetspolicyn</a>.",
+    "items": [
+      ["Inget moln", "Inga konton, ingen analys och ingen delning av insamlad data med tredje part. För Pro kontrolleras bara licensnyckeln hos Polar."],
+      ["Inget lösenord", "Använder Instagram-sessionen som redan är öppen i den här Chrome."],
+      ["Full export", "Säkerhetskopia av alla profiler och inställningar i en enda JSON-fil."],
+      ["Varsamt tempo", "Pauser på 1,5–3,5 s mellan förfrågningar; om Instagram begränsar dig pausar skannern själv i 6–24 timmar."]
+    ]
+  },
+  "honest": {
+    "h2": "Ärligt om vad som syns och inte",
+    "lead": "För andras inlägg visar Instagram på webben ungefär 100 personer som gillat, även om de är fler. Själva antalet gillningar stämmer däremot. Därför har varje slutsats en tillförlitlighetsstatus, och den som saknas i en ofullständig lista räknas aldrig som ”gillade inte”.",
+    "items": [
+      ["säkert", "fullständig lista över gillningar och avslutade följarkontroller."],
+      ["troligt", "vissa listor är ofullständiga på grund av Instagrams gräns, eller så saknades personen i de senaste kontrollerna."],
+      ["ej kontrollerat", "ingen data ännu, så ingen slutsats dras."]
+    ]
+  },
+  "plans": {
+    "h2": "Börja gratis, lås upp allt med ett köp",
+    "lead": "Ingen prenumeration: Pro betalas en gång och är ditt för alltid.",
+    "free": {
+      "lim": "För att testa på din egen profil",
+      "items": ["1 profil", "De 20 senaste inläggen", "Upp till 50 gillningar per inlägg", "Upp till 100 följare och följda", "Alla vyer och slutsatser"],
+      "btn": "Installera gratis"
+    },
+    "pro": {
+      "tag": "Nyårsrea −67 %",
+      "once": "engångsbetalning",
+      "lim": "Full åtkomst för alltid",
+      "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, CSV och JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
+      "btn": "Skaffa Pro för $9.99"
+    },
+    "note": "<b>Betalning via Polar öppnar samtidigt som lanseringen i Chrome Web Store.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
+  },
+  "install": {
+    "h2": "Installerat på en minut",
+    "lead": "Tills vidare distribueras tillägget som ett arkiv och installeras i utvecklarläge. När du uppdaterar väljer du samma mapp som tidigare och klickar på ⟳, så finns alla sparade profiler kvar.",
+    "steps": [
+      ["Packa upp ZIP-arkivet", "Till en permanent mapp som du inte tar bort."],
+      ["Öppna sidan för tillägg", "Skriv <code>chrome://extensions</code> och slå på ”Utvecklarläge” uppe till höger."],
+      ["Läs in det uppackade tillägget", "Välj mappen som innehåller <code>manifest.json</code>."],
+      ["Klicka på tilläggets ikon", "Skannersidan öppnas. Klistra in en profillänk och klicka på ”Skanna”."]
+    ]
+  },
+  "faq": {
+    "h2": "Vanliga frågor",
+    "items": [
+      ["Är det säkert för mitt konto?", "Tillägget gör samma förfrågningar som webbplatsen när du öppnar en profil och fönstret ”Gillamarkeringar”, med pauser emellan. Ändå kan all automatisk insamling strida mot Instagrams villkor, så skanna inte för ofta. Om Instagram begränsar dig stannar skannern själv i 6–24 timmar."],
+      ["Måste jag ange användarnamn och lösenord?", "Nej. Du behöver bara vara inloggad på Instagram i samma Chrome. Tillägget ser aldrig ditt lösenord."],
+      ["Varför saknas gillningar på vissa inlägg?", "För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”."],
+      ["Räknas videor och Reels?", "Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över."],
+      ["Fungerar autoskanning när Chrome är stängt?", "Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv."],
+      ["Förlorar jag data när jag uppdaterar?", "Installera den nya versionen i samma mapp och klicka på ⟳ på sidan för tillägg. Före uppdateringen kan du ladda ner en fullständig JSON-säkerhetskopia under ”Inställningar” → ”Lagring”."]
+    ]
+  },
+  "cta": {
+    "h2": "Se din publik med nya ögon",
+    "p": "Den första skanningen tar ett par minuter, och från den andra ser du vem som kommer och vem som går.",
+    "btn": "Lägg till i Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> är ett oberoende verktyg. Det är inte anslutet till, godkänt eller sponsrat av Instagram, Meta Platforms eller Google. Instagram är ett varumärke som tillhör Meta Platforms, Inc.",
+    "privacyLink": "Integritetspolicy",
+    "tos": "Automatisk datainsamling kan strida mot Instagrams villkor. Använd det för dina egna profiler och skanna inte för ofta."
+  }
+}

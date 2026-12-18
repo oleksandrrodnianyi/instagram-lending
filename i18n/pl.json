@@ -1,0 +1,157 @@
+{
+  "langName": "Polski",
+  "meta": {
+    "title": "Likes Scanner for Instagram — kto naprawdę lajkuje Twoje posty",
+    "description": "Rozszerzenie Chrome, które analizuje polubienia Twoich postów na Instagramie i pokazuje stałych odbiorców, kto przestał lajkować, kto wrócił i nowych fanów. Dane zostają w Twojej przeglądarce.",
+    "ogLocale": "pl_PL"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — do góry", "language": "Język", "skip": "Przejdź do treści" },
+  "nav": { "features": "Funkcje", "screens": "Ekrany", "privacy": "Prywatność", "plans": "Cennik", "faq": "Pytania", "install": "Zainstaluj" },
+  "hero": {
+    "pill": "Rozszerzenie Chrome · wersja 3.2",
+    "h1": "Sprawdź, kto naprawdę lajkuje Twoje posty na Instagramie",
+    "lead": "Likes Scanner for Instagram zbiera polubienia Twoich postów i pokazuje, kto tworzy trzon Twojej publiczności, kto stygnie, kto odszedł, a kto dopiero się pojawił. Każde kolejne skanowanie pokazuje, co się zmieniło.",
+    "cta1": "Dodaj do Chrome",
+    "cta2": "Jak to działa",
+    "ticks": ["Dane tylko w Twojej przeglądarce", "Bez rejestracji i haseł", "Eksport do CSV, JSON i raportu"]
+  },
+  "mock": {
+    "aria": "Ekran Przegląd w rozszerzeniu",
+    "bar": "Likes Scanner · Przegląd",
+    "tabs": ["Przegląd", "Ludzie", "Odpływ", "Posty", "Raporty"],
+    "title": "Przegląd @studio.mila",
+    "meta": "30 postów · 174 osoby",
+    "note": "Przykładowy ekran na danych demonstracyjnych.",
+    "segs": ["trzon", "aktywni", "nowi", "uśpieni", "utraceni"],
+    "cards": ["Lajkują mniej", "Nowi aktywni fani", "Wrócili po przerwie"]
+  },
+  "insights": {
+    "h2": "Nie tabela polubień, tylko gotowe wnioski o Twoich odbiorcach",
+    "lead": "Ekran Przegląd od razu odpowiada na pytania, dla których zwykle przegląda się listy ręcznie.",
+    "items": [
+      ["Lajkują mniej", "Ich udział polubień w ostatnich 10 postach spadł o 30 punktów procentowych lub więcej w porównaniu z wcześniejszym okresem."],
+      ["Przestali lajkować", "Polubili co najmniej 2 posty, ale pominęli 3 ostatnie lub więcej z rzędu. Próg można ustawić na 3, 5 lub 10."],
+      ["Nowi aktywni fani", "Po raz pierwszy polubili któryś z Twoich 5 ostatnich postów i zrobili to już dwa razy."],
+      ["Wrócili", "Znowu lajkują po przerwie trwającej 3 posty lub dłużej."],
+      ["Obserwujesz ich, a oni nie lajkują", "Konta, które obserwujesz, bez ani jednego polubienia w Twoich 10 ostatnich postach."],
+      ["Trzon publiczności", "Osoby z wynikiem zaangażowania 60 lub wyższym: te, które regularnie wspierają każdy post."]
+    ]
+  },
+  "screens": {
+    "h2": "Jak to wygląda w środku",
+    "prev": "Poprzedni ekran",
+    "next": "Następny ekran",
+    "galAria": "Zrzuty ekranu rozszerzenia",
+    "note": "Zrzuty ekranu na danych demonstracyjnych.",
+    "alt": "Ekran „{name}”",
+    "shots": [
+      ["Przegląd", "segmenty i najważniejsze wnioski o odbiorcach"],
+      ["Karta osoby", "historia polubień, wynik, tagi i notatka"],
+      ["Odpływ", "kto przestał lajkować i od którego posta"],
+      ["Posty", "najlepszy dzień, godzina i format"],
+      ["Raporty", "raport HTML, PDF i CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Każda osoba dostaje wynik od 0 do 100 i swój segment",
+    "lead": "Wynik zaangażowania uwzględnia zarówno świeżą aktywność, jak i całą historię, więc jedno przypadkowe polubienie nie czyni nikogo „trzonem”, a jeden pominięty post nie zalicza go do utraconych.",
+    "items": [
+      ["Trzon", "wynik 60 lub wyższy"],
+      ["Aktywni", "pozostali aktywni"],
+      ["Nowi", "pierwsze polubienie w ostatnich 5 postach"],
+      ["Uśpieni", "5 lub więcej ostatnich postów z rzędu bez polubienia"],
+      ["Utraceni", "10 lub więcej z rzędu, choć wcześniej polubili co najmniej 2 posty"]
+    ],
+    "scoreLabel": "Jak liczony jest wynik",
+    "bars": ["Udział polubień w ostatnich 10 postach", "Udział polubień w całej historii", "Jak dawno było ostatnie polubienie"],
+    "scoreNote": "Składowa „świeżość” spada do zera, jeśli ktoś pominął 10 postów z rzędu."
+  },
+  "how": {
+    "h2": "Trzy kroki do pierwszego obrazu publiczności",
+    "steps": [
+      ["Zaloguj się do Instagrama w Chrome", "Rozszerzenie działa w Twojej zwykłej sesji i wysyła te same zapytania co sama strona. Nigdy nie potrzebuje loginu ani hasła."],
+      ["Wklej link do profilu", "Wybierz, ile ostatnich postów sprawdzić. 50 postów skanuje się około 2–3 minut, z przerwami między zapytaniami."],
+      ["Powtarzaj i porównuj", "Szybkie skanowanie pobiera tylko nowości. Autoskan odświeża profil nie częściej niż raz na 12 godzin, gdy Chrome jest otwarty."]
+    ]
+  },
+  "features": {
+    "h2": "Wszystko, czego potrzebujesz do pracy z odbiorcami",
+    "items": [
+      ["Karta osoby", "Ile postów polubił z ilu, pierwsze i ostatnie polubienie, seria pominięć, trend, miniatury, tagi i notatka."],
+      ["Odpływ", "Kto przestał lajkować, po którym poście odeszło najwięcej osób i kto wrócił."],
+      ["Analiza postów", "Najlepszy dzień, godzina i format, posty, które przyciągnęły nowe osoby, i posty polubione głównie przez trzon."],
+      ["Zmiany między skanami", "„+1 polubienie od @nickname”, nowe i niedostępne posty, zmiany liczby polubień i komentarzy."],
+      ["Autoskan i wznawianie", "Profil aktualizuje się sam. Jeśli Instagram przerwie skan limitem, reszta zostanie pobrana po 2, 4, 8 i 16 godzinach."],
+      ["Powiadomienia", "„3 posty z rzędu bez polubienia”, „wrócił”, „N nowych aktywnych” w kanale i jako powiadomienia systemowe Chrome."],
+      ["Porównanie profili", "Podsumowanie grupy profili i część wspólna odbiorców dwóch kont."],
+      ["Raporty i eksport", "Raport HTML za 7 dni, 30 dni lub cały okres z wykresami, druk do PDF, tabele osób i postów w CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Twoje dane z Instagrama zostają u Ciebie",
+    "lead": "Rozszerzenie nie ma własnego serwera. Wszystko, co zbiera, jest przechowywane w IndexedDB Twojej przeglądarki i w każdej chwili możesz to wyeksportować lub usunąć jednym kliknięciem. Szczegóły w <a href=\"{privacyUrl}\">polityce prywatności</a>.",
+    "items": [
+      ["Bez chmury", "Bez kont, bez analityki i bez przekazywania zebranych danych osobom trzecim. W wersji Pro sprawdzany jest tylko klucz licencji w Polar."],
+      ["Bez hasła", "Wykorzystywana jest sesja Instagrama już otwarta w tym Chrome."],
+      ["Pełny eksport", "Kopia zapasowa wszystkich profili i ustawień w jednym pliku JSON."],
+      ["Ostrożne tempo", "Przerwy 1,5–3,5 s między zapytaniami; przy ograniczeniu ze strony Instagrama skaner sam robi przerwę na 6–24 godziny."]
+    ]
+  },
+  "honest": {
+    "h2": "Uczciwie o tym, co widać, a czego nie",
+    "lead": "Przy cudzych postach Instagram w przeglądarce pokazuje około 100 osób, które polubiły post, nawet jeśli jest ich więcej. Licznik polubień jest za to dokładny. Dlatego każdy wniosek ma status wiarygodności, a brak kogoś na niepełnej liście nigdy nie jest liczony jako „nie polubił”.",
+    "items": [
+      ["pewne", "pełna lista polubień i zakończone sprawdzanie obserwujących."],
+      ["prawdopodobne", "część list jest niepełna z powodu limitu Instagrama albo osoby brakowało w ostatnich sprawdzeniach."],
+      ["niesprawdzone", "brak danych, więc nie wyciągamy wniosków."]
+    ]
+  },
+  "plans": {
+    "h2": "Zacznij za darmo, odblokuj wszystko jednym zakupem",
+    "lead": "Bez subskrypcji: za Pro płacisz raz i masz je na zawsze.",
+    "free": {
+      "lim": "Żeby wypróbować na własnym profilu",
+      "items": ["1 profil", "20 najnowszych postów", "Do 50 polubień na post", "Do 100 obserwujących i obserwowanych", "Wszystkie ekrany i wnioski"],
+      "btn": "Zainstaluj za darmo"
+    },
+    "pro": {
+      "tag": "Noworoczna zniżka −67%",
+      "once": "jednorazowa płatność",
+      "lim": "Pełny dostęp na zawsze",
+      "items": ["Bez limitu profili, postów i skanów", "Wszystkie polubienia i obserwujący, których zwraca Instagram", "Autoskan, wznawianie i powiadomienia", "Scoring, odpływ i analiza postów", "Porównanie profili i grupy", "Raporty, CSV i JSON, notatki i tagi", "Wszystkie przyszłe aktualizacje"],
+      "btn": "Kup Pro za $9.99"
+    },
+    "note": "<b>Płatność przez Polar ruszy razem z premierą w Chrome Web Store.</b> Po zapłacie otrzymasz klucz licencji, który wpiszesz w rozszerzeniu. Wszystko, co zebrałeś w wersji Free, zostanie na miejscu, a limity po prostu przestaną obowiązywać."
+  },
+  "install": {
+    "h2": "Instalacja w minutę",
+    "lead": "Na razie rozszerzenie jest rozpowszechniane jako archiwum i instalowane w trybie dewelopera. Przy aktualizacji wybierz ten sam folder co wcześniej i kliknij ⟳, aby zachować wszystkie zapisane profile.",
+    "steps": [
+      ["Rozpakuj archiwum ZIP", "Do dowolnego stałego folderu, którego nie usuniesz."],
+      ["Otwórz stronę rozszerzeń", "Wpisz <code>chrome://extensions</code> i włącz „Tryb dewelopera” w prawym górnym rogu."],
+      ["Załaduj rozpakowane rozszerzenie", "Wybierz folder z plikiem <code>manifest.json</code>."],
+      ["Kliknij ikonę rozszerzenia", "Otworzy się strona skanera. Wklej link do profilu i kliknij „Skanuj”."]
+    ]
+  },
+  "faq": {
+    "h2": "Częste pytania",
+    "items": [
+      ["Czy to bezpieczne dla mojego konta?", "Rozszerzenie wysyła te same zapytania co strona, gdy otwierasz profil i okno „Polubienia”, i robi przerwy między nimi. Mimo to każde automatyczne zbieranie danych może naruszać warunki Instagrama, więc nie skanuj zbyt często. Przy ograniczeniu ze strony Instagrama skaner sam zatrzymuje się na 6–24 godziny."],
+      ["Czy muszę podawać login i hasło?", "Nie. Wystarczy być zalogowanym do Instagrama w tym samym Chrome. Rozszerzenie nigdy nie widzi Twojego hasła."],
+      ["Dlaczego przy niektórych postach brakuje polubień?", "Przy cudzych postach Instagram w przeglądarce zwraca około 100 nazw. Pozostałych nie da się pobrać ani na stronie, ani przez rozszerzenie. Takie posty są oznaczone, a wnioski na ich podstawie dostają status „prawdopodobne”."],
+      ["Czy uwzględniane są filmy i Reels?", "Jeszcze nie: skanowane są zdjęcia i karuzele zdjęć. Filmy i Reels są pomijane."],
+      ["Czy autoskan działa, gdy Chrome jest zamknięty?", "Nie. Autoskan sprawdza harmonogram co 30 minut, gdy Chrome jest otwarty, i skanuje jeden profil na raz w karcie w tle, która sama się zamyka."],
+      ["Czy stracę dane przy aktualizacji?", "Zainstaluj nową wersję w tym samym folderze i kliknij ⟳ na stronie rozszerzeń. Przed aktualizacją możesz pobrać pełną kopię zapasową w JSON w sekcji „Ustawienia” → „Pamięć”."]
+    ]
+  },
+  "cta": {
+    "h2": "Spójrz na swoich odbiorców inaczej",
+    "p": "Pierwsze skanowanie zajmie kilka minut, a od drugiego zobaczysz, kto przychodzi, a kto odchodzi.",
+    "btn": "Dodaj do Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> to niezależne narzędzie. Nie jest powiązane z Instagramem, Meta Platforms ani Google, nie jest przez nie zatwierdzone ani sponsorowane. Instagram jest znakiem towarowym Meta Platforms, Inc.",
+    "privacyLink": "Polityka prywatności",
+    "tos": "Automatyczne zbieranie danych może naruszać warunki Instagrama. Używaj go do własnych profili i nie skanuj zbyt często."
+  }
+}
