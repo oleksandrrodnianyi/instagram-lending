@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram</title>
+<meta name="claude:search" content="Лендинг Chrome-расширения Likes Scanner for Instagram для аналитики аудитории профиля в Instagram: кто лайкает, кто перестал, ядро и новые фанаты. Тёмная страница с макетом экрана «Обзор», цветной полосой сегментов аудитории, галереей скриншотов, шагами установки, тарифами Free и Pro с ценой и ответами на вопросы. Продуктовая посадочная страница, landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — наверх">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span style="font-weight:500;color:var(--mute)">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">Возможности</a>
+      <a href="#screens">Экраны</a>
+      <a href="#privacy">Приватность</a>
+      <a href="#plans">Тарифы</a>
+      <a href="#faq">Вопросы</a>
+      <a class="btn b1" href="#install">Установить</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Расширение для Chrome · версия 3.0</span>
+      <h1>Узнайте, кто на самом деле лайкает ваш профиль</h1>
+      <p class="lead">Likes Scanner for Instagram собирает лайки по вашим публикациям в Instagram и показывает, кто составляет ядро аудитории, кто остывает, кто ушёл и кто пришёл новым. Каждое следующее сканирование показывает, что изменилось.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Установить в Chrome</a>
+        <a class="btn b2" href="#how">Как это работает</a>
+      </div>
+      <ul class="ticks">
+        <li>Данные только в вашем браузере</li>
+        <li>Без регистрации и паролей</li>
+        <li>Экспорт в CSV, JSON и отчёт</li>
+      </ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="Экран «Обзор» в расширении">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Обзор</span></div>
+      <div class="ab">
+        <div class="tabs"><b>Обзор</b><b>Люди</b><b>Отток</b><b>Публикации</b><b>Отчёты</b></div>
+        <div class="ah"><strong>Обзор @studio.mila</strong><span class="small">30 постов · 174 человека</span></div>
+        <div class="seg" id="seg"></div>
+        <div class="cards" id="mockcards"></div>
+        <p class="small mocknote">Пример экрана на демонстрационных данных.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>Не таблица лайков, а готовые выводы об аудитории</h2>
+      <p class="lead">Экран «Обзор» сразу отвечает на вопросы, ради которых обычно листают списки вручную.</p>
+    </div>
+    <div class="grid3" id="ins"></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>Как это выглядит внутри</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Предыдущий экран">←</button><button class="btn b2" id="next" type="button" aria-label="Следующий экран">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Скриншоты расширения"></div>
+    <p class="small" style="margin-top:12px">Скриншоты на демонстрационных данных.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>Каждый человек получает оценку от 0 до 100 и свой сегмент</h2>
+      <p class="lead" style="margin:18px 0 28px">Оценка вовлечённости учитывает и свежую активность, и всю историю, поэтому один случайный лайк не делает человека «ядром», а одна пропущенная публикация не записывает его в ушедшие.</p>
+      <div class="segs" id="segs"></div>
+    </div>
+    <div class="score">
+      <p class="small">Как считается оценка</p>
+      <div class="big">0–100</div>
+      <div class="sb" id="sb"></div>
+      <p class="small" style="margin-top:18px">Давность обнуляется, если человек пропустил 10 публикаций подряд.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>Три шага до первой картины аудитории</h2></div>
+    <div class="steps">
+      <div class="st"><span class="k">1</span><h3>Войдите в Instagram в Chrome</h3><p>Расширение работает в вашей обычной сессии и делает те же запросы, что и сам сайт. Логин и пароль ему не нужны.</p></div>
+      <div class="st"><span class="k">2</span><h3>Вставьте ссылку на профиль</h3><p>Выберите, сколько последних постов проверить. 50 постов сканируются примерно за 2–3 минуты, с паузами между запросами.</p></div>
+      <div class="st"><span class="k">3</span><h3>Повторяйте и смотрите разницу</h3><p>Быстрый скан догружает только новое. Автоскан обновляет профиль не чаще раза в 12 часов, пока открыт Chrome.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>Всё, что нужно для работы с аудиторией</h2></div>
+    <div class="feat" id="feat"></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Данные Instagram остаются у вас</h2>
+    <p class="lead" style="margin-top:16px">У расширения нет своего сервера. Всё, что оно собирает, хранится в IndexedDB вашего браузера, и вы в любой момент можете выгрузить или удалить это одной кнопкой. Подробно — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+    <div class="pv">
+      <div><b>Без облака</b><p>Ни аккаунтов, ни аналитики, ни передачи собранных данных третьим лицам. Для Pro проверяется только ключ лицензии в Polar.</p></div>
+      <div><b>Без пароля</b><p>Используется уже открытая сессия Instagram в этом Chrome.</p></div>
+      <div><b>Полный экспорт</b><p>Резервная копия всех профилей и настроек одним JSON-файлом.</p></div>
+      <div><b>Бережный темп</b><p>Паузы 1,5–3,5 с между запросами, при ограничении со стороны Instagram сканер сам ставит паузу на 6–24 часа.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>Честно о том, что видно, а что нет</h2>
+      <p class="lead" style="margin-top:18px">Для чужих постов Instagram в вебе показывает примерно 100 лайкнувших, даже если лайков больше. Счётчик лайков при этом точный. Поэтому у каждого вывода есть статус надёжности, а отсутствие человека в неполном списке никогда не считается за «не лайкнул».</p>
+    </div>
+    <div class="rel" id="rel"></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>Начните бесплатно, откройте всё одной покупкой</h2>
+      <p class="lead">Без подписки: Pro оплачивается один раз и остаётся с вами навсегда.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">Чтобы попробовать на своём профиле</p>
+        <ul>
+          <li>1 профиль</li>
+          <li>20 последних постов</li>
+          <li>До 50 лайкнувших на пост</li>
+          <li>До 100 подписок автора</li>
+          <li>Все экраны и выводы</li>
+        </ul>
+        <a class="btn b2" href="#install">Установить бесплатно</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">Новогодняя скидка −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>разовый платёж</span></p>
+        <p class="lim">Полный доступ навсегда</p>
+        <ul>
+          <li>Без лимита профилей, постов и сканирований</li>
+          <li>Все лайкнувшие и подписки, которые отдаёт Instagram</li>
+          <li>Автоскан, докачка и уведомления</li>
+          <li>Скоринг, отток и аналитика публикаций</li>
+          <li>Сравнение профилей и группы</li>
+          <li>Отчёты, CSV и JSON, заметки и теги</li>
+          <li>Все будущие обновления</li>
+        </ul>
+        <a class="btn b1" href="#install">Получить Pro за $9.99</a>
+      </div>
+    </div>
+    <p class="note"><b>Оплата через Polar откроется вместе с выходом в Chrome Web Store.</b> После оплаты вы получите ключ лицензии и введёте его в расширении. Всё собранное на Free останется на месте, лимиты просто перестанут действовать.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>Установка за минуту</h2>
+      <p class="lead" style="margin-top:18px">Пока расширение распространяется архивом и ставится в режиме разработчика. При обновлении выберите ту же папку, что и раньше, и нажмите ⟳: тогда все сохранённые профили останутся на месте.</p>
+    </div>
+    <ol class="inst">
+      <li><div><b>Распакуйте ZIP-архив</b><p>В любую постоянную папку, которую вы не будете удалять.</p></div></li>
+      <li><div><b>Откройте страницу расширений</b><p>Наберите <code>chrome://extensions</code> и включите «Режим разработчика» справа вверху.</p></div></li>
+      <li><div><b>Загрузите распакованное расширение</b><p>Выберите папку с файлом <code>manifest.json</code>.</p></div></li>
+      <li><div><b>Нажмите на значок расширения</b><p>Откроется страница сканера. Вставьте ссылку на профиль и нажмите «Сканировать».</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>Частые вопросы</h2></div>
+    <div id="faql"></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>Посмотрите на свою аудиторию по-новому</h2>
+      <p>Первое сканирование займёт пару минут, а со второго вы начнёте видеть, кто приходит и кто уходит.</p>
+    </div>
+    <a class="btn" href="#install">Установить в Chrome</a>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <p><b style="color:var(--ink)">Likes Scanner for Instagram</b> — независимый инструмент. Не связан с Instagram, Meta Platforms или Google, не одобрен и не спонсируется ими. Instagram — товарный знак Meta Platforms, Inc.</p>
+    <p><a href="privacy.html">Политика конфиденциальности</a></p>
+    <p>Автоматический сбор данных может противоречить условиям Instagram. Используйте для своих профилей и не запускайте сканирование слишком часто.</p>
+  </div>
+</footer>
+
+<script>
+{
+const C={core:'var(--core)',warm:'var(--warm)',new:'var(--new)',sleep:'var(--sleep)',gone:'var(--gone)'};
+
+const seg=[['ядро',21,12,C.core],['тёплые',65,37,C.warm],['новые',15,9,C.new],['спящие',41,24,C.sleep],['ушедшие',32,18,C.gone]];
+document.getElementById('seg').innerHTML=seg.map(s=>`<div style="flex:${s[2]};background:${s[3]}" title="${s[0]} ${s[1]}">${s[2]>=12?`<span class="w">${s[0]}&nbsp;</span>`:''}${s[1]}</div>`).join('');
+
+const mock=[
+ [11,'Стали лайкать меньше',C.gone,[['anya.k','15/30'],['photo_lev','8/30'],['marta.sun','16/30']]],
+ [4,'Новые активные фанаты',C.core,[['dasha.r','3/30'],['ivan_pro','2/30'],['kate.m','2/30']]],
+ [34,'Вернулись после паузы',C.core,[['oleg.v','4/30'],['nika_art','3/30'],['sam.b','2/30']]]];
+document.getElementById('mockcards').innerHTML=mock.map(m=>`<div class="c" style="--k:${m[2]}"><div class="n">${m[0]}</div><div class="t">${m[1]}</div><div class="u">${m[3].map(u=>`@${u[0]} <em>${u[1]}</em>`).join('<br>')}</div></div>`).join('');
+
+const ins=[
+ ['Стали лайкать меньше',C.gone,'Доля лайков на последних 10 постах упала на 30 и более процентных пунктов по сравнению с прошлым.'],
+ ['Перестали лайкать',C.gone,'Лайкали минимум 2 поста, но пропустили 3 и больше последних подряд. Порог можно поставить 3, 5 или 10.'],
+ ['Новые активные фанаты',C.core,'Впервые лайкнули среди последних 5 публикаций и уже успели лайкнуть дважды.'],
+ ['Вернулись',C.new,'Снова лайкают после паузы в 3 и больше постов.'],
+ ['Вы подписаны, но они не лайкают',C.sleep,'Аккаунты, на которые вы подписаны, без единого лайка на последних 10 постах.'],
+ ['Ядро аудитории',C.core,'Люди с оценкой вовлечённости 60 и выше: те, кто стабильно поддерживает каждую публикацию.']];
+document.getElementById('ins').innerHTML=ins.map(i=>`<div class="ic" style="--k:${i[1]}"><span class="sw"></span><h3>${i[0]}</h3><p>${i[2]}</p></div>`).join('');
+
+const segs=[['Ядро',C.core,'оценка 60 и выше'],['Тёплые',C.warm,'остальные активные'],['Новые',C.new,'первый лайк среди последних 5 постов'],['Спящие',C.sleep,'5 и больше последних постов подряд без лайка'],['Ушедшие',C.gone,'10 и больше подряд, хотя раньше лайкали минимум 2 поста']];
+document.getElementById('segs').innerHTML=segs.map(s=>`<div class="sr" style="--k:${s[1]}"><b>${s[0]}</b><span>${s[2]}</span></div>`).join('');
+
+const sb=[['Доля лайков на последних 10 постах',50],['Доля лайков за всё время',30],['Давность последнего лайка',20]];
+document.getElementById('sb').innerHTML=sb.map(b=>`<div><div class="l"><span>${b[0]}</span><b>${b[1]}%</b></div><div class="trk"><div style="width:${b[1]*2}%"></div></div></div>`).join('');
+
+const feat=[
+ ['Карточка человека','Сколько постов лайкнул из скольких, первый и последний лайк, серия пропусков, тренд, лента миниатюр, теги и заметка.'],
+ ['Отток','Кто перестал лайкать, после какого поста ушло больше всего людей и кто вернулся.'],
+ ['Аналитика публикаций','Лучший день, время и формат, посты, которые привели новых людей, и посты, которые лайкнуло в основном ядро.'],
+ ['Изменения между сканами','«+1 лайк от @nickname», новые и недоступные посты, изменение лайков и комментариев.'],
+ ['Автоскан и докачка','Профиль обновляется сам. Если Instagram прервал скан лимитом, остаток догружается через 2, 4, 8 и 16 часов.'],
+ ['Уведомления','«3 поста подряд не лайкнул», «вернулся», «N новых активных» в ленте и системными уведомлениями Chrome.'],
+ ['Сравнение профилей','Сводка по группе профилей и пересечение аудиторий двух аккаунтов.'],
+ ['Отчёты и экспорт','HTML-отчёт за 7 дней, 30 дней или всё время с графиками, печать в PDF, таблицы людей и постов в CSV.']];
+document.getElementById('feat').innerHTML=feat.map(f=>`<div><b>${f[0]}</b><p>${f[1]}</p></div>`).join('');
+
+const rel=[['уверены',C.core,'полный список лайкнувших и завершённые проверки подписок.'],['вероятно',C.sleep,'часть списков неполная из-за лимита Instagram, или человек пропадал в последних проверках.'],['не проверено','#7c879f','данных пока нет, вывод не делается.']];
+document.getElementById('rel').innerHTML=rel.map(r=>`<div class="rl" style="--k:${r[1]}"><span class="dot"></span><p><b>${r[0]}</b> — ${r[2]}</p></div>`).join('');
+
+
+const faq=[
+ ['Это безопасно для моего аккаунта?','Расширение делает те же запросы, что и сайт, когда вы открываете профиль и окно «Нравится», и делает паузы между ними. Но любой автоматический сбор может противоречить условиям Instagram, поэтому не сканируйте слишком часто. При ограничении со стороны Instagram сканер сам останавливается на 6–24 часа.'],
+ ['Нужно ли вводить логин и пароль?','Нет. Достаточно быть залогиненным в Instagram в том же Chrome. Расширение никогда не видит ваш пароль.'],
+ ['Почему у некоторых постов не все лайкнувшие?','Для чужих постов Instagram в вебе отдаёт около 100 имён. Получить остальных нельзя ни на сайте, ни через расширение. Такие посты помечены, а выводы по ним получают статус «вероятно».'],
+ ['Учитываются ли видео и Reels?','Пока нет: сканируются фото и карусели с фото. Видео и Reels пропускаются.'],
+ ['Работает ли автоскан, когда Chrome закрыт?','Нет. Автоскан проверяет расписание раз в 30 минут, пока открыт Chrome, и сканирует один профиль за запуск в фоновой вкладке, которая закрывается сама.'],
+ ['Не потеряю ли я данные при обновлении?','Ставьте новую версию в ту же папку и нажимайте ⟳ на странице расширений. Перед обновлением можно скачать полную резервную копию в JSON в разделе «Настройки» → «Хранилище».']];
+const shots=[['1-overview','Обзор','сегменты и главные выводы об аудитории'],['2-person','Карточка человека','история лайков, скоринг, теги и заметка'],['3-churn','Отток','кто перестал лайкать и с какого поста'],['4-posts','Публикации','лучший день, время и формат'],['5-reports','Отчёты','HTML-отчёт, PDF и CSV']];
+const gal=document.getElementById('gal');
+gal.innerHTML=shots.map(x=>`<figure><img src="shots/screenshot-${x[0]}.png" width="1280" height="800" loading="lazy" alt="Экран «${x[1]}»"><figcaption><b>${x[1]}</b> — ${x[2]}</figcaption></figure>`).join('');
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+document.getElementById('faql').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
