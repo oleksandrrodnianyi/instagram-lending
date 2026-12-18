@@ -1,15 +1,30 @@
-# Likes Scanner for Instagram — лендинг
+# Likes Scanner for Instagram — landing
 
-Статический лендинг Chrome-расширения Likes Scanner for Instagram.
+Static multilingual landing for the Likes Scanner for Instagram Chrome extension, hosted on Vercel at https://likesscanner.com (every push to `main` deploys).
 
-- `index.html` — главная страница
-- `privacy.html` — политика конфиденциальности (на GitHub Pages открывается и как `/privacy`)
-- `shots/` — скриншоты экранов на демо-данных
+## Languages
 
-Сборка не нужна. Для публикации включите GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
+- English is the default and lives at `/` (also `x-default` for search engines).
+- Every other language lives in its own folder: `/ru`, `/es`, `/de`, … The list is in `src/locales.mjs`; a language is published only when `i18n/<code>.json` exists.
+- Each page has `<html lang>`, its own canonical URL, `hreflang` links to all languages, translated title/description, Open Graph tags and JSON-LD (SoftwareApplication + FAQ). `sitemap.xml` lists every language with alternates.
+- Arabic pages are rendered right-to-left.
 
-До релиза заполнить:
-- в `privacy.html` — дату публикации, email для вопросов о данных и имя разработчика;
-- в `index.html` — ссылку на оплату Polar на кнопке «Получить Pro» и ссылку на Chrome Web Store на кнопках «Установить».
+## Editing text
 
-Likes Scanner for Instagram — независимый инструмент, не связан с Instagram и Meta Platforms, Inc.
+1. Change the English source in `i18n/en.json`, then the same keys in the other `i18n/*.json` files.
+2. Run `node scripts/build.mjs` (Node 18+, no dependencies). It regenerates `index.html`, `<lang>/index.html`, `sitemap.xml` and `robots.txt`, and lists any keys a translation is missing (those fall back to English).
+3. Commit the generated files too: Vercel serves the repository as is, without a build step.
+
+Layout and styles: `src/page.mjs` and `src/style.css`. Do not edit the generated `index.html` files by hand.
+
+## Other files
+
+- `privacy.html` — privacy policy (English, with the Russian version below), served at `/privacy`
+- `shots/` — screenshots on demo data
+- `vercel.json` — clean URLs without `.html`
+
+Before release, fill in:
+- in `privacy.html` — the effective date, the data contact email and the developer name;
+- the Polar checkout link on the “Get Pro” buttons and the Chrome Web Store link on the “Install” buttons (in `src/page.mjs`).
+
+Likes Scanner for Instagram is an independent tool, not affiliated with Instagram or Meta Platforms, Inc.

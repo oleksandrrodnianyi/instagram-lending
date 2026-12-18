@@ -1,10 +1,24 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Likes Scanner for Instagram</title>
-<meta name="claude:search" content="Лендинг Chrome-расширения Likes Scanner for Instagram для аналитики аудитории профиля в Instagram: кто лайкает, кто перестал, ядро и новые фанаты. Тёмная страница с макетом экрана «Обзор», цветной полосой сегментов аудитории, галереей скриншотов, шагами установки, тарифами Free и Pro с ценой и ответами на вопросы. Продуктовая посадочная страница, landing page.">
+<title>Likes Scanner for Instagram — see who really likes your posts</title>
+<meta name="description" content="Chrome extension that scans likes on your Instagram posts and shows your core audience, who stopped liking, who came back and new fans. Data stays in your browser.">
+<link rel="canonical" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — see who really likes your posts">
+<meta property="og:description" content="Chrome extension that scans likes on your Instagram posts and shows your core audience, who stopped liking, who came back and new fans. Data stays in your browser.">
+<meta property="og:url" content="https://likesscanner.com/">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Chrome extension that scans likes on your Instagram posts and shows your core audience, who stopped liking, who came back and new fans. Data stays in your browser.","url":"https://likesscanner.com/","inLanguage":"en","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is it safe for my account?","acceptedAnswer":{"@type":"Answer","text":"The extension makes the same requests the website makes when you open a profile and the “Likes” window, and it pauses between them. Still, any automated collection may conflict with Instagram's terms, so don't scan too often. If Instagram limits you, the scanner stops on its own for 6–24 hours."}},{"@type":"Question","name":"Do I need to enter my login and password?","acceptedAnswer":{"@type":"Answer","text":"No. You only need to be logged in to Instagram in the same Chrome. The extension never sees your password."}},{"@type":"Question","name":"Why are some likers missing on certain posts?","acceptedAnswer":{"@type":"Answer","text":"For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status."}},{"@type":"Question","name":"Are videos and Reels included?","acceptedAnswer":{"@type":"Answer","text":"Not yet: photos and photo carousels are scanned. Videos and Reels are skipped."}},{"@type":"Question","name":"Does auto-scan work when Chrome is closed?","acceptedAnswer":{"@type":"Answer","text":"No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself."}},{"@type":"Question","name":"Will I lose data when updating?","acceptedAnswer":{"@type":"Answer","text":"Install the new version into the same folder and press ⟳ on the extensions page. Before updating you can download a full JSON backup under “Settings” → “Storage”."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
@@ -181,23 +195,47 @@ details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
 footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
 footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+
 </style>
 </head>
 <body>
 
 <nav>
   <div class="in">
-    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — наверх">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — back to top">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
       <span>Likes Scanner <span style="font-weight:500;color:var(--mute)">for Instagram</span></span>
     </a>
     <div class="links">
-      <a href="#insights">Возможности</a>
-      <a href="#screens">Экраны</a>
-      <a href="#privacy">Приватность</a>
-      <a href="#plans">Тарифы</a>
-      <a href="#faq">Вопросы</a>
-      <a class="btn b1" href="#install">Установить</a>
+      <a href="#insights">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#plans">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <details class="lang">
+        <summary aria-label="Language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN</summary>
+        <ul><li><a href="/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">Install</a>
     </div>
   </div>
 </nav>
@@ -205,249 +243,171 @@ footer p{max-width:70ch}
 <header class="band hero" id="top">
   <div class="in hg">
     <div>
-      <span class="pill"><span class="dot"></span>Расширение для Chrome · версия 3.0</span>
-      <h1>Узнайте, кто на самом деле лайкает ваш профиль</h1>
-      <p class="lead">Likes Scanner for Instagram собирает лайки по вашим публикациям в Instagram и показывает, кто составляет ядро аудитории, кто остывает, кто ушёл и кто пришёл новым. Каждое следующее сканирование показывает, что изменилось.</p>
+      <span class="pill"><span class="dot"></span>Chrome extension · version 3.2</span>
+      <h1>Find out who really likes your Instagram posts</h1>
+      <p class="lead">Likes Scanner for Instagram collects the likes on your Instagram posts and shows who your core audience is, who is cooling off, who has left and who just arrived. Every new scan shows what changed.</p>
       <div class="row">
-        <a class="btn b1" href="#install">Установить в Chrome</a>
-        <a class="btn b2" href="#how">Как это работает</a>
+        <a class="btn b1" href="#install">Add to Chrome</a>
+        <a class="btn b2" href="#how">How it works</a>
       </div>
-      <ul class="ticks">
-        <li>Данные только в вашем браузере</li>
-        <li>Без регистрации и паролей</li>
-        <li>Экспорт в CSV, JSON и отчёт</li>
-      </ul>
+      <ul class="ticks"><li>Data stays in your browser</li><li>No sign-up, no passwords</li><li>Export to CSV, JSON and reports</li></ul>
     </div>
 
-    <figure class="app" style="margin:0" aria-label="Экран «Обзор» в расширении">
-      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Обзор</span></div>
+    <figure class="app" style="margin:0" aria-label="The Overview screen in the extension">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Overview</span></div>
       <div class="ab">
-        <div class="tabs"><b>Обзор</b><b>Люди</b><b>Отток</b><b>Публикации</b><b>Отчёты</b></div>
-        <div class="ah"><strong>Обзор @studio.mila</strong><span class="small">30 постов · 174 человека</span></div>
-        <div class="seg" id="seg"></div>
-        <div class="cards" id="mockcards"></div>
-        <p class="small mocknote">Пример экрана на демонстрационных данных.</p>
+        <div class="tabs"><b>Overview</b><b>People</b><b>Churn</b><b>Posts</b><b>Reports</b></div>
+        <div class="ah"><strong>Overview @studio.mila</strong><span class="small">30 posts · 174 people</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="core 21"><span class="w">core&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="warm 65"><span class="w">warm&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="new 15">15</div><div style="flex:24;background:var(--sleep)" title="dormant 41"><span class="w">dormant&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="lost 32"><span class="w">lost&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">Liking less</div><div class="u">@anya.k <em>15/30</em><br>@photo_lev <em>8/30</em><br>@marta.sun <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">New active fans</div><div class="u">@dasha.r <em>3/30</em><br>@ivan_pro <em>2/30</em><br>@kate.m <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">Came back after a break</div><div class="u">@oleg.v <em>4/30</em><br>@nika_art <em>3/30</em><br>@sam.b <em>2/30</em></div></div></div>
+        <p class="small mocknote">Example screen with demo data.</p>
       </div>
     </figure>
   </div>
 </header>
 
+<main>
 <section class="band alt" id="insights">
   <div class="in">
     <div class="sh">
-      <h2>Не таблица лайков, а готовые выводы об аудитории</h2>
-      <p class="lead">Экран «Обзор» сразу отвечает на вопросы, ради которых обычно листают списки вручную.</p>
+      <h2>Not a spreadsheet of likes, but clear answers about your audience</h2>
+      <p class="lead">The Overview screen answers the questions people usually scroll through lists by hand to figure out.</p>
     </div>
-    <div class="grid3" id="ins"></div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Liking less</h3><p>Their share of likes on the last 10 posts dropped by 30 percentage points or more compared with before.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Stopped liking</h3><p>Liked at least 2 posts but skipped the last 3 or more in a row. You can set the threshold to 3, 5 or 10.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>New active fans</h3><p>Liked for the first time within your last 5 posts and have already liked twice.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>Came back</h3><p>Liking again after a break of 3 or more posts.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>You follow them, they don't like</h3><p>Accounts you follow that haven't liked any of your last 10 posts.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Core audience</h3><p>People with an engagement score of 60 or higher: the ones who reliably support every post.</p></div></div>
   </div>
 </section>
 
 <section class="band" id="screens">
   <div class="in">
     <div class="sh">
-      <h2>Как это выглядит внутри</h2>
-      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Предыдущий экран">←</button><button class="btn b2" id="next" type="button" aria-label="Следующий экран">→</button></div>
+      <h2>See what's inside</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Previous screen">←</button><button class="btn b2" id="next" type="button" aria-label="Next screen">→</button></div>
     </div>
-    <div class="gal" id="gal" tabindex="0" aria-label="Скриншоты расширения"></div>
-    <p class="small" style="margin-top:12px">Скриншоты на демонстрационных данных.</p>
+    <div class="gal" id="gal" tabindex="0" aria-label="Extension screenshots"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="The “Overview” screen"><figcaption><b>Overview</b> — audience segments and key takeaways</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="The “Person card” screen"><figcaption><b>Person card</b> — like history, score, tags and notes</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="The “Churn” screen"><figcaption><b>Churn</b> — who stopped liking and after which post</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="The “Posts” screen"><figcaption><b>Posts</b> — best day, time and format</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="The “Reports” screen"><figcaption><b>Reports</b> — HTML report, PDF and CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">Screenshots with demo data.</p>
   </div>
 </section>
 
 <section class="band alt" id="segments">
   <div class="in two">
     <div>
-      <h2>Каждый человек получает оценку от 0 до 100 и свой сегмент</h2>
-      <p class="lead" style="margin:18px 0 28px">Оценка вовлечённости учитывает и свежую активность, и всю историю, поэтому один случайный лайк не делает человека «ядром», а одна пропущенная публикация не записывает его в ушедшие.</p>
-      <div class="segs" id="segs"></div>
+      <h2>Everyone gets a score from 0 to 100 and a segment</h2>
+      <p class="lead" style="margin:18px 0 28px">The engagement score weighs both recent activity and the whole history, so one random like doesn't make someone “core”, and one missed post doesn't mark them as lost.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>Core</b><span>score of 60 or higher</span></div><div class="sr" style="--k:var(--warm)"><b>Warm</b><span>everyone else who is active</span></div><div class="sr" style="--k:var(--new)"><b>New</b><span>first like within the last 5 posts</span></div><div class="sr" style="--k:var(--sleep)"><b>Dormant</b><span>5 or more recent posts in a row without a like</span></div><div class="sr" style="--k:var(--gone)"><b>Lost</b><span>10 or more in a row, despite having liked at least 2 posts before</span></div></div>
     </div>
     <div class="score">
-      <p class="small">Как считается оценка</p>
+      <p class="small">How the score is calculated</p>
       <div class="big">0–100</div>
-      <div class="sb" id="sb"></div>
-      <p class="small" style="margin-top:18px">Давность обнуляется, если человек пропустил 10 публикаций подряд.</p>
+      <div class="sb"><div><div class="l"><span>Share of likes on the last 10 posts</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>Share of likes over all time</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>How recent the last like is</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">Recency drops to zero if a person has missed 10 posts in a row.</p>
     </div>
   </div>
 </section>
 
 <section class="band" id="how">
   <div class="in">
-    <div class="sh"><h2>Три шага до первой картины аудитории</h2></div>
-    <div class="steps">
-      <div class="st"><span class="k">1</span><h3>Войдите в Instagram в Chrome</h3><p>Расширение работает в вашей обычной сессии и делает те же запросы, что и сам сайт. Логин и пароль ему не нужны.</p></div>
-      <div class="st"><span class="k">2</span><h3>Вставьте ссылку на профиль</h3><p>Выберите, сколько последних постов проверить. 50 постов сканируются примерно за 2–3 минуты, с паузами между запросами.</p></div>
-      <div class="st"><span class="k">3</span><h3>Повторяйте и смотрите разницу</h3><p>Быстрый скан догружает только новое. Автоскан обновляет профиль не чаще раза в 12 часов, пока открыт Chrome.</p></div>
-    </div>
+    <div class="sh"><h2>Three steps to your first audience picture</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Log in to Instagram in Chrome</h3><p>The extension works inside your normal session and makes the same requests as the website itself. It never needs your login or password.</p></div><div class="st"><span class="k">2</span><h3>Paste a profile link</h3><p>Choose how many recent posts to check. 50 posts take about 2–3 minutes, with pauses between requests.</p></div><div class="st"><span class="k">3</span><h3>Scan again and compare</h3><p>A quick scan only loads what's new. Auto-scan refreshes a profile at most once every 12 hours while Chrome is open.</p></div></div>
   </div>
 </section>
 
 <section class="band alt" id="features">
   <div class="in">
-    <div class="sh"><h2>Всё, что нужно для работы с аудиторией</h2></div>
-    <div class="feat" id="feat"></div>
+    <div class="sh"><h2>Everything you need to work with your audience</h2></div>
+    <div class="feat"><div><b>Person card</b><p>How many posts they liked out of how many, first and last like, missed streak, trend, thumbnail strip, tags and a note.</p></div><div><b>Churn</b><p>Who stopped liking, after which post the most people left, and who came back.</p></div><div><b>Post analytics</b><p>Best day, time and format, posts that brought in new people, and posts liked mostly by your core.</p></div><div><b>Changes between scans</b><p>“+1 like from @nickname”, new and unavailable posts, changes in likes and comments.</p></div><div><b>Auto-scan and resume</b><p>Profiles update on their own. If Instagram cuts a scan short with a limit, the rest is loaded after 2, 4, 8 and 16 hours.</p></div><div><b>Notifications</b><p>“Skipped 3 posts in a row”, “came back”, “N new active fans” in the feed and as Chrome system notifications.</p></div><div><b>Profile comparison</b><p>Summary for a group of profiles and the audience overlap between two accounts.</p></div><div><b>Reports and export</b><p>HTML report for 7 days, 30 days or all time with charts, print to PDF, people and posts tables in CSV.</p></div></div>
   </div>
 </section>
 
 <section class="band priv" id="privacy">
   <div class="in">
-    <h2>Данные Instagram остаются у вас</h2>
-    <p class="lead" style="margin-top:16px">У расширения нет своего сервера. Всё, что оно собирает, хранится в IndexedDB вашего браузера, и вы в любой момент можете выгрузить или удалить это одной кнопкой. Подробно — в <a href="privacy.html">политике конфиденциальности</a>.</p>
-    <div class="pv">
-      <div><b>Без облака</b><p>Ни аккаунтов, ни аналитики, ни передачи собранных данных третьим лицам. Для Pro проверяется только ключ лицензии в Polar.</p></div>
-      <div><b>Без пароля</b><p>Используется уже открытая сессия Instagram в этом Chrome.</p></div>
-      <div><b>Полный экспорт</b><p>Резервная копия всех профилей и настроек одним JSON-файлом.</p></div>
-      <div><b>Бережный темп</b><p>Паузы 1,5–3,5 с между запросами, при ограничении со стороны Instagram сканер сам ставит паузу на 6–24 часа.</p></div>
-    </div>
+    <h2>Your Instagram data stays with you</h2>
+    <p class="lead" style="margin-top:16px">The extension has no server of its own. Everything it collects is stored in your browser's IndexedDB, and you can export or delete it with one click at any time. Details are in the <a href="/privacy">privacy policy</a>.</p>
+    <div class="pv"><div><b>No cloud</b><p>No accounts, no analytics, no sharing of collected data with third parties. For Pro, only the license key is checked with Polar.</p></div><div><b>No password</b><p>It uses the Instagram session that's already open in this Chrome.</p></div><div><b>Full export</b><p>Back up all profiles and settings into a single JSON file.</p></div><div><b>Gentle pace</b><p>1.5–3.5 s pauses between requests; if Instagram rate-limits you, the scanner pauses itself for 6–24 hours.</p></div></div>
   </div>
 </section>
 
 <section class="band" id="honest">
   <div class="in two">
     <div>
-      <h2>Честно о том, что видно, а что нет</h2>
-      <p class="lead" style="margin-top:18px">Для чужих постов Instagram в вебе показывает примерно 100 лайкнувших, даже если лайков больше. Счётчик лайков при этом точный. Поэтому у каждого вывода есть статус надёжности, а отсутствие человека в неполном списке никогда не считается за «не лайкнул».</p>
+      <h2>Honest about what can and can't be seen</h2>
+      <p class="lead" style="margin-top:18px">For other people's posts, Instagram on the web shows roughly 100 likers even when there are more. The like count itself is accurate. That's why every conclusion has a reliability status, and someone missing from an incomplete list is never counted as “didn't like”.</p>
     </div>
-    <div class="rel" id="rel"></div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>confirmed</b> — the full list of likers and completed follow checks.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>likely</b> — some lists are incomplete because of Instagram's limit, or the person was missing from recent checks.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>not checked</b> — no data yet, so no conclusion is drawn.</p></div></div>
   </div>
 </section>
 
 <section class="band alt" id="plans">
   <div class="in">
     <div class="sh">
-      <h2>Начните бесплатно, откройте всё одной покупкой</h2>
-      <p class="lead">Без подписки: Pro оплачивается один раз и остаётся с вами навсегда.</p>
+      <h2>Start free, unlock everything with one purchase</h2>
+      <p class="lead">No subscription: Pro is paid once and stays with you forever.</p>
     </div>
     <div class="plans">
       <div class="pl">
         <h3>Free</h3>
         <p class="price"><b>$0</b></p>
-        <p class="lim">Чтобы попробовать на своём профиле</p>
-        <ul>
-          <li>1 профиль</li>
-          <li>20 последних постов</li>
-          <li>До 50 лайкнувших на пост</li>
-          <li>До 100 подписок автора</li>
-          <li>Все экраны и выводы</li>
-        </ul>
-        <a class="btn b2" href="#install">Установить бесплатно</a>
+        <p class="lim">To try it on your own profile</p>
+        <ul><li>1 profile</li><li>20 most recent posts</li><li>Up to 50 likers per post</li><li>Up to 100 followers and followings</li><li>All screens and insights</li></ul>
+        <a class="btn b2" href="#install">Install for free</a>
       </div>
       <div class="pl hot">
-        <span class="tag">Новогодняя скидка −67%</span>
+        <span class="tag">New Year sale −67%</span>
         <h3>Pro</h3>
-        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>разовый платёж</span></p>
-        <p class="lim">Полный доступ навсегда</p>
-        <ul>
-          <li>Без лимита профилей, постов и сканирований</li>
-          <li>Все лайкнувшие и подписки, которые отдаёт Instagram</li>
-          <li>Автоскан, докачка и уведомления</li>
-          <li>Скоринг, отток и аналитика публикаций</li>
-          <li>Сравнение профилей и группы</li>
-          <li>Отчёты, CSV и JSON, заметки и теги</li>
-          <li>Все будущие обновления</li>
-        </ul>
-        <a class="btn b1" href="#install">Получить Pro за $9.99</a>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>one-time payment</span></p>
+        <p class="lim">Full access forever</p>
+        <ul><li>Unlimited profiles, posts and scans</li><li>Every liker and follower Instagram returns</li><li>Auto-scan, resume and notifications</li><li>Scoring, churn and post analytics</li><li>Profile comparison and groups</li><li>Reports, CSV and JSON, notes and tags</li><li>All future updates</li></ul>
+        <a class="btn b1" href="#install">Get Pro for $9.99</a>
       </div>
     </div>
-    <p class="note"><b>Оплата через Polar откроется вместе с выходом в Chrome Web Store.</b> После оплаты вы получите ключ лицензии и введёте его в расширении. Всё собранное на Free останется на месте, лимиты просто перестанут действовать.</p>
+    <p class="note"><b>Payment via Polar opens together with the Chrome Web Store release.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying.</p>
   </div>
 </section>
 
 <section class="band" id="install">
   <div class="in two">
     <div>
-      <h2>Установка за минуту</h2>
-      <p class="lead" style="margin-top:18px">Пока расширение распространяется архивом и ставится в режиме разработчика. При обновлении выберите ту же папку, что и раньше, и нажмите ⟳: тогда все сохранённые профили останутся на месте.</p>
+      <h2>Install in a minute</h2>
+      <p class="lead" style="margin-top:18px">For now the extension is distributed as an archive and installed in developer mode. When updating, choose the same folder as before and press ⟳ so that all saved profiles stay in place.</p>
     </div>
-    <ol class="inst">
-      <li><div><b>Распакуйте ZIP-архив</b><p>В любую постоянную папку, которую вы не будете удалять.</p></div></li>
-      <li><div><b>Откройте страницу расширений</b><p>Наберите <code>chrome://extensions</code> и включите «Режим разработчика» справа вверху.</p></div></li>
-      <li><div><b>Загрузите распакованное расширение</b><p>Выберите папку с файлом <code>manifest.json</code>.</p></div></li>
-      <li><div><b>Нажмите на значок расширения</b><p>Откроется страница сканера. Вставьте ссылку на профиль и нажмите «Сканировать».</p></div></li>
-    </ol>
+    <ol class="inst"><li><div><b>Unzip the archive</b><p>Into any permanent folder you won't delete.</p></div></li><li><div><b>Open the extensions page</b><p>Type <code>chrome://extensions</code> and turn on “Developer mode” in the top right corner.</p></div></li><li><div><b>Load the unpacked extension</b><p>Select the folder that contains <code>manifest.json</code>.</p></div></li><li><div><b>Click the extension icon</b><p>The scanner page opens. Paste a profile link and press “Scan”.</p></div></li></ol>
   </div>
 </section>
 
 <section class="band alt" id="faq">
   <div class="in">
-    <div class="sh"><h2>Частые вопросы</h2></div>
-    <div id="faql"></div>
+    <div class="sh"><h2>Frequently asked questions</h2></div>
+    <div><details><summary>Is it safe for my account?</summary><p>The extension makes the same requests the website makes when you open a profile and the “Likes” window, and it pauses between them. Still, any automated collection may conflict with Instagram's terms, so don't scan too often. If Instagram limits you, the scanner stops on its own for 6–24 hours.</p></details><details><summary>Do I need to enter my login and password?</summary><p>No. You only need to be logged in to Instagram in the same Chrome. The extension never sees your password.</p></details><details><summary>Why are some likers missing on certain posts?</summary><p>For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status.</p></details><details><summary>Are videos and Reels included?</summary><p>Not yet: photos and photo carousels are scanned. Videos and Reels are skipped.</p></details><details><summary>Does auto-scan work when Chrome is closed?</summary><p>No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself.</p></details><details><summary>Will I lose data when updating?</summary><p>Install the new version into the same folder and press ⟳ on the extensions page. Before updating you can download a full JSON backup under “Settings” → “Storage”.</p></details></div>
   </div>
 </section>
 
 <section class="band cta">
   <div class="in">
     <div>
-      <h2>Посмотрите на свою аудиторию по-новому</h2>
-      <p>Первое сканирование займёт пару минут, а со второго вы начнёте видеть, кто приходит и кто уходит.</p>
+      <h2>See your audience in a new light</h2>
+      <p>The first scan takes a couple of minutes, and from the second one on you'll see who's arriving and who's leaving.</p>
     </div>
-    <a class="btn" href="#install">Установить в Chrome</a>
+    <a class="btn" href="#install">Add to Chrome</a>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="in">
-    <p><b style="color:var(--ink)">Likes Scanner for Instagram</b> — независимый инструмент. Не связан с Instagram, Meta Platforms или Google, не одобрен и не спонсируется ими. Instagram — товарный знак Meta Platforms, Inc.</p>
-    <p><a href="privacy.html">Политика конфиденциальности</a></p>
-    <p>Автоматический сбор данных может противоречить условиям Instagram. Используйте для своих профилей и не запускайте сканирование слишком часто.</p>
+    <p><b>Likes Scanner for Instagram</b> is an independent tool. It is not affiliated with, endorsed or sponsored by Instagram, Meta Platforms or Google. Instagram is a trademark of Meta Platforms, Inc.</p>
+    <p><a href="/privacy">Privacy policy</a></p>
+    <p>Automated data collection may conflict with Instagram's terms. Use it for your own profiles and don't run scans too often.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ru" hreflang="ru" lang="ru">Русский</a></p>
   </div>
 </footer>
 
 <script>
 {
-const C={core:'var(--core)',warm:'var(--warm)',new:'var(--new)',sleep:'var(--sleep)',gone:'var(--gone)'};
-
-const seg=[['ядро',21,12,C.core],['тёплые',65,37,C.warm],['новые',15,9,C.new],['спящие',41,24,C.sleep],['ушедшие',32,18,C.gone]];
-document.getElementById('seg').innerHTML=seg.map(s=>`<div style="flex:${s[2]};background:${s[3]}" title="${s[0]} ${s[1]}">${s[2]>=12?`<span class="w">${s[0]}&nbsp;</span>`:''}${s[1]}</div>`).join('');
-
-const mock=[
- [11,'Стали лайкать меньше',C.gone,[['anya.k','15/30'],['photo_lev','8/30'],['marta.sun','16/30']]],
- [4,'Новые активные фанаты',C.core,[['dasha.r','3/30'],['ivan_pro','2/30'],['kate.m','2/30']]],
- [34,'Вернулись после паузы',C.core,[['oleg.v','4/30'],['nika_art','3/30'],['sam.b','2/30']]]];
-document.getElementById('mockcards').innerHTML=mock.map(m=>`<div class="c" style="--k:${m[2]}"><div class="n">${m[0]}</div><div class="t">${m[1]}</div><div class="u">${m[3].map(u=>`@${u[0]} <em>${u[1]}</em>`).join('<br>')}</div></div>`).join('');
-
-const ins=[
- ['Стали лайкать меньше',C.gone,'Доля лайков на последних 10 постах упала на 30 и более процентных пунктов по сравнению с прошлым.'],
- ['Перестали лайкать',C.gone,'Лайкали минимум 2 поста, но пропустили 3 и больше последних подряд. Порог можно поставить 3, 5 или 10.'],
- ['Новые активные фанаты',C.core,'Впервые лайкнули среди последних 5 публикаций и уже успели лайкнуть дважды.'],
- ['Вернулись',C.new,'Снова лайкают после паузы в 3 и больше постов.'],
- ['Вы подписаны, но они не лайкают',C.sleep,'Аккаунты, на которые вы подписаны, без единого лайка на последних 10 постах.'],
- ['Ядро аудитории',C.core,'Люди с оценкой вовлечённости 60 и выше: те, кто стабильно поддерживает каждую публикацию.']];
-document.getElementById('ins').innerHTML=ins.map(i=>`<div class="ic" style="--k:${i[1]}"><span class="sw"></span><h3>${i[0]}</h3><p>${i[2]}</p></div>`).join('');
-
-const segs=[['Ядро',C.core,'оценка 60 и выше'],['Тёплые',C.warm,'остальные активные'],['Новые',C.new,'первый лайк среди последних 5 постов'],['Спящие',C.sleep,'5 и больше последних постов подряд без лайка'],['Ушедшие',C.gone,'10 и больше подряд, хотя раньше лайкали минимум 2 поста']];
-document.getElementById('segs').innerHTML=segs.map(s=>`<div class="sr" style="--k:${s[1]}"><b>${s[0]}</b><span>${s[2]}</span></div>`).join('');
-
-const sb=[['Доля лайков на последних 10 постах',50],['Доля лайков за всё время',30],['Давность последнего лайка',20]];
-document.getElementById('sb').innerHTML=sb.map(b=>`<div><div class="l"><span>${b[0]}</span><b>${b[1]}%</b></div><div class="trk"><div style="width:${b[1]*2}%"></div></div></div>`).join('');
-
-const feat=[
- ['Карточка человека','Сколько постов лайкнул из скольких, первый и последний лайк, серия пропусков, тренд, лента миниатюр, теги и заметка.'],
- ['Отток','Кто перестал лайкать, после какого поста ушло больше всего людей и кто вернулся.'],
- ['Аналитика публикаций','Лучший день, время и формат, посты, которые привели новых людей, и посты, которые лайкнуло в основном ядро.'],
- ['Изменения между сканами','«+1 лайк от @nickname», новые и недоступные посты, изменение лайков и комментариев.'],
- ['Автоскан и докачка','Профиль обновляется сам. Если Instagram прервал скан лимитом, остаток догружается через 2, 4, 8 и 16 часов.'],
- ['Уведомления','«3 поста подряд не лайкнул», «вернулся», «N новых активных» в ленте и системными уведомлениями Chrome.'],
- ['Сравнение профилей','Сводка по группе профилей и пересечение аудиторий двух аккаунтов.'],
- ['Отчёты и экспорт','HTML-отчёт за 7 дней, 30 дней или всё время с графиками, печать в PDF, таблицы людей и постов в CSV.']];
-document.getElementById('feat').innerHTML=feat.map(f=>`<div><b>${f[0]}</b><p>${f[1]}</p></div>`).join('');
-
-const rel=[['уверены',C.core,'полный список лайкнувших и завершённые проверки подписок.'],['вероятно',C.sleep,'часть списков неполная из-за лимита Instagram, или человек пропадал в последних проверках.'],['не проверено','#7c879f','данных пока нет, вывод не делается.']];
-document.getElementById('rel').innerHTML=rel.map(r=>`<div class="rl" style="--k:${r[1]}"><span class="dot"></span><p><b>${r[0]}</b> — ${r[2]}</p></div>`).join('');
-
-
-const faq=[
- ['Это безопасно для моего аккаунта?','Расширение делает те же запросы, что и сайт, когда вы открываете профиль и окно «Нравится», и делает паузы между ними. Но любой автоматический сбор может противоречить условиям Instagram, поэтому не сканируйте слишком часто. При ограничении со стороны Instagram сканер сам останавливается на 6–24 часа.'],
- ['Нужно ли вводить логин и пароль?','Нет. Достаточно быть залогиненным в Instagram в том же Chrome. Расширение никогда не видит ваш пароль.'],
- ['Почему у некоторых постов не все лайкнувшие?','Для чужих постов Instagram в вебе отдаёт около 100 имён. Получить остальных нельзя ни на сайте, ни через расширение. Такие посты помечены, а выводы по ним получают статус «вероятно».'],
- ['Учитываются ли видео и Reels?','Пока нет: сканируются фото и карусели с фото. Видео и Reels пропускаются.'],
- ['Работает ли автоскан, когда Chrome закрыт?','Нет. Автоскан проверяет расписание раз в 30 минут, пока открыт Chrome, и сканирует один профиль за запуск в фоновой вкладке, которая закрывается сама.'],
- ['Не потеряю ли я данные при обновлении?','Ставьте новую версию в ту же папку и нажимайте ⟳ на странице расширений. Перед обновлением можно скачать полную резервную копию в JSON в разделе «Настройки» → «Хранилище».']];
-const shots=[['1-overview','Обзор','сегменты и главные выводы об аудитории'],['2-person','Карточка человека','история лайков, скоринг, теги и заметка'],['3-churn','Отток','кто перестал лайкать и с какого поста'],['4-posts','Публикации','лучший день, время и формат'],['5-reports','Отчёты','HTML-отчёт, PDF и CSV']];
 const gal=document.getElementById('gal');
-gal.innerHTML=shots.map(x=>`<figure><img src="shots/screenshot-${x[0]}.png" width="1280" height="800" loading="lazy" alt="Экран «${x[1]}»"><figcaption><b>${x[1]}</b> — ${x[2]}</figcaption></figure>`).join('');
-const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
-gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
-document.getElementById('faql').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
 }
 </script>
 </body>
