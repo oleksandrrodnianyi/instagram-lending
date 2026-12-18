@@ -1,0 +1,157 @@
+{
+  "langName": "Nederlands",
+  "meta": {
+    "title": "Likes Scanner for Instagram — zie wie je posts echt liket",
+    "description": "Chrome-extensie die de likes op je Instagram-posts analyseert en je vaste publiek toont, wie gestopt is met liken, wie terug is en nieuwe fans. De gegevens blijven in je browser.",
+    "ogLocale": "nl_NL"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — naar boven", "language": "Taal", "skip": "Naar de inhoud" },
+  "nav": { "features": "Functies", "screens": "Schermen", "privacy": "Privacy", "plans": "Prijzen", "faq": "Vragen", "install": "Installeren" },
+  "hero": {
+    "pill": "Chrome-extensie · versie 3.2",
+    "h1": "Ontdek wie je Instagram-posts echt liket",
+    "lead": "Likes Scanner for Instagram verzamelt de likes op je posts en laat zien wie je vaste publiek is, wie afhaakt, wie vertrokken is en wie net nieuw is. Elke volgende scan laat zien wat er veranderd is.",
+    "cta1": "Toevoegen aan Chrome",
+    "cta2": "Hoe het werkt",
+    "ticks": ["Gegevens blijven in je browser", "Geen account, geen wachtwoord", "Export naar CSV, JSON en rapport"]
+  },
+  "mock": {
+    "aria": "Het scherm Overzicht in de extensie",
+    "bar": "Likes Scanner · Overzicht",
+    "tabs": ["Overzicht", "Mensen", "Uitval", "Posts", "Rapporten"],
+    "title": "Overzicht @studio.mila",
+    "meta": "30 posts · 174 mensen",
+    "note": "Voorbeeldscherm met demogegevens.",
+    "segs": ["kern", "actief", "nieuw", "slapend", "weg"],
+    "cards": ["Liken minder", "Nieuwe actieve fans", "Terug na een pauze"]
+  },
+  "insights": {
+    "h2": "Geen tabel met likes, maar duidelijke antwoorden over je publiek",
+    "lead": "Het Overzicht beantwoordt meteen de vragen waarvoor je normaal lijsten met de hand doorloopt.",
+    "items": [
+      ["Liken minder", "Hun aandeel likes op de laatste 10 posts is 30 procentpunt of meer gedaald ten opzichte van eerder."],
+      ["Gestopt met liken", "Hebben minstens 2 posts geliket, maar de laatste 3 of meer op rij overgeslagen. De drempel kan 3, 5 of 10 zijn."],
+      ["Nieuwe actieve fans", "Likten voor het eerst bij je laatste 5 posts en deden dat al twee keer."],
+      ["Terug", "Liken weer na een pauze van 3 posts of meer."],
+      ["Jij volgt ze, zij liken niet", "Accounts die je volgt zonder één like op je laatste 10 posts."],
+      ["Vaste kern", "Mensen met een betrokkenheidsscore van 60 of hoger: wie elke post trouw steunt."]
+    ]
+  },
+  "screens": {
+    "h2": "Zo ziet het er vanbinnen uit",
+    "prev": "Vorig scherm",
+    "next": "Volgend scherm",
+    "galAria": "Schermafbeeldingen van de extensie",
+    "note": "Schermafbeeldingen met demogegevens.",
+    "alt": "Scherm ‘{name}’",
+    "shots": [
+      ["Overzicht", "segmenten en de belangrijkste inzichten over je publiek"],
+      ["Persoonskaart", "likegeschiedenis, score, tags en notitie"],
+      ["Uitval", "wie gestopt is met liken en vanaf welke post"],
+      ["Posts", "beste dag, tijd en formaat"],
+      ["Rapporten", "HTML-rapport, PDF en CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Iedereen krijgt een score van 0 tot 100 en een segment",
+    "lead": "De score kijkt naar recente activiteit én de hele geschiedenis. Eén toevallige like maakt niemand ‘kern’, en één gemiste post zet niemand bij de vertrokkenen.",
+    "items": [
+      ["Kern", "score van 60 of hoger"],
+      ["Actief", "alle overige actieve mensen"],
+      ["Nieuw", "eerste like bij de laatste 5 posts"],
+      ["Slapend", "5 of meer recente posts op rij zonder like"],
+      ["Weg", "10 of meer op rij, terwijl ze eerder minstens 2 posts likten"]
+    ],
+    "scoreLabel": "Zo wordt de score berekend",
+    "bars": ["Aandeel likes op de laatste 10 posts", "Aandeel likes over de hele periode", "Hoe recent de laatste like is"],
+    "scoreNote": "Het recentheidsdeel valt naar nul als iemand 10 posts op rij heeft overgeslagen."
+  },
+  "how": {
+    "h2": "In drie stappen je eerste beeld van je publiek",
+    "steps": [
+      ["Log in op Instagram in Chrome", "De extensie werkt in je gewone sessie en doet dezelfde verzoeken als de website zelf. Je inloggegevens zijn nooit nodig."],
+      ["Plak een profiellink", "Kies hoeveel recente posts je wilt controleren. 50 posts duren ongeveer 2–3 minuten, met pauzes tussen de verzoeken."],
+      ["Herhaal en vergelijk", "Een snelle scan laadt alleen wat nieuw is. De automatische scan ververst een profiel hooguit eens per 12 uur zolang Chrome open is."]
+    ]
+  },
+  "features": {
+    "h2": "Alles wat je nodig hebt om met je publiek te werken",
+    "items": [
+      ["Persoonskaart", "Hoeveel posts van hoeveel geliket, eerste en laatste like, reeks zonder like, trend, miniaturen, tags en een notitie."],
+      ["Uitval", "Wie gestopt is met liken, na welke post de meeste mensen vertrokken en wie terugkwam."],
+      ["Postanalyse", "Beste dag, tijd en formaat, posts die nieuwe mensen opleverden en posts die vooral door de kern geliket werden."],
+      ["Wijzigingen tussen scans", "‘+1 like van @nickname’, nieuwe en niet-beschikbare posts, veranderingen in likes en reacties."],
+      ["Automatisch scannen en hervatten", "Profielen worden vanzelf bijgewerkt. Breekt Instagram een scan af door een limiet, dan wordt de rest na 2, 4, 8 en 16 uur geladen."],
+      ["Meldingen", "‘3 posts op rij niet geliket’, ‘is terug’, ‘N nieuwe actieven’ in de feed en als systeemmeldingen van Chrome."],
+      ["Profielen vergelijken", "Samenvatting van een groep profielen en de overlap in publiek tussen twee accounts."],
+      ["Rapporten en export", "HTML-rapport over 7 dagen, 30 dagen of de hele periode met grafieken, afdrukken als PDF, tabellen met mensen en posts in CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Je Instagram-gegevens blijven bij jou",
+    "lead": "De extensie heeft geen eigen server. Alles wat ze verzamelt staat in de IndexedDB van je browser, en je kunt het op elk moment met één klik exporteren of verwijderen. Details in het <a href=\"{privacyUrl}\">privacybeleid</a>.",
+    "items": [
+      ["Geen cloud", "Geen accounts, geen analytics en geen delen van verzamelde gegevens met derden. Bij Pro wordt alleen de licentiesleutel bij Polar gecontroleerd."],
+      ["Geen wachtwoord", "Gebruikt de Instagram-sessie die al open is in deze Chrome."],
+      ["Volledige export", "Back-up van alle profielen en instellingen in één JSON-bestand."],
+      ["Rustig tempo", "Pauzes van 1,5–3,5 s tussen verzoeken; bij een limiet van Instagram pauzeert de scanner zelf 6–24 uur."]
+    ]
+  },
+  "honest": {
+    "h2": "Eerlijk over wat wel en niet zichtbaar is",
+    "lead": "Bij posts van anderen toont Instagram op het web ongeveer 100 mensen die geliket hebben, ook als het er meer zijn. Het aantal likes zelf klopt wel. Daarom heeft elke conclusie een betrouwbaarheidsstatus, en wie ontbreekt in een onvolledige lijst telt nooit als ‘niet geliket’.",
+    "items": [
+      ["zeker", "volledige lijst met likes en afgeronde volgcontroles."],
+      ["waarschijnlijk", "sommige lijsten zijn onvolledig door de limiet van Instagram, of de persoon ontbrak bij recente controles."],
+      ["niet gecontroleerd", "nog geen gegevens, dus geen conclusie."]
+    ]
+  },
+  "plans": {
+    "h2": "Begin gratis, ontgrendel alles met één aankoop",
+    "lead": "Geen abonnement: Pro betaal je één keer en is voor altijd van jou.",
+    "free": {
+      "lim": "Om het op je eigen profiel te proberen",
+      "items": ["1 profiel", "De 20 nieuwste posts", "Tot 50 likes per post", "Tot 100 volgers en gevolgden", "Alle schermen en inzichten"],
+      "btn": "Gratis installeren"
+    },
+    "pro": {
+      "tag": "Nieuwjaarsactie −67%",
+      "once": "eenmalige betaling",
+      "lim": "Volledige toegang voor altijd",
+      "items": ["Onbeperkt profielen, posts en scans", "Alle likes en volgers die Instagram teruggeeft", "Automatisch scannen, hervatten en meldingen", "Scores, uitval en postanalyse", "Profielen vergelijken en groepen", "Rapporten, CSV en JSON, notities en tags", "Alle toekomstige updates"],
+      "btn": "Pro voor $9.99"
+    },
+    "note": "<b>Betalen via Polar kan zodra de extensie in de Chrome Web Store staat.</b> Na betaling krijg je een licentiesleutel die je in de extensie invoert. Alles wat je met Free verzamelde blijft staan; de limieten vervallen gewoon."
+  },
+  "install": {
+    "h2": "In een minuut geïnstalleerd",
+    "lead": "Voorlopig wordt de extensie als archief verspreid en in ontwikkelaarsmodus geïnstalleerd. Kies bij een update dezelfde map als eerder en klik op ⟳, dan blijven alle opgeslagen profielen bewaard.",
+    "steps": [
+      ["Pak het ZIP-archief uit", "In een vaste map die je niet verwijdert."],
+      ["Open de extensiepagina", "Typ <code>chrome://extensions</code> en zet rechtsboven de ‘Ontwikkelaarsmodus’ aan."],
+      ["Laad de uitgepakte extensie", "Kies de map met het bestand <code>manifest.json</code>."],
+      ["Klik op het extensiepictogram", "De scannerpagina opent. Plak een profiellink en klik op ‘Scannen’."]
+    ]
+  },
+  "faq": {
+    "h2": "Veelgestelde vragen",
+    "items": [
+      ["Is het veilig voor mijn account?", "De extensie doet dezelfde verzoeken als de website wanneer je een profiel en het venster ‘Vind-ik-leuks’ opent, met pauzes ertussen. Toch kan elke automatische verzameling ingaan tegen de voorwaarden van Instagram, dus scan niet te vaak. Bij een limiet van Instagram stopt de scanner zelf 6–24 uur."],
+      ["Moet ik mijn gebruikersnaam en wachtwoord invoeren?", "Nee. Je hoeft alleen ingelogd te zijn op Instagram in dezelfde Chrome. De extensie ziet je wachtwoord nooit."],
+      ["Waarom ontbreken er likes bij sommige posts?", "Bij posts van anderen geeft Instagram op het web ongeveer 100 namen terug. De rest is niet op te halen, niet op de website en niet via de extensie. Zulke posts worden gemarkeerd en conclusies erover krijgen de status ‘waarschijnlijk’."],
+      ["Worden video's en Reels meegeteld?", "Nog niet: foto's en fotocarrousels worden gescand. Video's en Reels worden overgeslagen."],
+      ["Werkt de automatische scan als Chrome gesloten is?", "Nee. De automatische scan controleert het schema elke 30 minuten zolang Chrome open is en scant per keer één profiel in een achtergrondtabblad dat zichzelf sluit."],
+      ["Raak ik gegevens kwijt bij een update?", "Installeer de nieuwe versie in dezelfde map en klik op ⟳ op de extensiepagina. Vóór de update kun je onder ‘Instellingen’ → ‘Opslag’ een volledige JSON-back-up downloaden."]
+    ]
+  },
+  "cta": {
+    "h2": "Bekijk je publiek met andere ogen",
+    "p": "De eerste scan duurt een paar minuten, en vanaf de tweede zie je wie er komt en wie er gaat.",
+    "btn": "Toevoegen aan Chrome"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> is een onafhankelijke tool. Niet verbonden aan, goedgekeurd of gesponsord door Instagram, Meta Platforms of Google. Instagram is een handelsmerk van Meta Platforms, Inc.",
+    "privacyLink": "Privacybeleid",
+    "tos": "Automatisch verzamelen van gegevens kan ingaan tegen de voorwaarden van Instagram. Gebruik het voor je eigen profielen en scan niet te vaak."
+  }
+}

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — kto naprawdę lajkuje Twoje posty</title>
+<meta name="description" content="Rozszerzenie Chrome, które analizuje polubienia Twoich postów na Instagramie i pokazuje stałych odbiorców, kto przestał lajkować, kto wrócił i nowych fanów. Dane zostają w Twojej przeglądarce.">
+<link rel="canonical" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — kto naprawdę lajkuje Twoje posty">
+<meta property="og:description" content="Rozszerzenie Chrome, które analizuje polubienia Twoich postów na Instagramie i pokazuje stałych odbiorców, kto przestał lajkować, kto wrócił i nowych fanów. Dane zostają w Twojej przeglądarce.">
+<meta property="og:url" content="https://likesscanner.com/pl">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Rozszerzenie Chrome, które analizuje polubienia Twoich postów na Instagramie i pokazuje stałych odbiorców, kto przestał lajkować, kto wrócił i nowych fanów. Dane zostają w Twojej przeglądarce.","url":"https://likesscanner.com/pl","inLanguage":"pl","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pl","mainEntity":[{"@type":"Question","name":"Czy to bezpieczne dla mojego konta?","acceptedAnswer":{"@type":"Answer","text":"Rozszerzenie wysyła te same zapytania co strona, gdy otwierasz profil i okno „Polubienia”, i robi przerwy między nimi. Mimo to każde automatyczne zbieranie danych może naruszać warunki Instagrama, więc nie skanuj zbyt często. Przy ograniczeniu ze strony Instagrama skaner sam zatrzymuje się na 6–24 godziny."}},{"@type":"Question","name":"Czy muszę podawać login i hasło?","acceptedAnswer":{"@type":"Answer","text":"Nie. Wystarczy być zalogowanym do Instagrama w tym samym Chrome. Rozszerzenie nigdy nie widzi Twojego hasła."}},{"@type":"Question","name":"Dlaczego przy niektórych postach brakuje polubień?","acceptedAnswer":{"@type":"Answer","text":"Przy cudzych postach Instagram w przeglądarce zwraca około 100 nazw. Pozostałych nie da się pobrać ani na stronie, ani przez rozszerzenie. Takie posty są oznaczone, a wnioski na ich podstawie dostają status „prawdopodobne”."}},{"@type":"Question","name":"Czy uwzględniane są filmy i Reels?","acceptedAnswer":{"@type":"Answer","text":"Jeszcze nie: skanowane są zdjęcia i karuzele zdjęć. Filmy i Reels są pomijane."}},{"@type":"Question","name":"Czy autoskan działa, gdy Chrome jest zamknięty?","acceptedAnswer":{"@type":"Answer","text":"Nie. Autoskan sprawdza harmonogram co 30 minut, gdy Chrome jest otwarty, i skanuje jeden profil na raz w karcie w tle, która sama się zamyka."}},{"@type":"Question","name":"Czy stracę dane przy aktualizacji?","acceptedAnswer":{"@type":"Answer","text":"Zainstaluj nową wersję w tym samym folderze i kliknij ⟳ na stronie rozszerzeń. Przed aktualizacją możesz pobrać pełną kopię zapasową w JSON w sekcji „Ustawienia” → „Pamięć”."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — do góry">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span style="font-weight:500;color:var(--mute)">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">Funkcje</a>
+      <a href="#screens">Ekrany</a>
+      <a href="#privacy">Prywatność</a>
+      <a href="#plans">Cennik</a>
+      <a href="#faq">Pytania</a>
+      <details class="lang">
+        <summary aria-label="Język"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>PL</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl" aria-current="page">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">Zainstaluj</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Rozszerzenie Chrome · wersja 3.2</span>
+      <h1>Sprawdź, kto naprawdę lajkuje Twoje posty na Instagramie</h1>
+      <p class="lead">Likes Scanner for Instagram zbiera polubienia Twoich postów i pokazuje, kto tworzy trzon Twojej publiczności, kto stygnie, kto odszedł, a kto dopiero się pojawił. Każde kolejne skanowanie pokazuje, co się zmieniło.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Dodaj do Chrome</a>
+        <a class="btn b2" href="#how">Jak to działa</a>
+      </div>
+      <ul class="ticks"><li>Dane tylko w Twojej przeglądarce</li><li>Bez rejestracji i haseł</li><li>Eksport do CSV, JSON i raportu</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="Ekran Przegląd w rozszerzeniu">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Przegląd</span></div>
+      <div class="ab">
+        <div class="tabs"><b>Przegląd</b><b>Ludzie</b><b>Odpływ</b><b>Posty</b><b>Raporty</b></div>
+        <div class="ah"><strong>Przegląd @studio.mila</strong><span class="small">30 postów · 174 osoby</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="trzon 21"><span class="w">trzon&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="aktywni 65"><span class="w">aktywni&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="nowi 15">15</div><div style="flex:24;background:var(--sleep)" title="uśpieni 41"><span class="w">uśpieni&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="utraceni 32"><span class="w">utraceni&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">Lajkują mniej</div><div class="u">@anya.k <em>15/30</em><br>@photo_lev <em>8/30</em><br>@marta.sun <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">Nowi aktywni fani</div><div class="u">@dasha.r <em>3/30</em><br>@ivan_pro <em>2/30</em><br>@kate.m <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">Wrócili po przerwie</div><div class="u">@oleg.v <em>4/30</em><br>@nika_art <em>3/30</em><br>@sam.b <em>2/30</em></div></div></div>
+        <p class="small mocknote">Przykładowy ekran na danych demonstracyjnych.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>Nie tabela polubień, tylko gotowe wnioski o Twoich odbiorcach</h2>
+      <p class="lead">Ekran Przegląd od razu odpowiada na pytania, dla których zwykle przegląda się listy ręcznie.</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Lajkują mniej</h3><p>Ich udział polubień w ostatnich 10 postach spadł o 30 punktów procentowych lub więcej w porównaniu z wcześniejszym okresem.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Przestali lajkować</h3><p>Polubili co najmniej 2 posty, ale pominęli 3 ostatnie lub więcej z rzędu. Próg można ustawić na 3, 5 lub 10.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Nowi aktywni fani</h3><p>Po raz pierwszy polubili któryś z Twoich 5 ostatnich postów i zrobili to już dwa razy.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>Wrócili</h3><p>Znowu lajkują po przerwie trwającej 3 posty lub dłużej.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>Obserwujesz ich, a oni nie lajkują</h3><p>Konta, które obserwujesz, bez ani jednego polubienia w Twoich 10 ostatnich postach.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Trzon publiczności</h3><p>Osoby z wynikiem zaangażowania 60 lub wyższym: te, które regularnie wspierają każdy post.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>Jak to wygląda w środku</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Poprzedni ekran">←</button><button class="btn b2" id="next" type="button" aria-label="Następny ekran">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Zrzuty ekranu rozszerzenia"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="Ekran „Przegląd”"><figcaption><b>Przegląd</b> — segmenty i najważniejsze wnioski o odbiorcach</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="Ekran „Karta osoby”"><figcaption><b>Karta osoby</b> — historia polubień, wynik, tagi i notatka</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="Ekran „Odpływ”"><figcaption><b>Odpływ</b> — kto przestał lajkować i od którego posta</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="Ekran „Posty”"><figcaption><b>Posty</b> — najlepszy dzień, godzina i format</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="Ekran „Raporty”"><figcaption><b>Raporty</b> — raport HTML, PDF i CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">Zrzuty ekranu na danych demonstracyjnych.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>Każda osoba dostaje wynik od 0 do 100 i swój segment</h2>
+      <p class="lead" style="margin:18px 0 28px">Wynik zaangażowania uwzględnia zarówno świeżą aktywność, jak i całą historię, więc jedno przypadkowe polubienie nie czyni nikogo „trzonem”, a jeden pominięty post nie zalicza go do utraconych.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>Trzon</b><span>wynik 60 lub wyższy</span></div><div class="sr" style="--k:var(--warm)"><b>Aktywni</b><span>pozostali aktywni</span></div><div class="sr" style="--k:var(--new)"><b>Nowi</b><span>pierwsze polubienie w ostatnich 5 postach</span></div><div class="sr" style="--k:var(--sleep)"><b>Uśpieni</b><span>5 lub więcej ostatnich postów z rzędu bez polubienia</span></div><div class="sr" style="--k:var(--gone)"><b>Utraceni</b><span>10 lub więcej z rzędu, choć wcześniej polubili co najmniej 2 posty</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">Jak liczony jest wynik</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>Udział polubień w ostatnich 10 postach</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>Udział polubień w całej historii</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>Jak dawno było ostatnie polubienie</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">Składowa „świeżość” spada do zera, jeśli ktoś pominął 10 postów z rzędu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>Trzy kroki do pierwszego obrazu publiczności</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Zaloguj się do Instagrama w Chrome</h3><p>Rozszerzenie działa w Twojej zwykłej sesji i wysyła te same zapytania co sama strona. Nigdy nie potrzebuje loginu ani hasła.</p></div><div class="st"><span class="k">2</span><h3>Wklej link do profilu</h3><p>Wybierz, ile ostatnich postów sprawdzić. 50 postów skanuje się około 2–3 minut, z przerwami między zapytaniami.</p></div><div class="st"><span class="k">3</span><h3>Powtarzaj i porównuj</h3><p>Szybkie skanowanie pobiera tylko nowości. Autoskan odświeża profil nie częściej niż raz na 12 godzin, gdy Chrome jest otwarty.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>Wszystko, czego potrzebujesz do pracy z odbiorcami</h2></div>
+    <div class="feat"><div><b>Karta osoby</b><p>Ile postów polubił z ilu, pierwsze i ostatnie polubienie, seria pominięć, trend, miniatury, tagi i notatka.</p></div><div><b>Odpływ</b><p>Kto przestał lajkować, po którym poście odeszło najwięcej osób i kto wrócił.</p></div><div><b>Analiza postów</b><p>Najlepszy dzień, godzina i format, posty, które przyciągnęły nowe osoby, i posty polubione głównie przez trzon.</p></div><div><b>Zmiany między skanami</b><p>„+1 polubienie od @nickname”, nowe i niedostępne posty, zmiany liczby polubień i komentarzy.</p></div><div><b>Autoskan i wznawianie</b><p>Profil aktualizuje się sam. Jeśli Instagram przerwie skan limitem, reszta zostanie pobrana po 2, 4, 8 i 16 godzinach.</p></div><div><b>Powiadomienia</b><p>„3 posty z rzędu bez polubienia”, „wrócił”, „N nowych aktywnych” w kanale i jako powiadomienia systemowe Chrome.</p></div><div><b>Porównanie profili</b><p>Podsumowanie grupy profili i część wspólna odbiorców dwóch kont.</p></div><div><b>Raporty i eksport</b><p>Raport HTML za 7 dni, 30 dni lub cały okres z wykresami, druk do PDF, tabele osób i postów w CSV.</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Twoje dane z Instagrama zostają u Ciebie</h2>
+    <p class="lead" style="margin-top:16px">Rozszerzenie nie ma własnego serwera. Wszystko, co zbiera, jest przechowywane w IndexedDB Twojej przeglądarki i w każdej chwili możesz to wyeksportować lub usunąć jednym kliknięciem. Szczegóły w <a href="/privacy">polityce prywatności</a>.</p>
+    <div class="pv"><div><b>Bez chmury</b><p>Bez kont, bez analityki i bez przekazywania zebranych danych osobom trzecim. W wersji Pro sprawdzany jest tylko klucz licencji w Polar.</p></div><div><b>Bez hasła</b><p>Wykorzystywana jest sesja Instagrama już otwarta w tym Chrome.</p></div><div><b>Pełny eksport</b><p>Kopia zapasowa wszystkich profili i ustawień w jednym pliku JSON.</p></div><div><b>Ostrożne tempo</b><p>Przerwy 1,5–3,5 s między zapytaniami; przy ograniczeniu ze strony Instagrama skaner sam robi przerwę na 6–24 godziny.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>Uczciwie o tym, co widać, a czego nie</h2>
+      <p class="lead" style="margin-top:18px">Przy cudzych postach Instagram w przeglądarce pokazuje około 100 osób, które polubiły post, nawet jeśli jest ich więcej. Licznik polubień jest za to dokładny. Dlatego każdy wniosek ma status wiarygodności, a brak kogoś na niepełnej liście nigdy nie jest liczony jako „nie polubił”.</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>pewne</b> — pełna lista polubień i zakończone sprawdzanie obserwujących.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>prawdopodobne</b> — część list jest niepełna z powodu limitu Instagrama albo osoby brakowało w ostatnich sprawdzeniach.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>niesprawdzone</b> — brak danych, więc nie wyciągamy wniosków.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>Zacznij za darmo, odblokuj wszystko jednym zakupem</h2>
+      <p class="lead">Bez subskrypcji: za Pro płacisz raz i masz je na zawsze.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">Żeby wypróbować na własnym profilu</p>
+        <ul><li>1 profil</li><li>20 najnowszych postów</li><li>Do 50 polubień na post</li><li>Do 100 obserwujących i obserwowanych</li><li>Wszystkie ekrany i wnioski</li></ul>
+        <a class="btn b2" href="#install">Zainstaluj za darmo</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">Noworoczna zniżka −67%</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>jednorazowa płatność</span></p>
+        <p class="lim">Pełny dostęp na zawsze</p>
+        <ul><li>Bez limitu profili, postów i skanów</li><li>Wszystkie polubienia i obserwujący, których zwraca Instagram</li><li>Autoskan, wznawianie i powiadomienia</li><li>Scoring, odpływ i analiza postów</li><li>Porównanie profili i grupy</li><li>Raporty, CSV i JSON, notatki i tagi</li><li>Wszystkie przyszłe aktualizacje</li></ul>
+        <a class="btn b1" href="#install">Kup Pro za $9.99</a>
+      </div>
+    </div>
+    <p class="note"><b>Płatność przez Polar ruszy razem z premierą w Chrome Web Store.</b> Po zapłacie otrzymasz klucz licencji, który wpiszesz w rozszerzeniu. Wszystko, co zebrałeś w wersji Free, zostanie na miejscu, a limity po prostu przestaną obowiązywać.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>Instalacja w minutę</h2>
+      <p class="lead" style="margin-top:18px">Na razie rozszerzenie jest rozpowszechniane jako archiwum i instalowane w trybie dewelopera. Przy aktualizacji wybierz ten sam folder co wcześniej i kliknij ⟳, aby zachować wszystkie zapisane profile.</p>
+    </div>
+    <ol class="inst"><li><div><b>Rozpakuj archiwum ZIP</b><p>Do dowolnego stałego folderu, którego nie usuniesz.</p></div></li><li><div><b>Otwórz stronę rozszerzeń</b><p>Wpisz <code>chrome://extensions</code> i włącz „Tryb dewelopera” w prawym górnym rogu.</p></div></li><li><div><b>Załaduj rozpakowane rozszerzenie</b><p>Wybierz folder z plikiem <code>manifest.json</code>.</p></div></li><li><div><b>Kliknij ikonę rozszerzenia</b><p>Otworzy się strona skanera. Wklej link do profilu i kliknij „Skanuj”.</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>Częste pytania</h2></div>
+    <div><details><summary>Czy to bezpieczne dla mojego konta?</summary><p>Rozszerzenie wysyła te same zapytania co strona, gdy otwierasz profil i okno „Polubienia”, i robi przerwy między nimi. Mimo to każde automatyczne zbieranie danych może naruszać warunki Instagrama, więc nie skanuj zbyt często. Przy ograniczeniu ze strony Instagrama skaner sam zatrzymuje się na 6–24 godziny.</p></details><details><summary>Czy muszę podawać login i hasło?</summary><p>Nie. Wystarczy być zalogowanym do Instagrama w tym samym Chrome. Rozszerzenie nigdy nie widzi Twojego hasła.</p></details><details><summary>Dlaczego przy niektórych postach brakuje polubień?</summary><p>Przy cudzych postach Instagram w przeglądarce zwraca około 100 nazw. Pozostałych nie da się pobrać ani na stronie, ani przez rozszerzenie. Takie posty są oznaczone, a wnioski na ich podstawie dostają status „prawdopodobne”.</p></details><details><summary>Czy uwzględniane są filmy i Reels?</summary><p>Jeszcze nie: skanowane są zdjęcia i karuzele zdjęć. Filmy i Reels są pomijane.</p></details><details><summary>Czy autoskan działa, gdy Chrome jest zamknięty?</summary><p>Nie. Autoskan sprawdza harmonogram co 30 minut, gdy Chrome jest otwarty, i skanuje jeden profil na raz w karcie w tle, która sama się zamyka.</p></details><details><summary>Czy stracę dane przy aktualizacji?</summary><p>Zainstaluj nową wersję w tym samym folderze i kliknij ⟳ na stronie rozszerzeń. Przed aktualizacją możesz pobrać pełną kopię zapasową w JSON w sekcji „Ustawienia” → „Pamięć”.</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>Spójrz na swoich odbiorców inaczej</h2>
+      <p>Pierwsze skanowanie zajmie kilka minut, a od drugiego zobaczysz, kto przychodzi, a kto odchodzi.</p>
+    </div>
+    <a class="btn" href="#install">Dodaj do Chrome</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> to niezależne narzędzie. Nie jest powiązane z Instagramem, Meta Platforms ani Google, nie jest przez nie zatwierdzone ani sponsorowane. Instagram jest znakiem towarowym Meta Platforms, Inc.</p>
+    <p><a href="/privacy">Polityka prywatności</a></p>
+    <p>Automatyczne zbieranie danych może naruszać warunki Instagrama. Używaj go do własnych profili i nie skanuj zbyt często.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/ru" hreflang="ru" lang="ru">Русский</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

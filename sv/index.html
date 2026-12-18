@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Likes Scanner for Instagram — se vem som verkligen gillar dina inlägg</title>
+<meta name="description" content="Chrome-tillägg som analyserar gillamarkeringarna på dina Instagram-inlägg och visar din kärnpublik, vem som slutat gilla, vem som kommit tillbaka och nya fans. Datan stannar i din webbläsare.">
+<link rel="canonical" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="en" href="https://likesscanner.com/">
+<link rel="alternate" hreflang="es" href="https://likesscanner.com/es">
+<link rel="alternate" hreflang="pt" href="https://likesscanner.com/pt">
+<link rel="alternate" hreflang="fr" href="https://likesscanner.com/fr">
+<link rel="alternate" hreflang="de" href="https://likesscanner.com/de">
+<link rel="alternate" hreflang="it" href="https://likesscanner.com/it">
+<link rel="alternate" hreflang="nl" href="https://likesscanner.com/nl">
+<link rel="alternate" hreflang="pl" href="https://likesscanner.com/pl">
+<link rel="alternate" hreflang="ro" href="https://likesscanner.com/ro">
+<link rel="alternate" hreflang="cs" href="https://likesscanner.com/cs">
+<link rel="alternate" hreflang="sv" href="https://likesscanner.com/sv">
+<link rel="alternate" hreflang="ru" href="https://likesscanner.com/ru">
+<link rel="alternate" hreflang="x-default" href="https://likesscanner.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Likes Scanner for Instagram">
+<meta property="og:title" content="Likes Scanner for Instagram — se vem som verkligen gillar dina inlägg">
+<meta property="og:description" content="Chrome-tillägg som analyserar gillamarkeringarna på dina Instagram-inlägg och visar din kärnpublik, vem som slutat gilla, vem som kommit tillbaka och nya fans. Datan stannar i din webbläsare.">
+<meta property="og:url" content="https://likesscanner.com/sv">
+<meta property="og:image" content="https://likesscanner.com/shots/screenshot-1-overview.png">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Likes Scanner for Instagram","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Chrome-tillägg som analyserar gillamarkeringarna på dina Instagram-inlägg och visar din kärnpublik, vem som slutat gilla, vem som kommit tillbaka och nya fans. Datan stannar i din webbläsare.","url":"https://likesscanner.com/sv","inLanguage":"sv","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"9.99","priceCurrency":"USD"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"sv","mainEntity":[{"@type":"Question","name":"Är det säkert för mitt konto?","acceptedAnswer":{"@type":"Answer","text":"Tillägget gör samma förfrågningar som webbplatsen när du öppnar en profil och fönstret ”Gillamarkeringar”, med pauser emellan. Ändå kan all automatisk insamling strida mot Instagrams villkor, så skanna inte för ofta. Om Instagram begränsar dig stannar skannern själv i 6–24 timmar."}},{"@type":"Question","name":"Måste jag ange användarnamn och lösenord?","acceptedAnswer":{"@type":"Answer","text":"Nej. Du behöver bara vara inloggad på Instagram i samma Chrome. Tillägget ser aldrig ditt lösenord."}},{"@type":"Question","name":"Varför saknas gillningar på vissa inlägg?","acceptedAnswer":{"@type":"Answer","text":"För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”."}},{"@type":"Question","name":"Räknas videor och Reels?","acceptedAnswer":{"@type":"Answer","text":"Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över."}},{"@type":"Question","name":"Fungerar autoskanning när Chrome är stängt?","acceptedAnswer":{"@type":"Answer","text":"Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv."}},{"@type":"Question","name":"Förlorar jag data när jag uppdaterar?","acceptedAnswer":{"@type":"Answer","text":"Installera den nya versionen i samma mapp och klicka på ⟳ på sidan för tillägg. Före uppdateringen kan du ladda ner en fullständig JSON-säkerhetskopia under ”Inställningar” → ”Lagring”."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0f1628;--card:#131b30;--line:#22304f;--ink:#eef1f8;--mute:#9aa6c2;--acc:#6d72f2;--acc2:#8b90ff;
+--core:#5fe0a8;--warm:#aab4ff;--new:#7dd8f0;--sleep:#f2c862;--gone:#ff9a9a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#5a5fe6}
+.b2{border-color:var(--line);color:var(--ink);background:var(--card)}.b2:hover{border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:13px;color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgb(10 15 29/.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a:hover{color:var(--ink)}
+.links .btn{min-height:40px;color:#fff;padding:0 16px}
+@media(max-width:820px){.links a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 0,#1b2250 0,transparent 70%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{margin:18px 0 18px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--core);flex:none}
+.hero .row{margin:28px 0 18px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15px;padding:0;margin:0;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--core);font-weight:700}
+
+/* app mock */
+.app{background:var(--bg2);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px #000a,0 0 0 1px #ffffff08 inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a3657}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute)}
+.ab{padding:18px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs b{font-weight:500;font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.tabs b:first-child{background:#1e2650;border-color:var(--acc);color:var(--ink)}
+.ah{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:10px}
+.ah strong{font-size:17px}
+.seg{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12.5px;font-weight:600;color:#0a0f1d}
+.seg div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:560px){.seg .w{display:none}.cards{grid-template-columns:minmax(0,1fr)}.cards .c:nth-child(n+3){display:none}}
+.c{border:1px solid var(--line);border-top:3px solid var(--k);border-radius:12px;padding:12px;background:var(--card)}
+.c .n{font-size:30px;font-weight:800;color:var(--k);line-height:1}
+.c .t{font-weight:600;font-size:14px;color:var(--k);margin:6px 0 8px;line-height:1.25}
+.c .u{font-size:13px;color:var(--acc2);line-height:1.7}
+.c .u em{font-style:normal;color:var(--mute)}
+.mocknote{margin-top:10px}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000c}
+.gal figcaption{margin-top:12px;color:var(--mute)}
+.gal figcaption b{color:var(--ink)}
+.gal:focus-visible{outline:3px solid var(--new);outline-offset:4px}
+#prev,#next{width:48px;padding:0;font-size:20px}
+
+/* insights */
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ic h3{color:var(--k);margin-bottom:8px}
+.ic p{color:var(--mute);font-size:15.5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-bottom:14px}
+
+/* segments */
+.segs{display:grid;gap:10px;margin-top:8px}
+.sr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+.sr b{color:var(--k);font-size:17px}
+.sr span{color:var(--mute)}
+@media(max-width:560px){.sr{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--core)}
+.sb{margin-top:18px;display:grid;gap:14px}
+.sb .l{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.sb .l b{color:var(--ink)}
+.trk{height:12px;border-radius:6px;background:#1d2742;overflow:hidden}
+.trk div{height:100%;border-radius:6px;background:var(--acc)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+.st{border-top:2px solid var(--acc);padding-top:18px}
+.st .k{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.st p{color:var(--mute);margin-top:8px}
+
+/* privacy */
+.priv{background:linear-gradient(180deg,#0f1a2e,#0b1322);border-block:1px solid var(--line)}
+.pv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.pv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pv{grid-template-columns:minmax(0,1fr)}}
+.pv div{border-left:2px solid var(--core);padding-left:16px}
+.pv b{display:block;font-size:18px;margin-bottom:6px}
+.pv p{color:var(--mute);font-size:15px}
+
+/* reliability */
+.rel{display:grid;gap:12px;margin-top:28px}
+.rl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.rl .dot{margin-top:8px;background:var(--k);width:12px;height:12px}
+.rl p{color:var(--mute)}
+.rl b{color:var(--ink)}
+
+/* features list */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat div{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{color:var(--mute);font-size:15.5px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pl.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset;background:#151c3c}
+.pl h3{font-size:24px}
+.pl .lim{color:var(--ink);font-weight:600}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.price b{font-size:clamp(40px,5vw,52px);font-weight:800;line-height:1}
+.price s{color:var(--mute);font-size:22px;text-decoration-color:var(--gone);text-decoration-thickness:2px}
+.price span{color:var(--mute);font-size:15px}
+.pl ul{flex:1;align-content:start}
+.pl .btn{margin-top:6px}
+.pl ul{margin:0;padding:0;list-style:none;color:var(--mute);display:grid;gap:8px;font-size:15.5px}
+.pl li::before{content:"✓ ";color:var(--core);font-weight:700}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--acc);color:#fff}
+.note{margin-top:18px;background:#1a2140;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--mute)}
+.note b{color:var(--ink)}
+
+/* install */
+.inst{display:grid;gap:12px;counter-reset:i;padding:0;margin:0;list-style:none}
+.inst li{counter-increment:i;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inst li::before{content:counter(i);width:36px;height:36px;border-radius:10px;background:#222b52;color:var(--acc2);font-weight:800;display:flex;align-items:center;justify-content:center}
+.inst p{color:var(--mute);font-size:15px;margin-top:2px}
+code{background:#1d2742;border-radius:6px;padding:2px 7px;font-size:14px;overflow-wrap:anywhere;color:var(--ink)}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--acc2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 20px;max-width:75ch}
+
+/* cta + footer */
+.cta{background:var(--acc);color:#fff;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{max-width:24ch}
+.cta p{opacity:.9;margin-top:10px;max-width:56ch}
+.cta .btn{background:#fff;color:#2b2f8f}
+footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+
+/* language switcher */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute);font-size:14px;font-weight:500}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after,.lang[open] summary::after{content:none}
+.lang[open] summary{color:var(--ink);border-color:var(--acc)}
+.lang ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 50px -10px #000c;display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:2px;max-height:70vh;overflow:auto;z-index:10}
+.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.lang li a:hover,.lang li a[aria-current]{background:#1e2650}
+details.lang{border:0}
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .langs a{color:var(--mute);text-decoration:none}
+footer .langs a:hover{color:var(--ink)}
+[dir=rtl] .ticks li::before,[dir=rtl] .pl li::before{content:" ✓"}
+[dir=rtl] .pv div{border-left:0;border-right:2px solid var(--core);padding-left:0;padding-right:16px}
+[dir=rtl] #faq summary{padding:20px 0 20px 36px}
+[dir=rtl] #faq summary::after{right:auto;left:4px}
+[dir=rtl] #prev,[dir=rtl] #next{transform:scaleX(-1)}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Likes Scanner for Instagram — till toppen">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#6d72f2"/><rect x="6" y="17" width="4" height="7" rx="1.5" fill="#5fe0a8"/><rect x="13" y="11" width="4" height="13" rx="1.5" fill="#aab4ff"/><rect x="20" y="6" width="4" height="18" rx="1.5" fill="#fff"/></svg>
+      <span>Likes Scanner <span style="font-weight:500;color:var(--mute)">for Instagram</span></span>
+    </a>
+    <div class="links">
+      <a href="#insights">Funktioner</a>
+      <a href="#screens">Vyer</a>
+      <a href="#privacy">Integritet</a>
+      <a href="#plans">Priser</a>
+      <a href="#faq">Frågor</a>
+      <details class="lang">
+        <summary aria-label="Språk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>SV</summary>
+        <ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es" hreflang="es" lang="es">Español</a></li><li><a href="/pt" hreflang="pt" lang="pt">Português</a></li><li><a href="/fr" hreflang="fr" lang="fr">Français</a></li><li><a href="/de" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ro" hreflang="ro" lang="ro">Română</a></li><li><a href="/cs" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/sv" hreflang="sv" lang="sv" aria-current="page">Svenska</a></li><li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li></ul>
+      </details>
+      <a class="btn b1" href="#install">Installera</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in hg">
+    <div>
+      <span class="pill"><span class="dot"></span>Chrome-tillägg · version 3.2</span>
+      <h1>Ta reda på vem som verkligen gillar dina Instagram-inlägg</h1>
+      <p class="lead">Likes Scanner for Instagram samlar in gillamarkeringarna på dina inlägg och visar vilka som är din kärnpublik, vilka som svalnar, vilka som har lämnat och vilka som just har kommit. Varje ny skanning visar vad som har ändrats.</p>
+      <div class="row">
+        <a class="btn b1" href="#install">Lägg till i Chrome</a>
+        <a class="btn b2" href="#how">Så fungerar det</a>
+      </div>
+      <ul class="ticks"><li>Datan stannar i din webbläsare</li><li>Ingen registrering, inga lösenord</li><li>Export till CSV, JSON och rapport</li></ul>
+    </div>
+
+    <figure class="app" style="margin:0" aria-label="Översiktsvyn i tillägget">
+      <div class="bar"><i></i><i></i><i></i><span>Likes Scanner · Översikt</span></div>
+      <div class="ab">
+        <div class="tabs"><b>Översikt</b><b>Personer</b><b>Bortfall</b><b>Inlägg</b><b>Rapporter</b></div>
+        <div class="ah"><strong>Översikt @studio.mila</strong><span class="small">30 inlägg · 174 personer</span></div>
+        <div class="seg"><div style="flex:12;background:var(--core)" title="kärna 21"><span class="w">kärna&nbsp;</span>21</div><div style="flex:37;background:var(--warm)" title="aktiva 65"><span class="w">aktiva&nbsp;</span>65</div><div style="flex:9;background:var(--new)" title="nya 15">15</div><div style="flex:24;background:var(--sleep)" title="vilande 41"><span class="w">vilande&nbsp;</span>41</div><div style="flex:18;background:var(--gone)" title="borta 32"><span class="w">borta&nbsp;</span>32</div></div>
+        <div class="cards"><div class="c" style="--k:var(--gone)"><div class="n">11</div><div class="t">Gillar mindre</div><div class="u">@anya.k <em>15/30</em><br>@photo_lev <em>8/30</em><br>@marta.sun <em>16/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">4</div><div class="t">Nya aktiva fans</div><div class="u">@dasha.r <em>3/30</em><br>@ivan_pro <em>2/30</em><br>@kate.m <em>2/30</em></div></div><div class="c" style="--k:var(--core)"><div class="n">34</div><div class="t">Tillbaka efter en paus</div><div class="u">@oleg.v <em>4/30</em><br>@nika_art <em>3/30</em><br>@sam.b <em>2/30</em></div></div></div>
+        <p class="small mocknote">Exempelvy med demodata.</p>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band alt" id="insights">
+  <div class="in">
+    <div class="sh">
+      <h2>Ingen tabell med gillningar, utan tydliga svar om din publik</h2>
+      <p class="lead">Översikten svarar direkt på de frågor man annars bläddrar igenom listor för hand för att besvara.</p>
+    </div>
+    <div class="grid3"><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Gillar mindre</h3><p>Deras andel gillningar på de senaste 10 inläggen har sjunkit med 30 procentenheter eller mer jämfört med tidigare.</p></div><div class="ic" style="--k:var(--gone)"><span class="sw"></span><h3>Har slutat gilla</h3><p>Har gillat minst 2 inlägg men hoppat över de senaste 3 eller fler i rad. Gränsen kan sättas till 3, 5 eller 10.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Nya aktiva fans</h3><p>Gillade för första gången bland dina senaste 5 inlägg och har redan gjort det två gånger.</p></div><div class="ic" style="--k:var(--new)"><span class="sw"></span><h3>Är tillbaka</h3><p>Gillar igen efter ett uppehåll på 3 inlägg eller fler.</p></div><div class="ic" style="--k:var(--sleep)"><span class="sw"></span><h3>Du följer dem, de gillar inte</h3><p>Konton du följer som inte har gillat något av dina senaste 10 inlägg.</p></div><div class="ic" style="--k:var(--core)"><span class="sw"></span><h3>Kärnpublik</h3><p>Personer med ett engagemangsvärde på 60 eller mer: de som troget stöttar varje inlägg.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <div class="sh">
+      <h2>Så ser det ut inuti</h2>
+      <div class="row"><button class="btn b2" id="prev" type="button" aria-label="Föregående vy">←</button><button class="btn b2" id="next" type="button" aria-label="Nästa vy">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Skärmbilder från tillägget"><figure><img src="/shots/screenshot-1-overview.png" width="1280" height="800" loading="lazy" alt="Vyn ”Översikt”"><figcaption><b>Översikt</b> — segment och de viktigaste slutsatserna om publiken</figcaption></figure><figure><img src="/shots/screenshot-2-person.png" width="1280" height="800" loading="lazy" alt="Vyn ”Personkort”"><figcaption><b>Personkort</b> — gillningshistorik, poäng, taggar och anteckning</figcaption></figure><figure><img src="/shots/screenshot-3-churn.png" width="1280" height="800" loading="lazy" alt="Vyn ”Bortfall”"><figcaption><b>Bortfall</b> — vem som slutade gilla och från vilket inlägg</figcaption></figure><figure><img src="/shots/screenshot-4-posts.png" width="1280" height="800" loading="lazy" alt="Vyn ”Inlägg”"><figcaption><b>Inlägg</b> — bästa dag, tid och format</figcaption></figure><figure><img src="/shots/screenshot-5-reports.png" width="1280" height="800" loading="lazy" alt="Vyn ”Rapporter”"><figcaption><b>Rapporter</b> — HTML-rapport, PDF och CSV</figcaption></figure></div>
+    <p class="small" style="margin-top:12px">Skärmbilder med demodata.</p>
+  </div>
+</section>
+
+<section class="band alt" id="segments">
+  <div class="in two">
+    <div>
+      <h2>Varje person får ett värde från 0 till 100 och ett segment</h2>
+      <p class="lead" style="margin:18px 0 28px">Engagemangsvärdet tar hänsyn till både färsk aktivitet och hela historiken, så en slumpmässig gillning gör ingen till ”kärna”, och ett missat inlägg räknar ingen som borta.</p>
+      <div class="segs"><div class="sr" style="--k:var(--core)"><b>Kärna</b><span>värde på 60 eller mer</span></div><div class="sr" style="--k:var(--warm)"><b>Aktiva</b><span>övriga aktiva</span></div><div class="sr" style="--k:var(--new)"><b>Nya</b><span>första gillningen bland de senaste 5 inläggen</span></div><div class="sr" style="--k:var(--sleep)"><b>Vilande</b><span>5 eller fler senaste inlägg i rad utan gillning</span></div><div class="sr" style="--k:var(--gone)"><b>Borta</b><span>10 eller fler i rad, trots att de tidigare gillat minst 2 inlägg</span></div></div>
+    </div>
+    <div class="score">
+      <p class="small">Så beräknas värdet</p>
+      <div class="big">0–100</div>
+      <div class="sb"><div><div class="l"><span>Andel gillningar på de senaste 10 inläggen</span><b>50%</b></div><div class="trk"><div style="width:100%"></div></div></div><div><div class="l"><span>Andel gillningar under hela tiden</span><b>30%</b></div><div class="trk"><div style="width:60%"></div></div></div><div><div class="l"><span>Hur färsk den senaste gillningen är</span><b>20%</b></div><div class="trk"><div style="width:40%"></div></div></div></div>
+      <p class="small" style="margin-top:18px">Färskhetsdelen går ner till noll om personen har missat 10 inlägg i rad.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <div class="sh"><h2>Tre steg till din första bild av publiken</h2></div>
+    <div class="steps"><div class="st"><span class="k">1</span><h3>Logga in på Instagram i Chrome</h3><p>Tillägget arbetar i din vanliga session och gör samma förfrågningar som webbplatsen själv. Det behöver aldrig ditt användarnamn eller lösenord.</p></div><div class="st"><span class="k">2</span><h3>Klistra in en profillänk</h3><p>Välj hur många av de senaste inläggen som ska kontrolleras. 50 inlägg tar ungefär 2–3 minuter, med pauser mellan förfrågningarna.</p></div><div class="st"><span class="k">3</span><h3>Upprepa och jämför</h3><p>En snabbskanning hämtar bara det som är nytt. Autoskanning uppdaterar en profil högst var 12:e timme medan Chrome är öppet.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="features">
+  <div class="in">
+    <div class="sh"><h2>Allt du behöver för att arbeta med din publik</h2></div>
+    <div class="feat"><div><b>Personkort</b><p>Hur många inlägg av hur många de gillat, första och senaste gillning, missade i rad, trend, miniatyrer, taggar och en anteckning.</p></div><div><b>Bortfall</b><p>Vem som slutade gilla, efter vilket inlägg flest lämnade och vem som kom tillbaka.</p></div><div><b>Inläggsanalys</b><p>Bästa dag, tid och format, inlägg som lockade nya personer och inlägg som främst kärnan gillade.</p></div><div><b>Ändringar mellan skanningar</b><p>”+1 gillning från @nickname”, nya och otillgängliga inlägg, ändrade gillningar och kommentarer.</p></div><div><b>Autoskanning och återupptagning</b><p>Profilen uppdateras av sig själv. Om Instagram avbryter en skanning med en gräns hämtas resten efter 2, 4, 8 och 16 timmar.</p></div><div><b>Aviseringar</b><p>”Hoppade över 3 inlägg i rad”, ”är tillbaka”, ”N nya aktiva” i flödet och som systemaviseringar i Chrome.</p></div><div><b>Jämför profiler</b><p>Sammanfattning för en grupp profiler och överlappningen i publik mellan två konton.</p></div><div><b>Rapporter och export</b><p>HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF och tabeller över personer och inlägg i CSV.</p></div></div>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="in">
+    <h2>Din Instagram-data stannar hos dig</h2>
+    <p class="lead" style="margin-top:16px">Tillägget har ingen egen server. Allt det samlar in lagras i webbläsarens IndexedDB, och du kan när som helst exportera eller radera det med ett klick. Detaljer finns i <a href="/privacy">integritetspolicyn</a>.</p>
+    <div class="pv"><div><b>Inget moln</b><p>Inga konton, ingen analys och ingen delning av insamlad data med tredje part. För Pro kontrolleras bara licensnyckeln hos Polar.</p></div><div><b>Inget lösenord</b><p>Använder Instagram-sessionen som redan är öppen i den här Chrome.</p></div><div><b>Full export</b><p>Säkerhetskopia av alla profiler och inställningar i en enda JSON-fil.</p></div><div><b>Varsamt tempo</b><p>Pauser på 1,5–3,5 s mellan förfrågningar; om Instagram begränsar dig pausar skannern själv i 6–24 timmar.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="honest">
+  <div class="in two">
+    <div>
+      <h2>Ärligt om vad som syns och inte</h2>
+      <p class="lead" style="margin-top:18px">För andras inlägg visar Instagram på webben ungefär 100 personer som gillat, även om de är fler. Själva antalet gillningar stämmer däremot. Därför har varje slutsats en tillförlitlighetsstatus, och den som saknas i en ofullständig lista räknas aldrig som ”gillade inte”.</p>
+    </div>
+    <div class="rel"><div class="rl" style="--k:var(--core)"><span class="dot"></span><p><b>säkert</b> — fullständig lista över gillningar och avslutade följarkontroller.</p></div><div class="rl" style="--k:var(--sleep)"><span class="dot"></span><p><b>troligt</b> — vissa listor är ofullständiga på grund av Instagrams gräns, eller så saknades personen i de senaste kontrollerna.</p></div><div class="rl" style="--k:#7c879f"><span class="dot"></span><p><b>ej kontrollerat</b> — ingen data ännu, så ingen slutsats dras.</p></div></div>
+  </div>
+</section>
+
+<section class="band alt" id="plans">
+  <div class="in">
+    <div class="sh">
+      <h2>Börja gratis, lås upp allt med ett köp</h2>
+      <p class="lead">Ingen prenumeration: Pro betalas en gång och är ditt för alltid.</p>
+    </div>
+    <div class="plans">
+      <div class="pl">
+        <h3>Free</h3>
+        <p class="price"><b>$0</b></p>
+        <p class="lim">För att testa på din egen profil</p>
+        <ul><li>1 profil</li><li>De 20 senaste inläggen</li><li>Upp till 50 gillningar per inlägg</li><li>Upp till 100 följare och följda</li><li>Alla vyer och slutsatser</li></ul>
+        <a class="btn b2" href="#install">Installera gratis</a>
+      </div>
+      <div class="pl hot">
+        <span class="tag">Nyårsrea −67 %</span>
+        <h3>Pro</h3>
+        <p class="price"><s>$29.99</s> <b>$9.99</b> <span>engångsbetalning</span></p>
+        <p class="lim">Full åtkomst för alltid</p>
+        <ul><li>Obegränsat antal profiler, inlägg och skanningar</li><li>Alla gillningar och följare som Instagram returnerar</li><li>Autoskanning, återupptagning och aviseringar</li><li>Poäng, bortfall och inläggsanalys</li><li>Jämför profiler och grupper</li><li>Rapporter, CSV och JSON, anteckningar och taggar</li><li>Alla framtida uppdateringar</li></ul>
+        <a class="btn b1" href="#install">Skaffa Pro för $9.99</a>
+      </div>
+    </div>
+    <p class="note"><b>Betalning via Polar öppnar samtidigt som lanseringen i Chrome Web Store.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla.</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>Installerat på en minut</h2>
+      <p class="lead" style="margin-top:18px">Tills vidare distribueras tillägget som ett arkiv och installeras i utvecklarläge. När du uppdaterar väljer du samma mapp som tidigare och klickar på ⟳, så finns alla sparade profiler kvar.</p>
+    </div>
+    <ol class="inst"><li><div><b>Packa upp ZIP-arkivet</b><p>Till en permanent mapp som du inte tar bort.</p></div></li><li><div><b>Öppna sidan för tillägg</b><p>Skriv <code>chrome://extensions</code> och slå på ”Utvecklarläge” uppe till höger.</p></div></li><li><div><b>Läs in det uppackade tillägget</b><p>Välj mappen som innehåller <code>manifest.json</code>.</p></div></li><li><div><b>Klicka på tilläggets ikon</b><p>Skannersidan öppnas. Klistra in en profillänk och klicka på ”Skanna”.</p></div></li></ol>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="in">
+    <div class="sh"><h2>Vanliga frågor</h2></div>
+    <div><details><summary>Är det säkert för mitt konto?</summary><p>Tillägget gör samma förfrågningar som webbplatsen när du öppnar en profil och fönstret ”Gillamarkeringar”, med pauser emellan. Ändå kan all automatisk insamling strida mot Instagrams villkor, så skanna inte för ofta. Om Instagram begränsar dig stannar skannern själv i 6–24 timmar.</p></details><details><summary>Måste jag ange användarnamn och lösenord?</summary><p>Nej. Du behöver bara vara inloggad på Instagram i samma Chrome. Tillägget ser aldrig ditt lösenord.</p></details><details><summary>Varför saknas gillningar på vissa inlägg?</summary><p>För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”.</p></details><details><summary>Räknas videor och Reels?</summary><p>Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över.</p></details><details><summary>Fungerar autoskanning när Chrome är stängt?</summary><p>Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv.</p></details><details><summary>Förlorar jag data när jag uppdaterar?</summary><p>Installera den nya versionen i samma mapp och klicka på ⟳ på sidan för tillägg. Före uppdateringen kan du ladda ner en fullständig JSON-säkerhetskopia under ”Inställningar” → ”Lagring”.</p></details></div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="in">
+    <div>
+      <h2>Se din publik med nya ögon</h2>
+      <p>Den första skanningen tar ett par minuter, och från den andra ser du vem som kommer och vem som går.</p>
+    </div>
+    <a class="btn" href="#install">Lägg till i Chrome</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b>Likes Scanner for Instagram</b> är ett oberoende verktyg. Det är inte anslutet till, godkänt eller sponsrat av Instagram, Meta Platforms eller Google. Instagram är ett varumärke som tillhör Meta Platforms, Inc.</p>
+    <p><a href="/privacy">Integritetspolicy</a></p>
+    <p>Automatisk datainsamling kan strida mot Instagrams villkor. Använd det för dina egna profiler och skanna inte för ofta.</p>
+    <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv" aria-current="page">Svenska</a><a href="/ru" hreflang="ru" lang="ru">Русский</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const gal=document.getElementById('gal');
+const rtl=document.dir==='rtl';
+const go=d=>{const w=gal.firstElementChild.offsetWidth+16;gal.scrollBy({left:(rtl?-d:d)*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(rtl?-1:1)}if(e.key==='ArrowLeft'){e.preventDefault();go(rtl?1:-1)}});
+document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+{
+  "langName": "Čeština",
+  "meta": {
+    "title": "Likes Scanner for Instagram — kdo vám doopravdy dává lajky",
+    "description": "Rozšíření pro Chrome, které analyzuje lajky u vašich příspěvků na Instagramu a ukáže věrné publikum, kdo přestal lajkovat, kdo se vrátil a nové fanoušky. Data zůstávají ve vašem prohlížeči.",
+    "ogLocale": "cs_CZ"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — nahoru", "language": "Jazyk", "skip": "Přejít na obsah" },
+  "nav": { "features": "Funkce", "screens": "Obrazovky", "privacy": "Soukromí", "plans": "Ceník", "faq": "Otázky", "install": "Instalovat" },
+  "hero": {
+    "pill": "Rozšíření pro Chrome · verze 3.2",
+    "h1": "Zjistěte, kdo vám na Instagramu doopravdy dává lajky",
+    "lead": "Likes Scanner for Instagram sbírá lajky u vašich příspěvků a ukáže, kdo tvoří jádro vašeho publika, kdo chladne, kdo odešel a kdo právě přišel. Každé další skenování ukáže, co se změnilo.",
+    "cta1": "Přidat do Chromu",
+    "cta2": "Jak to funguje",
+    "ticks": ["Data jen ve vašem prohlížeči", "Bez registrace a hesel", "Export do CSV, JSON a reportu"]
+  },
+  "mock": {
+    "aria": "Obrazovka Přehled v rozšíření",
+    "bar": "Likes Scanner · Přehled",
+    "tabs": ["Přehled", "Lidé", "Odchody", "Příspěvky", "Reporty"],
+    "title": "Přehled @studio.mila",
+    "meta": "30 příspěvků · 174 lidí",
+    "note": "Ukázková obrazovka s demo daty.",
+    "segs": ["jádro", "aktivní", "noví", "spící", "odešlí"],
+    "cards": ["Lajkují méně", "Noví aktivní fanoušci", "Vrátili se po pauze"]
+  },
+  "insights": {
+    "h2": "Ne tabulka lajků, ale hotové závěry o vašem publiku",
+    "lead": "Obrazovka Přehled rovnou odpovídá na otázky, kvůli kterým se obvykle ručně procházejí seznamy.",
+    "items": [
+      ["Lajkují méně", "Jejich podíl lajků u posledních 10 příspěvků klesl o 30 procentních bodů nebo víc oproti dřívějšku."],
+      ["Přestali lajkovat", "Dali lajk aspoň 2 příspěvkům, ale vynechali poslední 3 nebo víc v řadě. Práh lze nastavit na 3, 5 nebo 10."],
+      ["Noví aktivní fanoušci", "Poprvé dali lajk u některého z vašich posledních 5 příspěvků a už to udělali dvakrát."],
+      ["Vrátili se", "Znovu lajkují po pauze 3 a více příspěvků."],
+      ["Sledujete je, ale nelajkují", "Účty, které sledujete, bez jediného lajku u vašich posledních 10 příspěvků."],
+      ["Jádro publika", "Lidé se skóre zapojení 60 a více: ti, kdo spolehlivě podporují každý příspěvek."]
+    ]
+  },
+  "screens": {
+    "h2": "Jak to vypadá uvnitř",
+    "prev": "Předchozí obrazovka",
+    "next": "Další obrazovka",
+    "galAria": "Snímky obrazovky rozšíření",
+    "note": "Snímky obrazovky s demo daty.",
+    "alt": "Obrazovka „{name}“",
+    "shots": [
+      ["Přehled", "segmenty a hlavní závěry o publiku"],
+      ["Karta člověka", "historie lajků, skóre, štítky a poznámka"],
+      ["Odchody", "kdo přestal lajkovat a od kterého příspěvku"],
+      ["Příspěvky", "nejlepší den, čas a formát"],
+      ["Reporty", "HTML report, PDF a CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Každý člověk dostane skóre od 0 do 100 a svůj segment",
+    "lead": "Skóre zapojení zohledňuje čerstvou aktivitu i celou historii, takže jeden náhodný lajk z nikoho nedělá „jádro“ a jeden vynechaný příspěvek ho nezařadí mezi odešlé.",
+    "items": [
+      ["Jádro", "skóre 60 a více"],
+      ["Aktivní", "ostatní aktivní"],
+      ["Noví", "první lajk u posledních 5 příspěvků"],
+      ["Spící", "5 a více posledních příspěvků v řadě bez lajku"],
+      ["Odešlí", "10 a více v řadě, přestože dříve lajkovali aspoň 2 příspěvky"]
+    ],
+    "scoreLabel": "Jak se skóre počítá",
+    "bars": ["Podíl lajků u posledních 10 příspěvků", "Podíl lajků za celou dobu", "Jak čerstvý je poslední lajk"],
+    "scoreNote": "Složka čerstvosti klesne na nulu, pokud člověk vynechal 10 příspěvků v řadě."
+  },
+  "how": {
+    "h2": "Tři kroky k prvnímu obrazu publika",
+    "steps": [
+      ["Přihlaste se k Instagramu v Chromu", "Rozšíření funguje ve vaší běžné relaci a posílá stejné požadavky jako samotný web. Přihlašovací údaje nikdy nepotřebuje."],
+      ["Vložte odkaz na profil", "Vyberte, kolik posledních příspěvků zkontrolovat. 50 příspěvků trvá asi 2–3 minuty, s pauzami mezi požadavky."],
+      ["Opakujte a porovnávejte", "Rychlý sken načte jen novinky. Automatický sken aktualizuje profil nejvýše jednou za 12 hodin, dokud je Chrome otevřený."]
+    ]
+  },
+  "features": {
+    "h2": "Vše, co potřebujete pro práci s publikem",
+    "items": [
+      ["Karta člověka", "Kolik příspěvků z kolika olajkoval, první a poslední lajk, série vynechání, trend, náhledy, štítky a poznámka."],
+      ["Odchody", "Kdo přestal lajkovat, po kterém příspěvku odešlo nejvíc lidí a kdo se vrátil."],
+      ["Analýza příspěvků", "Nejlepší den, čas a formát, příspěvky, které přivedly nové lidi, a příspěvky lajkované hlavně jádrem."],
+      ["Změny mezi skeny", "„+1 lajk od @nickname“, nové a nedostupné příspěvky, změny lajků a komentářů."],
+      ["Automatický sken a navázání", "Profil se aktualizuje sám. Pokud Instagram sken přeruší limitem, zbytek se dočte po 2, 4, 8 a 16 hodinách."],
+      ["Oznámení", "„3 příspěvky v řadě bez lajku“, „vrátil se“, „N nových aktivních“ v přehledu i jako systémová oznámení Chromu."],
+      ["Porovnání profilů", "Souhrn pro skupinu profilů a překryv publika dvou účtů."],
+      ["Reporty a export", "HTML report za 7 dní, 30 dní nebo celou dobu s grafy, tisk do PDF, tabulky lidí a příspěvků v CSV."]
+    ]
+  },
+  "privacy": {
+    "h2": "Vaše data z Instagramu zůstávají u vás",
+    "lead": "Rozšíření nemá vlastní server. Vše, co sesbírá, se ukládá do IndexedDB vašeho prohlížeče a kdykoli to můžete jedním kliknutím exportovat nebo smazat. Podrobnosti v <a href=\"{privacyUrl}\">zásadách ochrany osobních údajů</a>.",
+    "items": [
+      ["Bez cloudu", "Žádné účty, žádná analytika, žádné předávání sesbíraných dat třetím stranám. U Pro se ověřuje jen licenční klíč v Polaru."],
+      ["Bez hesla", "Používá relaci Instagramu, která je v tomto Chromu už otevřená."],
+      ["Úplný export", "Záloha všech profilů a nastavení v jediném souboru JSON."],
+      ["Šetrné tempo", "Pauzy 1,5–3,5 s mezi požadavky; při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."]
+    ]
+  },
+  "honest": {
+    "h2": "Upřímně o tom, co je vidět a co ne",
+    "lead": "U cizích příspěvků Instagram na webu ukáže zhruba 100 lidí, kteří dali lajk, i když jich je víc. Počet lajků je ale přesný. Proto má každý závěr stav spolehlivosti a chybějící člověk v neúplném seznamu se nikdy nepočítá jako „nedal lajk“.",
+    "items": [
+      ["jisté", "úplný seznam lajků a dokončené kontroly sledujících."],
+      ["pravděpodobné", "některé seznamy jsou kvůli limitu Instagramu neúplné nebo člověk při posledních kontrolách chyběl."],
+      ["neověřeno", "zatím nejsou data, takže se nedělá žádný závěr."]
+    ]
+  },
+  "plans": {
+    "h2": "Začněte zdarma, vše odemkněte jedním nákupem",
+    "lead": "Bez předplatného: Pro zaplatíte jednou a máte ho navždy.",
+    "free": {
+      "lim": "Abyste si to vyzkoušeli na svém profilu",
+      "items": ["1 profil", "20 nejnovějších příspěvků", "Až 50 lajků na příspěvek", "Až 100 sledujících a sledovaných", "Všechny obrazovky a závěry"],
+      "btn": "Instalovat zdarma"
+    },
+    "pro": {
+      "tag": "Novoroční sleva −67 %",
+      "once": "jednorázová platba",
+      "lim": "Plný přístup navždy",
+      "items": ["Neomezeně profilů, příspěvků a skenů", "Všechny lajky a sledující, které Instagram vrátí", "Automatický sken, navázání a oznámení", "Skóre, odchody a analýza příspěvků", "Porovnání profilů a skupiny", "Reporty, CSV a JSON, poznámky a štítky", "Všechny budoucí aktualizace"],
+      "btn": "Získat Pro za $9.99"
+    },
+    "note": "<b>Platba přes Polar se spustí spolu s vydáním v Chrome Web Store.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
+  },
+  "install": {
+    "h2": "Instalace za minutu",
+    "lead": "Zatím se rozšíření šíří jako archiv a instaluje se v režimu vývojáře. Při aktualizaci vyberte stejnou složku jako předtím a klikněte na ⟳, aby všechny uložené profily zůstaly na místě.",
+    "steps": [
+      ["Rozbalte archiv ZIP", "Do libovolné trvalé složky, kterou nebudete mazat."],
+      ["Otevřete stránku rozšíření", "Zadejte <code>chrome://extensions</code> a vpravo nahoře zapněte „Režim pro vývojáře“."],
+      ["Načtěte rozbalené rozšíření", "Vyberte složku se souborem <code>manifest.json</code>."],
+      ["Klikněte na ikonu rozšíření", "Otevře se stránka skeneru. Vložte odkaz na profil a klikněte na „Skenovat“."]
+    ]
+  },
+  "faq": {
+    "h2": "Časté otázky",
+    "items": [
+      ["Je to bezpečné pro můj účet?", "Rozšíření posílá stejné požadavky jako web, když otevřete profil a okno „To se mi líbí“, a mezi nimi dělá pauzy. Přesto může jakýkoli automatický sběr odporovat podmínkám Instagramu, takže neskenujte příliš často. Při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."],
+      ["Musím zadávat jméno a heslo?", "Ne. Stačí být přihlášený k Instagramu ve stejném Chromu. Rozšíření vaše heslo nikdy nevidí."],
+      ["Proč u některých příspěvků chybí lajky?", "U cizích příspěvků Instagram na webu vrátí zhruba 100 jmen. Zbytek nelze získat na webu ani přes rozšíření. Takové příspěvky jsou označené a závěry z nich mají stav „pravděpodobné“."],
+      ["Započítávají se videa a Reels?", "Zatím ne: skenují se fotky a fotokarusely. Videa a Reels se přeskakují."],
+      ["Funguje automatický sken, když je Chrome zavřený?", "Ne. Automatický sken kontroluje plán každých 30 minut, dokud je Chrome otevřený, a při každém běhu naskenuje jeden profil v kartě na pozadí, která se sama zavře."],
+      ["Nepřijdu při aktualizaci o data?", "Nainstalujte novou verzi do stejné složky a na stránce rozšíření klikněte na ⟳. Před aktualizací si můžete stáhnout úplnou zálohu v JSON v sekci „Nastavení“ → „Úložiště“."]
+    ]
+  },
+  "cta": {
+    "h2": "Podívejte se na své publikum jinak",
+    "p": "První skenování zabere pár minut a od druhého uvidíte, kdo přichází a kdo odchází.",
+    "btn": "Přidat do Chromu"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> je nezávislý nástroj. Není spojen s Instagramem, Meta Platforms ani Googlem, ani jimi schválen či sponzorován. Instagram je ochranná známka společnosti Meta Platforms, Inc.",
+    "privacyLink": "Zásady ochrany osobních údajů",
+    "tos": "Automatický sběr dat může odporovat podmínkám Instagramu. Používejte ho pro své profily a neskenujte příliš často."
+  }
+}
