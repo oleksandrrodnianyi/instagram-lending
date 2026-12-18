@@ -21,7 +21,7 @@ export function renderPage({ t, css, locale, url, alternates, languages, privacy
   const ins = t.insights.items.map((x, i) => `<div class="ic" style="--k:${insColors[i]}"><span class="sw"></span><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
 
   const shotFiles = ['1-overview', '2-person', '3-churn', '4-posts', '5-reports'];
-  const gal = t.screens.shots.map((s, i) => `<figure><img src="/shots/screenshot-${shotFiles[i]}.png" width="1280" height="800" loading="lazy" alt="${attr(t.screens.alt.replace('{name}', strip(s[0])))}"><figcaption><b>${s[0]}</b> — ${s[1]}</figcaption></figure>`).join('');
+  const gal = t.screens.shots.map((s, i) => `<figure><img src="/shots/${locale.code}/screenshot-${shotFiles[i]}.webp" width="1280" height="800" loading="lazy" alt="${attr(t.screens.alt.replace('{name}', strip(s[0])))}"><figcaption><b>${s[0]}</b> — ${s[1]}</figcaption></figure>`).join('');
 
   const segs = t.segments.items.map((s, i) => `<div class="sr" style="--k:${segColors[i]}"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
   const sbVals = [50, 30, 20];
@@ -62,13 +62,21 @@ export function renderPage({ t, css, locale, url, alternates, languages, privacy
 <title>${attr(t.meta.title)}</title>
 <meta name="description" content="${attr(t.meta.description)}">
 <link rel="canonical" href="${url}">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="google-site-verification" content="Ox3tKNdILFXY8SzK99mWdgmbtGqa8QzhbRxvicSXXS0">
+<meta name="theme-color" content="#0a0f1d">
 ${alternates.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${a.href}">`).join('\n')}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Likes Scanner for Instagram">
 <meta property="og:title" content="${attr(t.meta.title)}">
 <meta property="og:description" content="${attr(t.meta.description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${site}/shots/screenshot-1-overview.png">
+<meta property="og:image" content="${site}/shots/${locale.code}/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="800">
 <meta property="og:locale" content="${t.meta.ogLocale}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${json(ld)}</script>

@@ -20,7 +20,8 @@ Layout and styles: `src/page.mjs` and `src/style.css`. Do not edit the generated
 ## Other files
 
 - `privacy.html` — privacy policy (English, with the Russian version below), served at `/privacy`
-- `shots/` — screenshots on demo data
+- `shots/<code>/` — localized screenshots on demo data (webp + og.jpg); how to regenerate: `screenshots/README.md`
+- `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` — site icons
 - `vercel.json` — clean URLs without `.html`
 
 Before release, fill in:
