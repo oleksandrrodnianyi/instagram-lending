@@ -67,6 +67,7 @@ export function renderPage({ t, css, locale, url, alternates, languages, privacy
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="google-site-verification" content="Ox3tKNdILFXY8SzK99mWdgmbtGqa8QzhbRxvicSXXS0">
+<meta name="msvalidate.01" content="15A6062331DFEBD6F65040174CCBC18C">
 <meta name="theme-color" content="#0a0f1d">
 ${alternates.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${a.href}">`).join('\n')}
 <meta property="og:type" content="website">
