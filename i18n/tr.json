@@ -1,0 +1,157 @@
+{
+  "langName": "Türkçe",
+  "meta": {
+    "title": "Likes Scanner for Instagram — gönderilerini gerçekten kim beğeniyor",
+    "description": "Instagram gönderilerindeki beğenileri analiz eden Chrome uzantısı: sadık kitleni, beğenmeyi bırakanları, geri dönenleri ve yeni hayranları gösterir. Veriler tarayıcında kalır.",
+    "ogLocale": "tr_TR"
+  },
+  "ui": { "toTop": "Likes Scanner for Instagram — başa dön", "language": "Dil", "skip": "İçeriğe geç" },
+  "nav": { "features": "Özellikler", "screens": "Ekranlar", "privacy": "Gizlilik", "plans": "Fiyatlar", "faq": "SSS", "install": "Yükle" },
+  "hero": {
+    "pill": "Chrome uzantısı · sürüm 3.2",
+    "h1": "Instagram gönderilerini gerçekten kimin beğendiğini öğren",
+    "lead": "Likes Scanner for Instagram gönderilerindeki beğenileri toplar ve sadık kitlenin kimlerden oluştuğunu, kimin soğuduğunu, kimin gittiğini ve kimin yeni geldiğini gösterir. Her yeni tarama neyin değiştiğini gösterir.",
+    "cta1": "Chrome'a ekle",
+    "cta2": "Nasıl çalışır",
+    "ticks": ["Veriler yalnızca tarayıcında", "Kayıt ve şifre gerekmez", "CSV, JSON ve rapor olarak dışa aktarma"]
+  },
+  "mock": {
+    "aria": "Uzantıdaki Genel bakış ekranı",
+    "bar": "Likes Scanner · Genel bakış",
+    "tabs": ["Genel bakış", "Kişiler", "Kayıp", "Gönderiler", "Raporlar"],
+    "title": "Genel bakış @studio.mila",
+    "meta": "30 gönderi · 174 kişi",
+    "note": "Demo verilerle örnek ekran.",
+    "segs": ["sadık", "aktif", "yeni", "uykuda", "kayıp"],
+    "cards": ["Daha az beğeniyor", "Yeni aktif hayranlar", "Aradan sonra dönenler"]
+  },
+  "insights": {
+    "h2": "Bir beğeni tablosu değil, kitlen hakkında net cevaplar",
+    "lead": "Genel bakış ekranı, normalde listeleri elle tek tek kaydırarak aradığın soruları doğrudan yanıtlar.",
+    "items": [
+      ["Daha az beğeniyor", "Son 10 gönderideki beğeni oranları öncesine göre 30 puan veya daha fazla düştü."],
+      ["Beğenmeyi bıraktı", "En az 2 gönderiyi beğenmiş, ama son 3 veya daha fazla gönderiyi art arda atlamış. Eşik 3, 5 veya 10 olarak ayarlanabilir."],
+      ["Yeni aktif hayranlar", "Son 5 gönderinde ilk kez beğendi ve şimdiden iki kez beğendi."],
+      ["Geri döndü", "3 veya daha fazla gönderilik bir aradan sonra yeniden beğeniyor."],
+      ["Sen takip ediyorsun, o beğenmiyor", "Takip ettiğin ama son 10 gönderinin hiçbirini beğenmeyen hesaplar."],
+      ["Sadık kitle", "Etkileşim puanı 60 ve üzeri olan kişiler: her gönderiyi istikrarlı şekilde destekleyenler."]
+    ]
+  },
+  "screens": {
+    "h2": "İçeriden nasıl görünüyor",
+    "prev": "Önceki ekran",
+    "next": "Sonraki ekran",
+    "galAria": "Uzantının ekran görüntüleri",
+    "note": "Demo verilerle ekran görüntüleri.",
+    "alt": "“{name}” ekranı",
+    "shots": [
+      ["Genel bakış", "segmentler ve kitleyle ilgili başlıca sonuçlar"],
+      ["Kişi kartı", "beğeni geçmişi, puan, etiketler ve not"],
+      ["Kayıp", "kim beğenmeyi bıraktı ve hangi gönderiden itibaren"],
+      ["Gönderiler", "en iyi gün, saat ve format"],
+      ["Raporlar", "HTML rapor, PDF ve CSV"]
+    ]
+  },
+  "segments": {
+    "h2": "Herkes 0 ile 100 arasında bir puan ve bir segment alır",
+    "lead": "Etkileşim puanı hem son etkinliği hem de tüm geçmişi hesaba katar; tek bir rastgele beğeni kimseyi “sadık” yapmaz, tek bir atlanan gönderi de kimseyi kayıp saymaz.",
+    "items": [
+      ["Sadık", "60 ve üzeri puan"],
+      ["Aktif", "diğer tüm aktif kişiler"],
+      ["Yeni", "son 5 gönderide ilk beğeni"],
+      ["Uykuda", "son 5 veya daha fazla gönderiyi art arda beğenmedi"],
+      ["Kayıp", "daha önce en az 2 gönderiyi beğenmiş olsa da 10 veya daha fazlasını art arda beğenmedi"]
+    ],
+    "scoreLabel": "Puan nasıl hesaplanır",
+    "bars": ["Son 10 gönderideki beğeni oranı", "Tüm zamanlardaki beğeni oranı", "Son beğeninin ne kadar yeni olduğu"],
+    "scoreNote": "Kişi art arda 10 gönderiyi atladıysa yenilik puanı sıfırlanır."
+  },
+  "how": {
+    "h2": "Kitlenin ilk resmine üç adımda ulaş",
+    "steps": [
+      ["Chrome'da Instagram'a giriş yap", "Uzantı normal oturumunda çalışır ve sitenin kendisiyle aynı istekleri yapar. Kullanıcı adına ve şifrene asla ihtiyaç duymaz."],
+      ["Profil bağlantısını yapıştır", "Kaç son gönderinin kontrol edileceğini seç. 50 gönderi, istekler arasında molalarla yaklaşık 2–3 dakika sürer."],
+      ["Tekrarla ve karşılaştır", "Hızlı tarama yalnızca yenilikleri yükler. Otomatik tarama, Chrome açık olduğu sürece bir profili en fazla 12 saatte bir günceller."]
+    ]
+  },
+  "features": {
+    "h2": "Kitlenle çalışmak için ihtiyacın olan her şey",
+    "items": [
+      ["Kişi kartı", "Kaç gönderiden kaçını beğendiği, ilk ve son beğeni, atlama serisi, eğilim, küçük resimler, etiketler ve not."],
+      ["Kayıp", "Kim beğenmeyi bıraktı, en çok kişinin hangi gönderiden sonra gittiği ve kimin geri döndüğü."],
+      ["Gönderi analizi", "En iyi gün, saat ve format, yeni kişiler getiren gönderiler ve çoğunlukla sadık kitlenin beğendiği gönderiler."],
+      ["Taramalar arası değişiklikler", "“@nickname'den +1 beğeni”, yeni ve erişilemeyen gönderiler, beğeni ve yorum değişiklikleri."],
+      ["Otomatik tarama ve devam", "Profil kendiliğinden güncellenir. Instagram bir taramayı sınırla keserse kalanı 2, 4, 8 ve 16 saat sonra yüklenir."],
+      ["Bildirimler", "“Art arda 3 gönderiyi beğenmedi”, “geri döndü”, “N yeni aktif” akışta ve Chrome sistem bildirimi olarak."],
+      ["Profil karşılaştırma", "Bir profil grubunun özeti ve iki hesabın kitle kesişimi."],
+      ["Raporlar ve dışa aktarma", "Grafikli 7 günlük, 30 günlük veya tüm zamanlar HTML raporu, PDF olarak yazdırma, kişi ve gönderi tabloları CSV olarak."]
+    ]
+  },
+  "privacy": {
+    "h2": "Instagram verilerin sende kalır",
+    "lead": "Uzantının kendi sunucusu yok. Topladığı her şey tarayıcının IndexedDB'sinde saklanır ve istediğin zaman tek tıkla dışa aktarabilir veya silebilirsin. Ayrıntılar <a href=\"{privacyUrl}\">gizlilik politikasında</a>.",
+    "items": [
+      ["Bulut yok", "Hesap yok, analiz yok, toplanan veriler üçüncü taraflarla paylaşılmaz. Pro için yalnızca lisans anahtarı Polar'da doğrulanır."],
+      ["Şifre yok", "Bu Chrome'da zaten açık olan Instagram oturumunu kullanır."],
+      ["Tam dışa aktarma", "Tüm profillerin ve ayarların tek bir JSON dosyasında yedeği."],
+      ["Özenli tempo", "İstekler arasında 1,5–3,5 sn mola; Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat ara verir."]
+    ]
+  },
+  "honest": {
+    "h2": "Neyin görünüp neyin görünmediği konusunda dürüstüz",
+    "lead": "Başkalarının gönderilerinde Instagram web'de, daha fazla olsa bile yaklaşık 100 beğenen kişi gösterir. Beğeni sayısının kendisi ise doğrudur. Bu yüzden her sonucun bir güvenilirlik durumu vardır ve eksik bir listede bulunmayan biri asla “beğenmedi” sayılmaz.",
+    "items": [
+      ["kesin", "tam beğeni listesi ve tamamlanmış takip kontrolleri."],
+      ["muhtemel", "bazı listeler Instagram sınırı nedeniyle eksik ya da kişi son kontrollerde görünmedi."],
+      ["kontrol edilmedi", "henüz veri yok, bu yüzden sonuç çıkarılmaz."]
+    ]
+  },
+  "plans": {
+    "h2": "Ücretsiz başla, tek satın alımla her şeyi aç",
+    "lead": "Abonelik yok: Pro'yu bir kez ödersin ve sonsuza dek senindir.",
+    "free": {
+      "lim": "Kendi profilinde denemek için",
+      "items": ["1 profil", "En yeni 20 gönderi", "Gönderi başına en fazla 50 beğeni", "En fazla 100 takipçi ve takip edilen", "Tüm ekranlar ve sonuçlar"],
+      "btn": "Ücretsiz yükle"
+    },
+    "pro": {
+      "tag": "Yılbaşı indirimi −%67",
+      "once": "tek seferlik ödeme",
+      "lim": "Sonsuza dek tam erişim",
+      "items": ["Sınırsız profil, gönderi ve tarama", "Instagram'ın döndürdüğü tüm beğeniler ve takipçiler", "Otomatik tarama, devam ve bildirimler", "Puanlama, kayıp ve gönderi analizi", "Profil karşılaştırma ve gruplar", "Raporlar, CSV ve JSON, notlar ve etiketler", "Gelecekteki tüm güncellemeler"],
+      "btn": "Pro'yu $9.99'a al"
+    },
+    "note": "<b>Polar üzerinden ödeme, Chrome Web Store'daki yayınla birlikte açılacak.</b> Ödemeden sonra uzantıya gireceğin bir lisans anahtarı alırsın. Free'de topladığın her şey yerinde kalır; sınırlar sadece kalkar."
+  },
+  "install": {
+    "h2": "Bir dakikada kurulum",
+    "lead": "Şimdilik uzantı arşiv olarak dağıtılıyor ve geliştirici modunda kuruluyor. Güncellerken öncekiyle aynı klasörü seç ve ⟳ düğmesine bas; böylece kayıtlı tüm profiller yerinde kalır.",
+    "steps": [
+      ["ZIP arşivini aç", "Silmeyeceğin kalıcı bir klasöre."],
+      ["Uzantılar sayfasını aç", "<code>chrome://extensions</code> yaz ve sağ üstteki “Geliştirici modu”nu aç."],
+      ["Paketlenmemiş uzantıyı yükle", "<code>manifest.json</code> dosyasının bulunduğu klasörü seç."],
+      ["Uzantı simgesine tıkla", "Tarayıcı sayfası açılır. Bir profil bağlantısı yapıştır ve “Tara”ya bas."]
+    ]
+  },
+  "faq": {
+    "h2": "Sık sorulan sorular",
+    "items": [
+      ["Hesabım için güvenli mi?", "Uzantı, bir profili ve “Beğenenler” penceresini açtığında sitenin yaptığı isteklerin aynısını yapar ve aralarında mola verir. Yine de her türlü otomatik veri toplama Instagram'ın koşullarına aykırı olabilir, bu yüzden çok sık tarama yapma. Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat durur."],
+      ["Kullanıcı adımı ve şifremi girmem gerekiyor mu?", "Hayır. Aynı Chrome'da Instagram'a giriş yapmış olman yeterli. Uzantı şifreni asla görmez."],
+      ["Neden bazı gönderilerde beğenenlerin hepsi yok?", "Başkalarının gönderilerinde Instagram web'de yaklaşık 100 isim döndürür. Geri kalanlar ne sitede ne de uzantıyla alınabilir. Bu gönderiler işaretlenir ve bunlara dayanan sonuçlar “muhtemel” durumunu alır."],
+      ["Videolar ve Reels dahil mi?", "Henüz değil: fotoğraflar ve fotoğraf karuselleri taranır. Videolar ve Reels atlanır."],
+      ["Chrome kapalıyken otomatik tarama çalışır mı?", "Hayır. Otomatik tarama, Chrome açıkken programı her 30 dakikada bir kontrol eder ve her çalışmada kendiliğinden kapanan bir arka plan sekmesinde bir profili tarar."],
+      ["Güncellerken verilerimi kaybeder miyim?", "Yeni sürümü aynı klasöre kur ve uzantılar sayfasında ⟳ düğmesine bas. Güncellemeden önce “Ayarlar” → “Depolama” bölümünden tam bir JSON yedeği indirebilirsin."]
+    ]
+  },
+  "cta": {
+    "h2": "Kitlene yeni bir gözle bak",
+    "p": "İlk tarama birkaç dakika sürer; ikinciden itibaren kimin gelip kimin gittiğini görmeye başlarsın.",
+    "btn": "Chrome'a ekle"
+  },
+  "footer": {
+    "disclaimer": "<b>Likes Scanner for Instagram</b> bağımsız bir araçtır. Instagram, Meta Platforms veya Google ile bağlantılı değildir; onlar tarafından onaylanmamış veya desteklenmemiştir. Instagram, Meta Platforms, Inc.'in ticari markasıdır.",
+    "privacyLink": "Gizlilik politikası",
+    "tos": "Otomatik veri toplama Instagram'ın koşullarına aykırı olabilir. Kendi profillerin için kullan ve çok sık tarama yapma."
+  }
+}
