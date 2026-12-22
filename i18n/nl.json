@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Alles wat je nodig hebt om met je publiek te werken",
+    "h2": "Wat je over je publiek te weten komt",
     "items": [
       ["Persoonskaart", "Hoeveel posts van hoeveel geliket, eerste en laatste like, reeks zonder like, trend, miniaturen, tags en een notitie."],
       ["Uitval", "Wie gestopt is met liken, na welke post de meeste mensen vertrokken en wie terugkwam."],
@@ -139,6 +139,7 @@
       ["Is het veilig voor mijn account?", "De extensie doet dezelfde verzoeken als de website wanneer je een profiel en het venster ‘Vind-ik-leuks’ opent, met pauzes ertussen. Toch kan elke automatische verzameling ingaan tegen de voorwaarden van Instagram, dus scan niet te vaak. Bij een limiet van Instagram stopt de scanner zelf 6–24 uur."],
       ["Moet ik mijn gebruikersnaam en wachtwoord invoeren?", "Nee. Je hoeft alleen ingelogd te zijn op Instagram in dezelfde Chrome. De extensie ziet je wachtwoord nooit."],
       ["Welke gegevens leest de extensie?", "Alleen wat Instagram je al in je eigen account laat zien: berichten, likes en lijsten van volgers en gevolgde accounts. De extensie omzeilt geen privéprofielen en verzamelt geen wachtwoorden. De gegevens staan in je browser; wij ontvangen of verkopen ze niet."],
+      ["Verstuurt, liket of volgt de extensie namens mij?", "Nee. De extensie leest en toont alleen gegevens. Ze kan geen berichten sturen, liken, reageren of volgen en verzamelt geen e-mailadressen of telefoonnummers. Gebruik de lijsten niet voor ongevraagde berichten."],
       ["Waarom ontbreken er likes bij sommige posts?", "Bij posts van anderen geeft Instagram op het web ongeveer 100 namen terug. De rest is niet op te halen, niet op de website en niet via de extensie. Zulke posts worden gemarkeerd en conclusies erover krijgen de status ‘waarschijnlijk’."],
       ["Worden video's en Reels meegeteld?", "Nog niet: foto's en fotocarrousels worden gescand. Video's en Reels worden overgeslagen."],
       ["Werkt de automatische scan als Chrome gesloten is?", "Nee. De automatische scan controleert het schema elke 30 minuten zolang Chrome open is en scant per keer één profiel in een achtergrondtabblad dat zichzelf sluit."],

@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Semua yang anda perlukan untuk bekerja dengan khalayak",
+    "h2": "Apa yang anda boleh ketahui tentang khalayak anda",
     "items": [
       ["Kad individu", "Berapa hantaran disukai daripada berapa, suka pertama dan terakhir, siri terlepas, trend, imej kecil, tag dan nota."],
       ["Keciciran", "Siapa berhenti menyukai, selepas hantaran mana paling ramai pergi dan siapa yang kembali."],
@@ -139,6 +139,7 @@
       ["Adakah ia selamat untuk akaun saya?", "Sambungan menghantar permintaan yang sama seperti laman web apabila anda membuka profil dan tetingkap “Suka”, dengan jeda di antaranya. Namun, sebarang pengumpulan data automatik mungkin bercanggah dengan terma Instagram, jadi jangan imbas terlalu kerap. Jika Instagram mengehadkan, pengimbas berhenti sendiri selama 6–24 jam."],
       ["Perlukah saya memasukkan nama pengguna dan kata laluan?", "Tidak. Anda hanya perlu log masuk ke Instagram dalam Chrome yang sama. Sambungan tidak pernah melihat kata laluan anda."],
       ["Data apakah yang dibaca oleh sambungan ini?", "Hanya apa yang sudah ditunjukkan oleh Instagram dalam akaun anda sendiri: siaran, tanda suka serta senarai pengikut dan yang diikuti. Ia tidak memintas profil peribadi dan tidak mengumpul kata laluan. Data disimpan dalam pelayar anda; kami tidak menerima atau menjualnya."],
+      ["Adakah ia menghantar mesej, menyukai atau mengikuti akaun bagi pihak saya?", "Tidak. Sambungan ini hanya membaca dan memaparkan data. Ia tidak boleh menghantar mesej, menyukai, mengulas atau mengikuti akaun, dan tidak mengumpul e-mel atau nombor telefon. Jangan gunakan senarainya untuk mesej yang tidak diminta."],
       ["Mengapa sesetengah hantaran tidak menunjukkan semua yang menyukai?", "Bagi hantaran orang lain, Instagram di web hanya memulangkan kira-kira 100 nama. Selebihnya tidak boleh diperoleh, sama ada di laman web atau melalui sambungan. Hantaran sebegini ditanda, dan rumusan daripadanya mendapat status “mungkin”."],
       ["Adakah video dan Reels dikira?", "Belum lagi: foto dan karusel foto diimbas. Video dan Reels dilangkau."],
       ["Adakah imbasan automatik berfungsi apabila Chrome ditutup?", "Tidak. Imbasan automatik menyemak jadual setiap 30 minit selagi Chrome dibuka dan mengimbas satu profil setiap kali dalam tab latar yang tertutup sendiri."],

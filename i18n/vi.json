@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Mọi thứ bạn cần để làm việc với khán giả",
+    "h2": "Bạn có thể biết gì về khán giả của mình",
     "items": [
       ["Thẻ người dùng", "Đã thích bao nhiêu bài trên tổng số, lượt thích đầu và cuối, chuỗi bỏ lỡ, xu hướng, ảnh thu nhỏ, thẻ và ghi chú."],
       ["Rời bỏ", "Ai đã ngừng thích, sau bài nào nhiều người rời đi nhất và ai đã quay lại."],
@@ -139,6 +139,7 @@
       ["Có an toàn cho tài khoản của tôi không?", "Tiện ích gửi đúng những yêu cầu mà trang web gửi khi bạn mở một hồ sơ và cửa sổ “Lượt thích”, có nghỉ giữa các yêu cầu. Tuy vậy, mọi hình thức thu thập tự động đều có thể vi phạm điều khoản của Instagram, vì thế đừng quét quá thường xuyên. Nếu Instagram giới hạn, công cụ tự dừng 6–24 giờ."],
       ["Tôi có cần nhập tên đăng nhập và mật khẩu không?", "Không. Bạn chỉ cần đăng nhập Instagram trong cùng trình duyệt Chrome. Tiện ích không bao giờ thấy mật khẩu của bạn."],
       ["Tiện ích đọc những dữ liệu nào?", "Chỉ những gì Instagram vốn đã hiển thị trong tài khoản của bạn: bài viết, lượt thích, danh sách người theo dõi và đang theo dõi. Tiện ích không vượt qua hồ sơ riêng tư và không thu thập mật khẩu. Dữ liệu được lưu trong trình duyệt của bạn; chúng tôi không nhận và không bán dữ liệu đó."],
+      ["Tiện ích có gửi tin nhắn, thích hay theo dõi thay tôi không?", "Không. Tiện ích chỉ đọc và hiển thị dữ liệu. Nó không thể gửi tin nhắn, thích, bình luận hay theo dõi, và không thu thập email hay số điện thoại. Đừng dùng danh sách của tiện ích để gửi tin nhắn không được yêu cầu."],
       ["Vì sao một số bài không hiện đủ người thích?", "Với bài của người khác, Instagram trên web chỉ trả về khoảng 100 tên. Phần còn lại không thể lấy được, cả trên trang web lẫn qua tiện ích. Những bài như vậy được đánh dấu, và kết luận dựa trên chúng mang trạng thái “có thể”."],
       ["Video và Reels có được tính không?", "Chưa: chỉ quét ảnh và băng chuyền ảnh. Video và Reels được bỏ qua."],
       ["Quét tự động có chạy khi đóng Chrome không?", "Không. Quét tự động kiểm tra lịch mỗi 30 phút khi Chrome đang mở và mỗi lần quét một hồ sơ trong một tab nền tự đóng lại."],
