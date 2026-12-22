@@ -121,7 +121,7 @@
       "items": ["Onbeperkt profielen, posts en scans", "Alle likes en volgers die Instagram teruggeeft", "Automatisch scannen, hervatten en meldingen", "Scores, uitval en postanalyse", "Profielen vergelijken en groepen", "Rapporten, CSV en JSON, notities en tags", "Alle toekomstige updates"],
       "btn": "Pro voor $9.99"
     },
-    "note": "<b>Betalen voor Pro via Polar komt in de volgende update.</b> Na betaling krijg je een licentiesleutel die je in de extensie invoert. Alles wat je met Free verzamelde blijft staan; de limieten vervallen gewoon."
+    "note": "<b>Betalen voor Pro via Paddle komt in de volgende update.</b> Na betaling krijg je een licentiesleutel die je in de extensie invoert. Alles wat je met Free verzamelde blijft staan; de limieten vervallen gewoon."
   },
   "install": {
     "h2": "In een minuut geïnstalleerd",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> is een onafhankelijke tool. Niet verbonden aan, goedgekeurd of gesponsord door Instagram, Meta Platforms of Google. Instagram is een handelsmerk van Meta Platforms, Inc.",
     "privacyLink": "Privacybeleid",
+    "termsLink": "Voorwaarden",
+    "refundLink": "Terugbetalingsbeleid",
     "tos": "Automatisch verzamelen van gegevens kan ingaan tegen de voorwaarden van Instagram. Gebruik het voor je eigen profielen en scan niet te vaak."
   }
 }

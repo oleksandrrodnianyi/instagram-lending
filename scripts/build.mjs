@@ -57,7 +57,7 @@ const alt = available.map(a => `    <xhtml:link rel="alternate" hreflang="${a.hr
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${available.map(a => `  <url>\n    <loc>${urlOf(a.code)}</loc>\n    <lastmod>${today}</lastmod>\n${alt}\n  </url>`).join('\n')}
-  <url>\n    <loc>${SITE}/privacy</loc>\n    <lastmod>${today}</lastmod>\n  </url>
+${['privacy', 'terms', 'refund'].map(p => `  <url>\n    <loc>${SITE}/${p}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(join(root, 'sitemap.xml'), sitemap);

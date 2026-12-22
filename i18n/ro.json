@@ -121,7 +121,7 @@
       "items": ["Profiluri, postări și scanări nelimitate", "Toate aprecierile și urmăritorii pe care îi returnează Instagram", "Scanare automată, reluare și notificări", "Scor, pierderi și analiza postărilor", "Compararea profilurilor și grupuri", "Rapoarte, CSV și JSON, note și etichete", "Toate actualizările viitoare"],
       "btn": "Ia Pro cu $9.99"
     },
-    "note": "<b>Plata pentru Pro prin Polar vine în următoarea actualizare.</b> După plată primești o cheie de licență pe care o introduci în extensie. Tot ce ai colectat pe Free rămâne la locul lui; limitele pur și simplu dispar."
+    "note": "<b>Plata pentru Pro prin Paddle vine în următoarea actualizare.</b> După plată primești o cheie de licență pe care o introduci în extensie. Tot ce ai colectat pe Free rămâne la locul lui; limitele pur și simplu dispar."
   },
   "install": {
     "h2": "Instalare într-un minut",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> este un instrument independent. Nu este afiliat, aprobat sau sponsorizat de Instagram, Meta Platforms sau Google. Instagram este o marcă înregistrată a Meta Platforms, Inc.",
     "privacyLink": "Politica de confidențialitate",
+    "termsLink": "Termeni",
+    "refundLink": "Politica de rambursare",
     "tos": "Colectarea automată a datelor poate contraveni termenilor Instagram. Folosește-l pentru propriile profiluri și nu scana prea des."
   }
 }

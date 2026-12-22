@@ -121,7 +121,7 @@
       "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, CSV och JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
       "btn": "Skaffa Pro för $9.99"
     },
-    "note": "<b>Betalning för Pro via Polar kommer i nästa uppdatering.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
+    "note": "<b>Betalning för Pro via Paddle kommer i nästa uppdatering.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
   },
   "install": {
     "h2": "Installerat på en minut",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> är ett oberoende verktyg. Det är inte anslutet till, godkänt eller sponsrat av Instagram, Meta Platforms eller Google. Instagram är ett varumärke som tillhör Meta Platforms, Inc.",
     "privacyLink": "Integritetspolicy",
+    "termsLink": "Villkor",
+    "refundLink": "Återbetalningspolicy",
     "tos": "Automatisk datainsamling kan strida mot Instagrams villkor. Använd det för dina egna profiler och skanna inte för ofta."
   }
 }

@@ -121,7 +121,7 @@
       "items": ["Profil, hantaran dan imbasan tanpa had", "Semua suka dan pengikut yang dipulangkan Instagram", "Imbasan automatik, sambung semula dan pemberitahuan", "Skor, keciciran dan analitik hantaran", "Bandingkan profil dan kumpulan", "Laporan, CSV dan JSON, nota dan tag", "Semua kemas kini akan datang"],
       "btn": "Dapatkan Pro dengan $9.99"
     },
-    "note": "<b>Pembayaran Pro melalui Polar akan tiba dalam kemas kini seterusnya.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."
+    "note": "<b>Pembayaran Pro melalui Paddle akan tiba dalam kemas kini seterusnya.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."
   },
   "install": {
     "h2": "Siap dipasang dalam seminit",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> ialah alat bebas. Ia tidak bergabung dengan, disokong atau ditaja oleh Instagram, Meta Platforms atau Google. Instagram ialah tanda dagangan Meta Platforms, Inc.",
     "privacyLink": "Dasar privasi",
+    "termsLink": "Terma",
+    "refundLink": "Dasar bayaran balik",
     "tos": "Pengumpulan data automatik mungkin bercanggah dengan terma Instagram. Gunakannya untuk profil anda sendiri dan jangan imbas terlalu kerap."
   }
 }

@@ -121,7 +121,7 @@
       "items": ["Profili, post e scansioni illimitati", "Tutti i like e i follower che Instagram restituisce", "Scansione automatica, ripresa e notifiche", "Punteggio, abbandoni e analisi dei post", "Confronto tra profili e gruppi", "Report, CSV e JSON, note e tag", "Tutti gli aggiornamenti futuri"],
       "btn": "Passa a Pro per $9.99"
     },
-    "note": "<b>Il pagamento di Pro tramite Polar arriva con il prossimo aggiornamento.</b> Dopo il pagamento riceverai una chiave di licenza da inserire nell'estensione. Tutto ciò che hai raccolto con Free resta al suo posto; semplicemente i limiti non valgono più."
+    "note": "<b>Il pagamento di Pro tramite Paddle arriva con il prossimo aggiornamento.</b> Dopo il pagamento riceverai una chiave di licenza da inserire nell'estensione. Tutto ciò che hai raccolto con Free resta al suo posto; semplicemente i limiti non valgono più."
   },
   "install": {
     "h2": "Si installa in un minuto",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> è uno strumento indipendente. Non è affiliato, approvato o sponsorizzato da Instagram, Meta Platforms o Google. Instagram è un marchio di Meta Platforms, Inc.",
     "privacyLink": "Informativa sulla privacy",
+    "termsLink": "Termini",
+    "refundLink": "Politica di rimborso",
     "tos": "La raccolta automatica di dati può violare le condizioni di Instagram. Usalo per i tuoi profili e non avviare scansioni troppo spesso."
   }
 }

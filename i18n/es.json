@@ -121,7 +121,7 @@
       "items": ["Perfiles, publicaciones y escaneos ilimitados", "Todos los likes y seguidores que devuelve Instagram", "Escaneo automático, reanudación y notificaciones", "Puntuación, bajas y análisis de publicaciones", "Comparación de perfiles y grupos", "Informes, CSV y JSON, notas y etiquetas", "Todas las actualizaciones futuras"],
       "btn": "Obtener Pro por $9.99"
     },
-    "note": "<b>El pago de Pro mediante Polar llega en la próxima actualización.</b> Tras pagar recibirás una clave de licencia para introducir en la extensión. Todo lo que hayas recopilado en Free se conserva; simplemente desaparecen los límites."
+    "note": "<b>El pago de Pro mediante Paddle llega en la próxima actualización.</b> Tras pagar recibirás una clave de licencia para introducir en la extensión. Todo lo que hayas recopilado en Free se conserva; simplemente desaparecen los límites."
   },
   "install": {
     "h2": "Se instala en un minuto",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> es una herramienta independiente. No está afiliada, respaldada ni patrocinada por Instagram, Meta Platforms ni Google. Instagram es una marca de Meta Platforms, Inc.",
     "privacyLink": "Política de privacidad",
+    "termsLink": "Términos",
+    "refundLink": "Política de reembolso",
     "tos": "La recopilación automática de datos puede ir en contra de las condiciones de Instagram. Úsala en tus propios perfiles y no escanees con demasiada frecuencia."
   }
 }

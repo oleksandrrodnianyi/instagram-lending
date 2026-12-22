@@ -121,7 +121,7 @@
       "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, CSV dan JSON, catatan dan tag", "Semua pembaruan mendatang"],
       "btn": "Dapatkan Pro seharga $9.99"
     },
-    "note": "<b>Pembayaran Pro melalui Polar hadir di pembaruan berikutnya.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
+    "note": "<b>Pembayaran Pro melalui Paddle hadir di pembaruan berikutnya.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
   },
   "install": {
     "h2": "Terpasang dalam satu menit",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> adalah alat independen. Tidak berafiliasi dengan, didukung, atau disponsori oleh Instagram, Meta Platforms, maupun Google. Instagram adalah merek dagang Meta Platforms, Inc.",
     "privacyLink": "Kebijakan privasi",
+    "termsLink": "Ketentuan",
+    "refundLink": "Kebijakan pengembalian dana",
     "tos": "Pengumpulan data otomatis bisa bertentangan dengan ketentuan Instagram. Gunakan untuk profilmu sendiri dan jangan memindai terlalu sering."
   }
 }
