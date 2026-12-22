@@ -157,5 +157,11 @@
     "termsLink": "Regulamin",
     "refundLink": "Zasady zwrotów",
     "tos": "Automatyczne zbieranie danych może naruszać warunki Instagrama. Używaj go do własnych profili i nie skanuj zbyt często."
+  },
+  "cookies": {
+    "text": "Za Twoją zgodą używamy plików cookie Google Analytics, aby wiedzieć, ile osób odwiedza tę stronę i które podstrony czyta. Samo rozszerzenie nie zawiera narzędzi analitycznych.",
+    "accept": "Zezwól",
+    "decline": "Odrzuć",
+    "settings": "Ustawienia plików cookie"
   }
 }

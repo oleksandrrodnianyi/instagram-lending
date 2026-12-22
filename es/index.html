@@ -427,7 +427,7 @@ footer .langs a:hover{color:var(--ink)}
 <footer>
   <div class="in">
     <p><b>Likes Scanner for Instagram</b> es una herramienta independiente. No está afiliada, respaldada ni patrocinada por Instagram, Meta Platforms ni Google. Instagram es una marca de Meta Platforms, Inc.</p>
-    <p><a href="/privacy">Política de privacidad</a> · <a href="/terms">Términos</a> · <a href="/refund">Política de reembolso</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a></p>
+    <p><a href="/privacy">Política de privacidad</a> · <a href="/terms">Términos</a> · <a href="/refund">Política de reembolso</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a> · <button class="cks" type="button">Configuración de cookies</button></p>
     <p>La recopilación automática de datos puede ir en contra de las condiciones de Instagram. Úsala en tus propios perfiles y no escanees con demasiada frecuencia.</p>
     <p class="langs"><a href="/" hreflang="en" lang="en">English</a><a href="/es" hreflang="es" lang="es" aria-current="page">Español</a><a href="/pt" hreflang="pt" lang="pt">Português</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/ro" hreflang="ro" lang="ro">Română</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/id" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ms" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/vi" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/th" hreflang="th" lang="th">ไทย</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/zh-tw" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
   </div>
@@ -443,5 +443,6 @@ gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();g
 document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
 }
 </script>
+<script src="/consent.js" data-text="Con tu permiso, usamos cookies de Google Analytics para saber cuántas personas visitan este sitio y qué páginas leen. La extensión en sí no incluye analítica." data-accept="Permitir" data-decline="Rechazar" data-settings="Configuración de cookies" data-privacy="Política de privacidad"></script>
 </body>
 </html>

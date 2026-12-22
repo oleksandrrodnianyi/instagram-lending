@@ -157,5 +157,11 @@
     "termsLink": "Nutzungsbedingungen",
     "refundLink": "Rückerstattung",
     "tos": "Automatisierte Datenerfassung kann gegen die Nutzungsbedingungen von Instagram verstoßen. Nutze das Tool für deine eigenen Profile und scanne nicht zu oft."
+  },
+  "cookies": {
+    "text": "Mit deiner Zustimmung verwenden wir Cookies von Google Analytics, um zu sehen, wie viele Menschen diese Website besuchen und welche Seiten sie lesen. Die Erweiterung selbst enthält keine Analysetools.",
+    "accept": "Erlauben",
+    "decline": "Ablehnen",
+    "settings": "Cookie-Einstellungen"
   }
 }

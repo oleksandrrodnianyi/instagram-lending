@@ -157,5 +157,11 @@
     "termsLink": "Termeni",
     "refundLink": "Politica de rambursare",
     "tos": "Colectarea automată a datelor poate contraveni termenilor Instagram. Folosește-l pentru propriile profiluri și nu scana prea des."
+  },
+  "cookies": {
+    "text": "Cu acordul tău, folosim cookie-uri Google Analytics ca să vedem câți oameni vizitează acest site și ce pagini citesc. Extensia în sine nu conține instrumente de analiză.",
+    "accept": "Permite",
+    "decline": "Refuză",
+    "settings": "Setări cookie-uri"
   }
 }

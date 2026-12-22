@@ -157,5 +157,11 @@
     "termsLink": "Koşullar",
     "refundLink": "İade politikası",
     "tos": "Otomatik veri toplama Instagram'ın koşullarına aykırı olabilir. Kendi profillerin için kullan ve çok sık tarama yapma."
+  },
+  "cookies": {
+    "text": "İzninizle, bu siteyi kaç kişinin ziyaret ettiğini ve hangi sayfaların okunduğunu görmek için Google Analytics çerezlerini kullanıyoruz. Uzantının kendisinde analiz aracı yoktur.",
+    "accept": "İzin ver",
+    "decline": "Reddet",
+    "settings": "Çerez ayarları"
   }
 }
