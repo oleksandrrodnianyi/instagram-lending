@@ -1,9 +1,9 @@
-["Likes neu scannen",
+[
+"Likes neu scannen",
 "Beiträge neu scannen",
 "Fehlende erneut prüfen",
 "Like-Listen wiederherstellen",
 "Like-Listen zurücksetzen",
-"CSV exportieren",
 "JSON exportieren",
 "Profildaten löschen",
 "Übersicht",
@@ -159,15 +159,13 @@
 "meiste Kommentare",
 "Zurücksetzen",
 "Berichte und Export",
-"Der Bericht ist eine eigenständige HTML-Seite mit Verlaufsdiagrammen, Segmenten, Kern, Abwanderung und Top-Beiträgen. Du kannst ihn öffnen, als Datei senden oder per Drucken als PDF speichern (Strg+P / ⌘P → „Als PDF speichern“). CSV-Dateien öffnen sich in Excel, Numbers und Google Tabellen.",
+"Der Bericht ist eine eigenständige HTML-Seite mit Verlaufsdiagrammen, Segmenten, Kern, Abwanderung und Top-Beiträgen. Du kannst ihn öffnen, als Datei senden oder per Drucken als PDF speichern (Strg+P / ⌘P → „Als PDF speichern“).",
 "Zeitraum",
 "letzte 7 Tage",
 "letzte 30 Tage",
 "gesamter Zeitraum",
 "Bericht öffnen (Drucken / PDF)",
 "HTML-Bericht herunterladen",
-"Personen CSV",
-"Beiträge CSV",
 "Als PDF speichern: Strg+P (⌘P) → „Als PDF speichern“. Dieser Hinweis wird beim Drucken ausgeblendet.",
 "Bericht für @studio.lumen",
 "Zeitraum: letzte 7 Tage · erstellt {D} · Daten: 39 Beiträge mit Like-Listen (39 vollständig). Quelle: lokale Scans; Instagram im Web liefert höchstens ~100 Liker pro Beitrag.",
@@ -191,4 +189,5 @@
 "Aufgehört ab Beitrag",
 "In Folge ausgelassen",
 "Sicherheit",
-"{n} von {n}"]
+"{n} von {n}"
+]

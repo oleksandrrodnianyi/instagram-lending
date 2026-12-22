@@ -1,9 +1,9 @@
-["Reescanear curtidas",
+[
+"Reescanear curtidas",
 "Reescanear posts",
 "Verificar ausentes de novo",
 "Restaurar listas de curtidas",
 "Redefinir listas de curtidas",
-"Exportar CSV",
 "Exportar JSON",
 "Excluir dados do perfil",
 "Visão geral",
@@ -159,15 +159,13 @@
 "mais comentários",
 "Limpar",
 "Relatórios e exportação",
-"O relatório é uma página HTML separada com gráficos de evolução, segmentos, público fiel, perdas e melhores posts. Dá para abrir, enviar como arquivo ou salvar em PDF pela impressão (Ctrl+P / ⌘P → “Salvar como PDF”). Os CSV abrem no Excel, Numbers e Planilhas Google.",
+"O relatório é uma página HTML separada com gráficos de evolução, segmentos, público fiel, perdas e melhores posts. Dá para abrir, enviar como arquivo ou salvar em PDF pela impressão (Ctrl+P / ⌘P → “Salvar como PDF”).",
 "Período",
 "últimos 7 dias",
 "últimos 30 dias",
 "todo o período",
 "Abrir relatório (impressão / PDF)",
 "Baixar relatório HTML",
-"Pessoas CSV",
-"Posts CSV",
 "Para salvar em PDF: Ctrl+P (⌘P) → “Salvar como PDF”. Esta dica não aparece na impressão.",
 "Relatório de @studio.lumen",
 "Período: últimos 7 dias · gerado em {D} · dados: 39 posts com listas de curtidas (39 completas). Fonte: escaneamentos locais; o Instagram na web retorna no máximo ~100 pessoas por post.",
@@ -191,4 +189,5 @@
 "Parou no post",
 "Pulados seguidos",
 "Confiabilidade",
-"{n} de {n}"]
+"{n} de {n}"
+]

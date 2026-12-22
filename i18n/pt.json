@@ -13,7 +13,7 @@
     "lead": "O Likes Scanner for Instagram reúne as curtidas dos seus posts e mostra quem é o seu público fiel, quem está esfriando, quem foi embora e quem acabou de chegar. Cada nova varredura mostra o que mudou.",
     "cta1": "Adicionar ao Chrome",
     "cta2": "Como funciona",
-    "ticks": ["Os dados ficam no seu navegador", "Sem cadastro e sem senhas", "Exporte para CSV, JSON e relatórios"]
+    "ticks": ["Os dados ficam no seu navegador", "Sem cadastro e sem senhas", "Exporte para JSON e relatórios"]
   },
   "mock": {
     "aria": "Tela Visão geral da extensão",
@@ -49,7 +49,7 @@
       ["Ficha da pessoa", "histórico de curtidas, pontuação, tags e nota"],
       ["Perdas", "quem parou de curtir e a partir de qual post"],
       ["Posts", "melhor dia, horário e formato"],
-      ["Relatórios", "relatório HTML, PDF e CSV"]
+      ["Relatórios", "relatório HTML e PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Varredura automática e retomada", "Os perfis se atualizam sozinhos. Se o Instagram interromper uma varredura por limite, o restante é carregado após 2, 4, 8 e 16 horas."],
       ["Notificações", "“Não curtiu 3 posts seguidos”, “voltou”, “N novos ativos” no feed e como notificações do Chrome."],
       ["Comparação de perfis", "Resumo de um grupo de perfis e sobreposição de público entre duas contas."],
-      ["Relatórios e exportação", "Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF e tabelas de pessoas e posts em CSV."]
+      ["Relatórios e exportação", "Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF."]
     ]
   },
   "privacy": {
     "h2": "Seus dados do Instagram ficam com você",
     "lead": "A extensão não tem servidor próprio. Tudo o que ela coleta fica no IndexedDB do seu navegador, e você pode exportar ou apagar tudo com um clique a qualquer momento. Detalhes na <a href=\"{privacyUrl}\">política de privacidade</a>.",
     "items": [
-      ["Sem nuvem", "Sem contas, sem analytics e sem compartilhar os dados coletados com terceiros. No Pro, só a chave de licença é verificada na Polar."],
+      ["Sem nuvem", "Sem contas, sem analytics e sem compartilhar os dados coletados com terceiros. Os pagamentos do Pro são processados pela Paddle."],
       ["Sem senha", "Usa a sessão do Instagram que já está aberta neste Chrome."],
       ["Exportação completa", "Backup de todos os perfis e configurações em um único arquivo JSON."],
       ["Ritmo cuidadoso", "Pausas de 1,5–3,5 s entre requisições; se o Instagram limitar, a ferramenta pausa sozinha por 6–24 horas."]
@@ -118,7 +118,7 @@
       "tag": "Promoção de Ano-Novo −67%",
       "once": "pagamento único",
       "lim": "Acesso completo para sempre",
-      "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, CSV e JSON, notas e tags", "Todas as atualizações futuras"],
+      "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, JSON, notas e tags", "Todas as atualizações futuras"],
       "btn": "Garantir o Pro por $9.99"
     },
     "note": "<b>O pagamento do Pro via Paddle chega na próxima atualização.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
@@ -138,6 +138,7 @@
     "items": [
       ["É seguro para a minha conta?", "A extensão faz as mesmas requisições que o site faz quando você abre um perfil e a janela de “Curtidas”, com pausas entre elas. Ainda assim, qualquer coleta automática pode contrariar os termos do Instagram, então não faça varreduras com frequência demais. Se o Instagram limitar, a ferramenta para sozinha por 6–24 horas."],
       ["Preciso informar login e senha?", "Não. Basta estar conectado ao Instagram no mesmo Chrome. A extensão nunca vê a sua senha."],
+      ["Que dados a extensão lê?", "Só o que o Instagram já mostra na sua própria conta: publicações, curtidas e listas de seguidores e seguidos. Ela não contorna perfis privados nem coleta senhas. Os dados ficam no seu navegador; nós não os recebemos nem vendemos."],
       ["Por que faltam curtidas em alguns posts?", "Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”."],
       ["Vídeos e Reels entram na análise?", "Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados."],
       ["A varredura automática funciona com o Chrome fechado?", "Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha."],

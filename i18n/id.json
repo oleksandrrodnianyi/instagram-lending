@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram mengumpulkan like dari postinganmu dan menunjukkan siapa audiens intimu, siapa yang mulai dingin, siapa yang pergi, dan siapa yang baru datang. Setiap pemindaian baru menunjukkan apa yang berubah.",
     "cta1": "Tambahkan ke Chrome",
     "cta2": "Cara kerjanya",
-    "ticks": ["Data hanya di browser-mu", "Tanpa daftar dan tanpa kata sandi", "Ekspor ke CSV, JSON, dan laporan"]
+    "ticks": ["Data hanya di browser-mu", "Tanpa daftar dan tanpa kata sandi", "Ekspor ke JSON dan laporan"]
   },
   "mock": {
     "aria": "Layar Ringkasan di ekstensi",
@@ -49,7 +49,7 @@
       ["Kartu orang", "riwayat like, skor, tag, dan catatan"],
       ["Yang pergi", "siapa yang berhenti memberi like dan sejak postingan mana"],
       ["Postingan", "hari, jam, dan format terbaik"],
-      ["Laporan", "laporan HTML, PDF, dan CSV"]
+      ["Laporan", "laporan HTML dan PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Pemindaian otomatis dan lanjutan", "Profil diperbarui sendiri. Jika Instagram memotong pemindaian karena batas, sisanya dimuat setelah 2, 4, 8, dan 16 jam."],
       ["Notifikasi", "“Melewatkan 3 postingan berturut-turut”, “kembali”, “N aktif baru” di feed dan sebagai notifikasi sistem Chrome."],
       ["Perbandingan profil", "Ringkasan untuk sekelompok profil dan irisan audiens dua akun."],
-      ["Laporan dan ekspor", "Laporan HTML untuk 7 hari, 30 hari, atau sepanjang waktu dengan grafik, cetak ke PDF, tabel orang dan postingan dalam CSV."]
+      ["Laporan dan ekspor", "Laporan HTML untuk 7 hari, 30 hari, atau sepanjang waktu dengan grafik, cetak ke PDF."]
     ]
   },
   "privacy": {
     "h2": "Data Instagram-mu tetap milikmu",
     "lead": "Ekstensi ini tidak punya server sendiri. Semua yang dikumpulkannya disimpan di IndexedDB browser-mu, dan kamu bisa mengekspor atau menghapusnya dengan satu klik kapan saja. Detailnya ada di <a href=\"{privacyUrl}\">kebijakan privasi</a>.",
     "items": [
-      ["Tanpa cloud", "Tanpa akun, tanpa analitik, tanpa berbagi data yang dikumpulkan ke pihak ketiga. Untuk Pro, hanya kunci lisensi yang diperiksa di Polar."],
+      ["Tanpa cloud", "Tanpa akun, tanpa analitik, tanpa berbagi data yang dikumpulkan ke pihak ketiga. Pembayaran Pro diproses oleh Paddle."],
       ["Tanpa kata sandi", "Menggunakan sesi Instagram yang sudah terbuka di Chrome ini."],
       ["Ekspor lengkap", "Cadangan semua profil dan pengaturan dalam satu file JSON."],
       ["Tempo hati-hati", "Jeda 1,5–3,5 detik di antara permintaan; jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."]
@@ -118,7 +118,7 @@
       "tag": "Diskon Tahun Baru −67%",
       "once": "bayar sekali",
       "lim": "Akses penuh selamanya",
-      "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, CSV dan JSON, catatan dan tag", "Semua pembaruan mendatang"],
+      "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, JSON, catatan dan tag", "Semua pembaruan mendatang"],
       "btn": "Dapatkan Pro seharga $9.99"
     },
     "note": "<b>Pembayaran Pro melalui Paddle hadir di pembaruan berikutnya.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
@@ -138,6 +138,7 @@
     "items": [
       ["Apakah aman untuk akunku?", "Ekstensi mengirim permintaan yang sama seperti situs saat kamu membuka profil dan jendela “Suka”, dengan jeda di antaranya. Meski begitu, pengumpulan data otomatis apa pun bisa bertentangan dengan ketentuan Instagram, jadi jangan memindai terlalu sering. Jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."],
       ["Apakah aku perlu memasukkan nama pengguna dan kata sandi?", "Tidak. Cukup masuk ke Instagram di Chrome yang sama. Ekstensi tidak pernah melihat kata sandimu."],
+      ["Data apa yang dibaca ekstensi ini?", "Hanya yang sudah ditampilkan Instagram di akunmu sendiri: postingan, suka, serta daftar pengikut dan yang diikuti. Ekstensi tidak menembus profil privat dan tidak mengumpulkan kata sandi. Data disimpan di browsermu; kami tidak menerima atau menjualnya."],
       ["Kenapa di beberapa postingan tidak semua pemberi like muncul?", "Untuk postingan orang lain, Instagram versi web hanya mengembalikan sekitar 100 nama. Sisanya tidak bisa diambil, baik di situs maupun lewat ekstensi. Postingan seperti itu ditandai, dan kesimpulan darinya mendapat status “kemungkinan”."],
       ["Apakah video dan Reels ikut dihitung?", "Belum: yang dipindai adalah foto dan carousel foto. Video dan Reels dilewati."],
       ["Apakah pemindaian otomatis berjalan saat Chrome ditutup?", "Tidak. Pemindaian otomatis memeriksa jadwal setiap 30 menit selama Chrome terbuka dan memindai satu profil per putaran di tab latar belakang yang menutup sendiri."],

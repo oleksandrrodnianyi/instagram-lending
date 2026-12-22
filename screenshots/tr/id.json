@@ -1,9 +1,9 @@
-["Pindai ulang like",
+[
+"Pindai ulang like",
 "Pindai ulang postingan",
 "Periksa ulang yang hilang",
 "Pulihkan daftar like",
 "Reset daftar like",
-"Ekspor CSV",
 "Ekspor JSON",
 "Hapus data profil",
 "Ringkasan",
@@ -159,15 +159,13 @@
 "komentar terbanyak",
 "Reset",
 "Laporan dan ekspor",
-"Laporan adalah halaman HTML tersendiri berisi grafik tren, segmen, audiens inti, yang pergi, dan postingan teratas. Anda bisa membukanya, mengirimnya sebagai file, atau menyimpannya ke PDF lewat cetak (Ctrl+P / ⌘P → “Simpan sebagai PDF”). File CSV terbuka di Excel, Numbers, dan Google Spreadsheet.",
+"Laporan adalah halaman HTML tersendiri berisi grafik tren, segmen, audiens inti, yang pergi, dan postingan teratas. Anda bisa membukanya, mengirimnya sebagai file, atau menyimpannya ke PDF lewat cetak (Ctrl+P / ⌘P → “Simpan sebagai PDF”).",
 "Periode",
 "7 hari terakhir",
 "30 hari terakhir",
 "sepanjang waktu",
 "Buka laporan (cetak / PDF)",
 "Unduh laporan HTML",
-"Orang CSV",
-"Postingan CSV",
 "Untuk menyimpan ke PDF: Ctrl+P (⌘P) → “Simpan sebagai PDF”. Petunjuk ini tidak ikut dicetak.",
 "Laporan untuk @studio.lumen",
 "Periode: 7 hari terakhir · dibuat {D} · data: 39 postingan dengan daftar like (39 lengkap). Sumber: pemindaian lokal; Instagram di web mengembalikan maksimal ~100 pemberi like per postingan.",
@@ -191,4 +189,5 @@
 "Berhenti sejak",
 "Terlewat berturut-turut",
 "Keyakinan",
-"{n} dari {n}"]
+"{n} dari {n}"
+]

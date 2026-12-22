@@ -1,9 +1,9 @@
-["Skanna gillningar igen",
+[
+"Skanna gillningar igen",
 "Skanna inlägg igen",
 "Kontrollera saknade igen",
 "Återställ gillningslistor",
 "Nollställ gillningslistor",
-"Exportera CSV",
 "Exportera JSON",
 "Radera profildata",
 "Översikt",
@@ -159,15 +159,13 @@
 "flest kommentarer",
 "Nollställ",
 "Rapporter och export",
-"Rapporten är en fristående HTML-sida med trenddiagram, segment, kärna, bortfall och toppinlägg. Du kan öppna den, skicka den som fil eller spara som PDF via utskrift (Ctrl+P / ⌘P → ”Spara som PDF”). CSV-filer öppnas i Excel, Numbers och Google Kalkylark.",
+"Rapporten är en fristående HTML-sida med trenddiagram, segment, kärna, bortfall och toppinlägg. Du kan öppna den, skicka den som fil eller spara som PDF via utskrift (Ctrl+P / ⌘P → ”Spara som PDF”).",
 "Period",
 "senaste 7 dagarna",
 "senaste 30 dagarna",
 "hela tiden",
 "Öppna rapport (utskrift / PDF)",
 "Ladda ner HTML-rapport",
-"Personer CSV",
-"Inlägg CSV",
 "Spara som PDF: Ctrl+P (⌘P) → ”Spara som PDF”. Tipset syns inte vid utskrift.",
 "Rapport för @studio.lumen",
 "Period: senaste 7 dagarna · skapad {D} · data: 39 inlägg med gillningslistor (39 kompletta). Källa: lokala skanningar; Instagram på webben returnerar högst ~100 gillare per inlägg.",
@@ -191,4 +189,5 @@
 "Slutade vid inlägg",
 "Missade i rad",
 "Säkerhet",
-"{n} av {n}"]
+"{n} av {n}"
+]

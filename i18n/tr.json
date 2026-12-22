@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram gönderilerindeki beğenileri toplar ve sadık kitlenin kimlerden oluştuğunu, kimin soğuduğunu, kimin gittiğini ve kimin yeni geldiğini gösterir. Her yeni tarama neyin değiştiğini gösterir.",
     "cta1": "Chrome'a ekle",
     "cta2": "Nasıl çalışır",
-    "ticks": ["Veriler yalnızca tarayıcında", "Kayıt ve şifre gerekmez", "CSV, JSON ve rapor olarak dışa aktarma"]
+    "ticks": ["Veriler yalnızca tarayıcında", "Kayıt ve şifre gerekmez", "JSON ve rapor olarak dışa aktarma"]
   },
   "mock": {
     "aria": "Uzantıdaki Genel bakış ekranı",
@@ -49,7 +49,7 @@
       ["Kişi kartı", "beğeni geçmişi, puan, etiketler ve not"],
       ["Kayıp", "kim beğenmeyi bıraktı ve hangi gönderiden itibaren"],
       ["Gönderiler", "en iyi gün, saat ve format"],
-      ["Raporlar", "HTML rapor, PDF ve CSV"]
+      ["Raporlar", "HTML rapor ve PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Otomatik tarama ve devam", "Profil kendiliğinden güncellenir. Instagram bir taramayı sınırla keserse kalanı 2, 4, 8 ve 16 saat sonra yüklenir."],
       ["Bildirimler", "“Art arda 3 gönderiyi beğenmedi”, “geri döndü”, “N yeni aktif” akışta ve Chrome sistem bildirimi olarak."],
       ["Profil karşılaştırma", "Bir profil grubunun özeti ve iki hesabın kitle kesişimi."],
-      ["Raporlar ve dışa aktarma", "Grafikli 7 günlük, 30 günlük veya tüm zamanlar HTML raporu, PDF olarak yazdırma, kişi ve gönderi tabloları CSV olarak."]
+      ["Raporlar ve dışa aktarma", "Grafikli 7 günlük, 30 günlük veya tüm zamanlar HTML raporu, PDF olarak yazdırma."]
     ]
   },
   "privacy": {
     "h2": "Instagram verilerin sende kalır",
     "lead": "Uzantının kendi sunucusu yok. Topladığı her şey tarayıcının IndexedDB'sinde saklanır ve istediğin zaman tek tıkla dışa aktarabilir veya silebilirsin. Ayrıntılar <a href=\"{privacyUrl}\">gizlilik politikasında</a>.",
     "items": [
-      ["Bulut yok", "Hesap yok, analiz yok, toplanan veriler üçüncü taraflarla paylaşılmaz. Pro için yalnızca lisans anahtarı Polar'da doğrulanır."],
+      ["Bulut yok", "Hesap yok, analiz yok, toplanan veriler üçüncü taraflarla paylaşılmaz. Pro ödemeleri Paddle üzerinden alınır."],
       ["Şifre yok", "Bu Chrome'da zaten açık olan Instagram oturumunu kullanır."],
       ["Tam dışa aktarma", "Tüm profillerin ve ayarların tek bir JSON dosyasında yedeği."],
       ["Özenli tempo", "İstekler arasında 1,5–3,5 sn mola; Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat ara verir."]
@@ -118,7 +118,7 @@
       "tag": "Yılbaşı indirimi −%67",
       "once": "tek seferlik ödeme",
       "lim": "Sonsuza dek tam erişim",
-      "items": ["Sınırsız profil, gönderi ve tarama", "Instagram'ın döndürdüğü tüm beğeniler ve takipçiler", "Otomatik tarama, devam ve bildirimler", "Puanlama, kayıp ve gönderi analizi", "Profil karşılaştırma ve gruplar", "Raporlar, CSV ve JSON, notlar ve etiketler", "Gelecekteki tüm güncellemeler"],
+      "items": ["Sınırsız profil, gönderi ve tarama", "Instagram'ın döndürdüğü tüm beğeniler ve takipçiler", "Otomatik tarama, devam ve bildirimler", "Puanlama, kayıp ve gönderi analizi", "Profil karşılaştırma ve gruplar", "Raporlar, JSON, notlar ve etiketler", "Gelecekteki tüm güncellemeler"],
       "btn": "Pro'yu $9.99'a al"
     },
     "note": "<b>Pro için Paddle ile ödeme bir sonraki güncellemede geliyor.</b> Ödemeden sonra uzantıya gireceğin bir lisans anahtarı alırsın. Free'de topladığın her şey yerinde kalır; sınırlar sadece kalkar."
@@ -138,6 +138,7 @@
     "items": [
       ["Hesabım için güvenli mi?", "Uzantı, bir profili ve “Beğenenler” penceresini açtığında sitenin yaptığı isteklerin aynısını yapar ve aralarında mola verir. Yine de her türlü otomatik veri toplama Instagram'ın koşullarına aykırı olabilir, bu yüzden çok sık tarama yapma. Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat durur."],
       ["Kullanıcı adımı ve şifremi girmem gerekiyor mu?", "Hayır. Aynı Chrome'da Instagram'a giriş yapmış olman yeterli. Uzantı şifreni asla görmez."],
+      ["Uzantı hangi verileri okur?", "Yalnızca Instagram'ın kendi hesabında zaten gösterdiklerini: gönderiler, beğeniler, takipçi ve takip edilen listeleri. Gizli profilleri aşmaz ve parola toplamaz. Veriler tarayıcında saklanır; biz bu verileri almaz ve satmayız."],
       ["Neden bazı gönderilerde beğenenlerin hepsi yok?", "Başkalarının gönderilerinde Instagram web'de yaklaşık 100 isim döndürür. Geri kalanlar ne sitede ne de uzantıyla alınabilir. Bu gönderiler işaretlenir ve bunlara dayanan sonuçlar “muhtemel” durumunu alır."],
       ["Videolar ve Reels dahil mi?", "Henüz değil: fotoğraflar ve fotoğraf karuselleri taranır. Videolar ve Reels atlanır."],
       ["Chrome kapalıyken otomatik tarama çalışır mı?", "Hayır. Otomatik tarama, Chrome açıkken programı her 30 dakikada bir kontrol eder ve her çalışmada kendiliğinden kapanan bir arka plan sekmesinde bir profili tarar."],

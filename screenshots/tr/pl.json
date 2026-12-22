@@ -1,9 +1,9 @@
-["Przeskanuj polubienia",
+[
+"Przeskanuj polubienia",
 "Przeskanuj posty",
 "Sprawdź ponownie brakujących",
 "Przywróć listy polubień",
 "Wyczyść listy polubień",
-"Eksport CSV",
 "Eksport JSON",
 "Usuń dane profilu",
 "Przegląd",
@@ -159,15 +159,13 @@
 "najwięcej komentarzy",
 "Wyczyść",
 "Raporty i eksport",
-"Raport to osobna strona HTML z wykresami trendów, segmentami, trzonem, odpływem i najlepszymi postami. Można go otworzyć, wysłać jako plik lub zapisać do PDF przez drukowanie (Ctrl+P / ⌘P → „Zapisz jako PDF”). Pliki CSV otwierają się w Excelu, Numbers i Arkuszach Google.",
+"Raport to osobna strona HTML z wykresami trendów, segmentami, trzonem, odpływem i najlepszymi postami. Można go otworzyć, wysłać jako plik lub zapisać do PDF przez drukowanie (Ctrl+P / ⌘P → „Zapisz jako PDF”).",
 "Okres",
 "ostatnie 7 dni",
 "ostatnie 30 dni",
 "cały czas",
 "Otwórz raport (druk / PDF)",
 "Pobierz raport HTML",
-"Ludzie CSV",
-"Posty CSV",
 "Aby zapisać do PDF: Ctrl+P (⌘P) → „Zapisz jako PDF”. Ta wskazówka nie jest drukowana.",
 "Raport dla @studio.lumen",
 "Okres: ostatnie 7 dni · wygenerowano {D} · dane: 39 postów z listami polubień (pełnych 39). Źródło: lokalne skany; Instagram w przeglądarce zwraca maksymalnie ~100 lajkujących na post.",
@@ -191,4 +189,5 @@
 "Przestał od posta",
 "Pominięte z rzędu",
 "Pewność",
-"{n} z {n}"]
+"{n} z {n}"
+]

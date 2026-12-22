@@ -1,9 +1,9 @@
-["Rescanează aprecierile",
+[
+"Rescanează aprecierile",
 "Rescanează postările",
 "Reverifică lipsurile",
 "Restabilește listele de aprecieri",
 "Resetează listele de aprecieri",
-"Export CSV",
 "Export JSON",
 "Șterge datele profilului",
 "Prezentare",
@@ -159,15 +159,13 @@
 "cele mai multe comentarii",
 "Resetează",
 "Rapoarte și export",
-"Raportul este o pagină HTML separată cu grafice de evoluție, segmente, public de bază, pierderi și cele mai bune postări. Îl poți deschide, trimite ca fișier sau salva ca PDF la imprimare (Ctrl+P / ⌘P → „Salvează ca PDF”). Fișierele CSV se deschid în Excel, Numbers și Google Sheets.",
+"Raportul este o pagină HTML separată cu grafice de evoluție, segmente, public de bază, pierderi și cele mai bune postări. Îl poți deschide, trimite ca fișier sau salva ca PDF la imprimare (Ctrl+P / ⌘P → „Salvează ca PDF”).",
 "Perioadă",
 "ultimele 7 zile",
 "ultimele 30 de zile",
 "tot timpul",
 "Deschide raportul (imprimare / PDF)",
 "Descarcă raportul HTML",
-"Oameni CSV",
-"Postări CSV",
 "Pentru PDF: Ctrl+P (⌘P) → „Salvează ca PDF”. Acest indiciu nu apare la imprimare.",
 "Raport pentru @studio.lumen",
 "Perioadă: ultimele 7 zile · generat {D} · date: 39 de postări cu liste de aprecieri (39 complete). Sursă: scanări locale; Instagram pe web returnează cel mult ~100 de apreciatori pe postare.",
@@ -191,4 +189,5 @@
 "A încetat de la",
 "Sărite la rând",
 "Încredere",
-"{n} din {n}"]
+"{n} din {n}"
+]

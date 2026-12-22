@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram samlar in gillamarkeringarna på dina inlägg och visar vilka som är din kärnpublik, vilka som svalnar, vilka som har lämnat och vilka som just har kommit. Varje ny skanning visar vad som har ändrats.",
     "cta1": "Lägg till i Chrome",
     "cta2": "Så fungerar det",
-    "ticks": ["Datan stannar i din webbläsare", "Ingen registrering, inga lösenord", "Export till CSV, JSON och rapport"]
+    "ticks": ["Datan stannar i din webbläsare", "Ingen registrering, inga lösenord", "Export till JSON och rapport"]
   },
   "mock": {
     "aria": "Översiktsvyn i tillägget",
@@ -49,7 +49,7 @@
       ["Personkort", "gillningshistorik, poäng, taggar och anteckning"],
       ["Bortfall", "vem som slutade gilla och från vilket inlägg"],
       ["Inlägg", "bästa dag, tid och format"],
-      ["Rapporter", "HTML-rapport, PDF och CSV"]
+      ["Rapporter", "HTML-rapport och PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Autoskanning och återupptagning", "Profilen uppdateras av sig själv. Om Instagram avbryter en skanning med en gräns hämtas resten efter 2, 4, 8 och 16 timmar."],
       ["Aviseringar", "”Hoppade över 3 inlägg i rad”, ”är tillbaka”, ”N nya aktiva” i flödet och som systemaviseringar i Chrome."],
       ["Jämför profiler", "Sammanfattning för en grupp profiler och överlappningen i publik mellan två konton."],
-      ["Rapporter och export", "HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF och tabeller över personer och inlägg i CSV."]
+      ["Rapporter och export", "HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF."]
     ]
   },
   "privacy": {
     "h2": "Din Instagram-data stannar hos dig",
     "lead": "Tillägget har ingen egen server. Allt det samlar in lagras i webbläsarens IndexedDB, och du kan när som helst exportera eller radera det med ett klick. Detaljer finns i <a href=\"{privacyUrl}\">integritetspolicyn</a>.",
     "items": [
-      ["Inget moln", "Inga konton, ingen analys och ingen delning av insamlad data med tredje part. För Pro kontrolleras bara licensnyckeln hos Polar."],
+      ["Inget moln", "Inga konton, ingen analys och ingen delning av insamlad data med tredje part. Betalningar för Pro hanteras av Paddle."],
       ["Inget lösenord", "Använder Instagram-sessionen som redan är öppen i den här Chrome."],
       ["Full export", "Säkerhetskopia av alla profiler och inställningar i en enda JSON-fil."],
       ["Varsamt tempo", "Pauser på 1,5–3,5 s mellan förfrågningar; om Instagram begränsar dig pausar skannern själv i 6–24 timmar."]
@@ -118,7 +118,7 @@
       "tag": "Nyårsrea −67 %",
       "once": "engångsbetalning",
       "lim": "Full åtkomst för alltid",
-      "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, CSV och JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
+      "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
       "btn": "Skaffa Pro för $9.99"
     },
     "note": "<b>Betalning för Pro via Paddle kommer i nästa uppdatering.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
@@ -138,6 +138,7 @@
     "items": [
       ["Är det säkert för mitt konto?", "Tillägget gör samma förfrågningar som webbplatsen när du öppnar en profil och fönstret ”Gillamarkeringar”, med pauser emellan. Ändå kan all automatisk insamling strida mot Instagrams villkor, så skanna inte för ofta. Om Instagram begränsar dig stannar skannern själv i 6–24 timmar."],
       ["Måste jag ange användarnamn och lösenord?", "Nej. Du behöver bara vara inloggad på Instagram i samma Chrome. Tillägget ser aldrig ditt lösenord."],
+      ["Vilka data läser tillägget?", "Bara det som Instagram redan visar i ditt eget konto: inlägg, gillanden samt listor över följare och följda. Det kringgår inte privata profiler och samlar inte in lösenord. Data lagras i din webbläsare; vi tar inte emot eller säljer dem."],
       ["Varför saknas gillningar på vissa inlägg?", "För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”."],
       ["Räknas videor och Reels?", "Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över."],
       ["Fungerar autoskanning när Chrome är stängt?", "Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv."],

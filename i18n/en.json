@@ -24,7 +24,7 @@
     "lead": "Likes Scanner for Instagram collects the likes on your Instagram posts and shows who your core audience is, who is cooling off, who has left and who just arrived. Every new scan shows what changed.",
     "cta1": "Add to Chrome",
     "cta2": "How it works",
-    "ticks": ["Data stays in your browser", "No sign-up, no passwords", "Export to CSV, JSON and reports"]
+    "ticks": ["Data stays in your browser", "No sign-up, no passwords", "Export to JSON and reports"]
   },
   "mock": {
     "aria": "The Overview screen in the extension",
@@ -60,7 +60,7 @@
       ["Person card", "like history, score, tags and notes"],
       ["Churn", "who stopped liking and after which post"],
       ["Posts", "best day, time and format"],
-      ["Reports", "HTML report, PDF and CSV"]
+      ["Reports", "HTML report and PDF"]
     ]
   },
   "segments": {
@@ -95,14 +95,14 @@
       ["Auto-scan and resume", "Profiles update on their own. If Instagram cuts a scan short with a limit, the rest is loaded after 2, 4, 8 and 16 hours."],
       ["Notifications", "“Skipped 3 posts in a row”, “came back”, “N new active fans” in the feed and as Chrome system notifications."],
       ["Profile comparison", "Summary for a group of profiles and the audience overlap between two accounts."],
-      ["Reports and export", "HTML report for 7 days, 30 days or all time with charts, print to PDF, people and posts tables in CSV."]
+      ["Reports and export", "HTML report for 7 days, 30 days or all time with charts, print to PDF."]
     ]
   },
   "privacy": {
     "h2": "Your Instagram data stays with you",
     "lead": "The extension has no server of its own. Everything it collects is stored in your browser's IndexedDB, and you can export or delete it with one click at any time. Details are in the <a href=\"{privacyUrl}\">privacy policy</a>.",
     "items": [
-      ["No cloud", "No accounts, no analytics, no sharing of collected data with third parties. For Pro, only the license key is checked with Polar."],
+      ["No cloud", "No accounts, no analytics, no sharing of collected data with third parties. Pro payments are handled by Paddle."],
       ["No password", "It uses the Instagram session that's already open in this Chrome."],
       ["Full export", "Back up all profiles and settings into a single JSON file."],
       ["Gentle pace", "1.5–3.5 s pauses between requests; if Instagram rate-limits you, the scanner pauses itself for 6–24 hours."]
@@ -129,7 +129,7 @@
       "tag": "New Year sale −67%",
       "once": "one-time payment",
       "lim": "Full access forever",
-      "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, CSV and JSON, notes and tags", "All future updates"],
+      "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, JSON, notes and tags", "All future updates"],
       "btn": "Get Pro for $9.99"
     },
     "note": "<b>Payment via Paddle for Pro is coming in the next update.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying."
@@ -149,6 +149,7 @@
     "items": [
       ["Is it safe for my account?", "The extension makes the same requests the website makes when you open a profile and the “Likes” window, and it pauses between them. Still, any automated collection may conflict with Instagram's terms, so don't scan too often. If Instagram limits you, the scanner stops on its own for 6–24 hours."],
       ["Do I need to enter my login and password?", "No. You only need to be logged in to Instagram in the same Chrome. The extension never sees your password."],
+      ["What data does the extension read?", "Only what Instagram already shows you in your own account: posts, likes, and follower and following lists. It does not bypass private profiles and does not collect passwords. The data is stored in your browser; we don't receive it or sell it."],
       ["Why are some likers missing on certain posts?", "For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status."],
       ["Are videos and Reels included?", "Not yet: photos and photo carousels are scanned. Videos and Reels are skipped."],
       ["Does auto-scan work when Chrome is closed?", "No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself."],

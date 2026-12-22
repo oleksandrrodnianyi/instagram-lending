@@ -1,9 +1,9 @@
-["Quét lại lượt thích",
+[
+"Quét lại lượt thích",
 "Quét lại bài đăng",
 "Kiểm tra lại người vắng",
 "Khôi phục danh sách thích",
 "Đặt lại danh sách thích",
-"Xuất CSV",
 "Xuất JSON",
 "Xóa dữ liệu hồ sơ",
 "Tổng quan",
@@ -159,15 +159,13 @@
 "nhiều bình luận nhất",
 "Đặt lại",
 "Báo cáo và xuất dữ liệu",
-"Báo cáo là một trang HTML riêng với biểu đồ xu hướng, phân nhóm, nhóm cốt lõi, rời bỏ và bài nổi bật. Bạn có thể mở, gửi dưới dạng tệp hoặc lưu PDF khi in (Ctrl+P / ⌘P → “Lưu dưới dạng PDF”). Tệp CSV mở được trong Excel, Numbers và Google Trang tính.",
+"Báo cáo là một trang HTML riêng với biểu đồ xu hướng, phân nhóm, nhóm cốt lõi, rời bỏ và bài nổi bật. Bạn có thể mở, gửi dưới dạng tệp hoặc lưu PDF khi in (Ctrl+P / ⌘P → “Lưu dưới dạng PDF”).",
 "Khoảng thời gian",
 "7 ngày qua",
 "30 ngày qua",
 "toàn bộ",
 "Mở báo cáo (in / PDF)",
 "Tải báo cáo HTML",
-"Mọi người CSV",
-"Bài đăng CSV",
 "Để lưu PDF: Ctrl+P (⌘P) → “Lưu dưới dạng PDF”. Gợi ý này không hiện khi in.",
 "Báo cáo cho @studio.lumen",
 "Khoảng thời gian: 7 ngày qua · tạo lúc {D} · dữ liệu: 39 bài có danh sách người thích (39 đầy đủ). Nguồn: các lần quét cục bộ; Instagram trên web trả về tối đa ~100 người thích mỗi bài.",
@@ -191,4 +189,5 @@
 "Ngừng từ bài",
 "Bỏ lỡ liên tiếp",
 "Độ tin cậy",
-"{n} / {n}"]
+"{n} / {n}"
+]

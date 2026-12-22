@@ -1,9 +1,9 @@
-["Likes opnieuw scannen",
+[
+"Likes opnieuw scannen",
 "Posts opnieuw scannen",
 "Ontbrekende opnieuw controleren",
 "Likelijsten herstellen",
 "Likelijsten resetten",
-"CSV exporteren",
 "JSON exporteren",
 "Profielgegevens verwijderen",
 "Overzicht",
@@ -159,15 +159,13 @@
 "meeste reacties",
 "Resetten",
 "Rapporten en export",
-"Het rapport is een losse HTML-pagina met trendgrafieken, segmenten, kern, uitval en topposts. Je kunt het openen, als bestand versturen of via afdrukken als PDF opslaan (Ctrl+P / ⌘P → ‘Opslaan als PDF’). CSV's openen in Excel, Numbers en Google Spreadsheets.",
+"Het rapport is een losse HTML-pagina met trendgrafieken, segmenten, kern, uitval en topposts. Je kunt het openen, als bestand versturen of via afdrukken als PDF opslaan (Ctrl+P / ⌘P → ‘Opslaan als PDF’).",
 "Periode",
 "laatste 7 dagen",
 "laatste 30 dagen",
 "alles",
 "Rapport openen (afdrukken / PDF)",
 "HTML-rapport downloaden",
-"Mensen CSV",
-"Posts CSV",
 "Opslaan als PDF: Ctrl+P (⌘P) → ‘Opslaan als PDF’. Deze tip is niet zichtbaar bij afdrukken.",
 "Rapport voor @studio.lumen",
 "Periode: laatste 7 dagen · gemaakt {D} · gegevens: 39 posts met likelijsten (39 volledig). Bron: lokale scans; Instagram op het web geeft maximaal ~100 likers per post.",
@@ -191,4 +189,5 @@
 "Gestopt bij post",
 "Op rij gemist",
 "Zekerheid",
-"{n} van {n}"]
+"{n} van {n}"
+]

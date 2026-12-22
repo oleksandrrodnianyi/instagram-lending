@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram recopila los likes de tus publicaciones y te muestra quién forma tu público fiel, quién se está enfriando, quién se ha ido y quién acaba de llegar. Cada nuevo escaneo te enseña qué ha cambiado.",
     "cta1": "Añadir a Chrome",
     "cta2": "Cómo funciona",
-    "ticks": ["Los datos se quedan en tu navegador", "Sin registro ni contraseñas", "Exporta a CSV, JSON e informes"]
+    "ticks": ["Los datos se quedan en tu navegador", "Sin registro ni contraseñas", "Exporta a JSON e informes"]
   },
   "mock": {
     "aria": "Pantalla Resumen de la extensión",
@@ -49,7 +49,7 @@
       ["Ficha de persona", "historial de likes, puntuación, etiquetas y nota"],
       ["Bajas", "quién dejó de dar like y desde qué publicación"],
       ["Publicaciones", "mejor día, hora y formato"],
-      ["Informes", "informe HTML, PDF y CSV"]
+      ["Informes", "informe HTML y PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Escaneo automático y reanudación", "Los perfiles se actualizan solos. Si Instagram corta un escaneo por límite, el resto se carga tras 2, 4, 8 y 16 horas."],
       ["Notificaciones", "«3 publicaciones seguidas sin like», «ha vuelto», «N nuevos activos» en el feed y como notificaciones de Chrome."],
       ["Comparar perfiles", "Resumen de un grupo de perfiles y coincidencia de público entre dos cuentas."],
-      ["Informes y exportación", "Informe HTML de 7 días, 30 días o todo el historial con gráficos, impresión a PDF y tablas de personas y publicaciones en CSV."]
+      ["Informes y exportación", "Informe HTML de 7 días, 30 días o todo el historial con gráficos, impresión a PDF."]
     ]
   },
   "privacy": {
     "h2": "Tus datos de Instagram se quedan contigo",
     "lead": "La extensión no tiene servidor propio. Todo lo que recopila se guarda en el IndexedDB de tu navegador, y puedes exportarlo o borrarlo con un clic cuando quieras. Más detalles en la <a href=\"{privacyUrl}\">política de privacidad</a>.",
     "items": [
-      ["Sin nube", "Sin cuentas, sin analítica y sin compartir los datos con terceros. En Pro solo se verifica la clave de licencia con Polar."],
+      ["Sin nube", "Sin cuentas, sin analítica y sin compartir los datos con terceros. Los pagos de Pro los gestiona Paddle."],
       ["Sin contraseña", "Usa la sesión de Instagram que ya tienes abierta en este Chrome."],
       ["Exportación completa", "Copia de seguridad de todos los perfiles y ajustes en un solo archivo JSON."],
       ["Ritmo prudente", "Pausas de 1,5–3,5 s entre peticiones; si Instagram aplica un límite, el escáner se detiene solo durante 6–24 horas."]
@@ -118,7 +118,7 @@
       "tag": "Oferta de Año Nuevo −67%",
       "once": "pago único",
       "lim": "Acceso completo para siempre",
-      "items": ["Perfiles, publicaciones y escaneos ilimitados", "Todos los likes y seguidores que devuelve Instagram", "Escaneo automático, reanudación y notificaciones", "Puntuación, bajas y análisis de publicaciones", "Comparación de perfiles y grupos", "Informes, CSV y JSON, notas y etiquetas", "Todas las actualizaciones futuras"],
+      "items": ["Perfiles, publicaciones y escaneos ilimitados", "Todos los likes y seguidores que devuelve Instagram", "Escaneo automático, reanudación y notificaciones", "Puntuación, bajas y análisis de publicaciones", "Comparación de perfiles y grupos", "Informes, JSON, notas y etiquetas", "Todas las actualizaciones futuras"],
       "btn": "Obtener Pro por $9.99"
     },
     "note": "<b>El pago de Pro mediante Paddle llega en la próxima actualización.</b> Tras pagar recibirás una clave de licencia para introducir en la extensión. Todo lo que hayas recopilado en Free se conserva; simplemente desaparecen los límites."
@@ -138,6 +138,7 @@
     "items": [
       ["¿Es seguro para mi cuenta?", "La extensión hace las mismas peticiones que la web cuando abres un perfil y la ventana «Me gusta», con pausas entre ellas. Aun así, cualquier recopilación automática puede ir en contra de las condiciones de Instagram, así que no escanees con demasiada frecuencia. Si Instagram te limita, el escáner se detiene solo durante 6–24 horas."],
       ["¿Tengo que introducir mi usuario y contraseña?", "No. Basta con tener la sesión de Instagram iniciada en el mismo Chrome. La extensión nunca ve tu contraseña."],
+      ["¿Qué datos lee la extensión?", "Solo lo que Instagram ya te muestra en tu propia cuenta: publicaciones, me gusta y listas de seguidores y seguidos. No elude los perfiles privados ni recopila contraseñas. Los datos se guardan en tu navegador; nosotros no los recibimos ni los vendemos."],
       ["¿Por qué faltan likes en algunas publicaciones?", "En publicaciones ajenas, Instagram en la web devuelve unos 100 nombres. El resto no se puede obtener ni en la web ni con la extensión. Esas publicaciones se marcan y sus conclusiones reciben el estado «probable»."],
       ["¿Se incluyen vídeos y Reels?", "Todavía no: se analizan fotos y carruseles de fotos. Los vídeos y Reels se omiten."],
       ["¿Funciona el escaneo automático con Chrome cerrado?", "No. El escaneo automático revisa la programación cada 30 minutos mientras Chrome está abierto y analiza un perfil por ejecución en una pestaña en segundo plano que se cierra sola."],

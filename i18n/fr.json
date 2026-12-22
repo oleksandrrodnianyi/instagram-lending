@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram rassemble les likes de vos publications et vous montre qui forme le noyau de votre audience, qui se refroidit, qui est parti et qui vient d'arriver. Chaque nouvelle analyse montre ce qui a changé.",
     "cta1": "Ajouter à Chrome",
     "cta2": "Comment ça marche",
-    "ticks": ["Les données restent dans votre navigateur", "Sans inscription ni mot de passe", "Export CSV, JSON et rapports"]
+    "ticks": ["Les données restent dans votre navigateur", "Sans inscription ni mot de passe", "Export JSON et rapports"]
   },
   "mock": {
     "aria": "L'écran Vue d'ensemble de l'extension",
@@ -49,7 +49,7 @@
       ["Fiche personne", "historique des likes, score, tags et note"],
       ["Départs", "qui a arrêté de liker et à partir de quel post"],
       ["Publications", "meilleur jour, heure et format"],
-      ["Rapports", "rapport HTML, PDF et CSV"]
+      ["Rapports", "rapport HTML et PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Analyse automatique et reprise", "Les profils se mettent à jour seuls. Si Instagram interrompt une analyse à cause d'une limite, le reste est chargé après 2, 4, 8 et 16 heures."],
       ["Notifications", "« 3 publications d'affilée sans like », « est revenu », « N nouveaux actifs » dans le fil et en notifications système de Chrome."],
       ["Comparaison de profils", "Synthèse d'un groupe de profils et recoupement de l'audience entre deux comptes."],
-      ["Rapports et export", "Rapport HTML sur 7 jours, 30 jours ou toute la période avec graphiques, impression en PDF, tableaux des personnes et des publications en CSV."]
+      ["Rapports et export", "Rapport HTML sur 7 jours, 30 jours ou toute la période avec graphiques, impression en PDF."]
     ]
   },
   "privacy": {
     "h2": "Vos données Instagram restent chez vous",
     "lead": "L'extension n'a pas de serveur. Tout ce qu'elle collecte est stocké dans l'IndexedDB de votre navigateur, et vous pouvez l'exporter ou le supprimer en un clic à tout moment. Tous les détails dans la <a href=\"{privacyUrl}\">politique de confidentialité</a>.",
     "items": [
-      ["Pas de cloud", "Ni compte, ni outil d'analyse, ni partage des données collectées avec des tiers. Pour Pro, seule la clé de licence est vérifiée auprès de Polar."],
+      ["Pas de cloud", "Ni compte, ni outil d'analyse, ni partage des données collectées avec des tiers. Les paiements Pro sont gérés par Paddle."],
       ["Pas de mot de passe", "Elle utilise la session Instagram déjà ouverte dans ce Chrome."],
       ["Export complet", "Sauvegarde de tous les profils et réglages dans un seul fichier JSON."],
       ["Rythme raisonnable", "Pauses de 1,5 à 3,5 s entre les requêtes ; si Instagram vous limite, l'outil se met en pause seul pendant 6 à 24 heures."]
@@ -118,7 +118,7 @@
       "tag": "Promo du Nouvel An −67 %",
       "once": "paiement unique",
       "lim": "Accès complet à vie",
-      "items": ["Profils, publications et analyses illimités", "Tous les likes et abonnés renvoyés par Instagram", "Analyse automatique, reprise et notifications", "Score, départs et analyse des publications", "Comparaison de profils et groupes", "Rapports, CSV et JSON, notes et tags", "Toutes les futures mises à jour"],
+      "items": ["Profils, publications et analyses illimités", "Tous les likes et abonnés renvoyés par Instagram", "Analyse automatique, reprise et notifications", "Score, départs et analyse des publications", "Comparaison de profils et groupes", "Rapports, JSON, notes et tags", "Toutes les futures mises à jour"],
       "btn": "Passer à Pro pour $9.99"
     },
     "note": "<b>Le paiement de Pro via Paddle arrive dans la prochaine mise à jour.</b> Après le paiement, vous recevrez une clé de licence à saisir dans l'extension. Tout ce que vous avez collecté en Free est conservé ; les limites disparaissent simplement."
@@ -138,6 +138,7 @@
     "items": [
       ["Est-ce sans risque pour mon compte ?", "L'extension envoie les mêmes requêtes que le site lorsque vous ouvrez un profil et la fenêtre « J'aime », avec des pauses entre elles. Toute collecte automatique peut néanmoins aller à l'encontre des conditions d'Instagram : n'analysez donc pas trop souvent. Si Instagram vous limite, l'outil s'arrête seul pendant 6 à 24 heures."],
       ["Dois-je saisir mon identifiant et mon mot de passe ?", "Non. Il suffit d'être connecté à Instagram dans le même Chrome. L'extension ne voit jamais votre mot de passe."],
+      ["Quelles données l'extension lit-elle ?", "Uniquement ce qu'Instagram affiche déjà dans votre propre compte : publications, j'aime, listes d'abonnés et d'abonnements. Elle ne contourne pas les profils privés et ne collecte pas de mots de passe. Les données restent dans votre navigateur ; nous ne les recevons pas et ne les vendons pas."],
       ["Pourquoi manque-t-il des likes sur certaines publications ?", "Pour les publications des autres, Instagram sur le web renvoie environ 100 noms. Le reste est inaccessible, que ce soit sur le site ou via l'extension. Ces publications sont signalées, et les constats qui en découlent ont le statut « probable »."],
       ["Les vidéos et les Reels sont-ils pris en compte ?", "Pas encore : les photos et carrousels de photos sont analysés. Les vidéos et les Reels sont ignorés."],
       ["L'analyse automatique fonctionne-t-elle quand Chrome est fermé ?", "Non. Elle vérifie le planning toutes les 30 minutes tant que Chrome est ouvert et analyse un profil par passage dans un onglet en arrière-plan qui se ferme tout seul."],

@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram thu thập lượt thích trên các bài đăng của bạn và cho thấy ai là khán giả cốt lõi, ai đang nguội dần, ai đã rời đi và ai vừa mới đến. Mỗi lần quét mới đều cho thấy điều gì đã thay đổi.",
     "cta1": "Thêm vào Chrome",
     "cta2": "Cách hoạt động",
-    "ticks": ["Dữ liệu chỉ nằm trong trình duyệt của bạn", "Không cần đăng ký hay mật khẩu", "Xuất ra CSV, JSON và báo cáo"]
+    "ticks": ["Dữ liệu chỉ nằm trong trình duyệt của bạn", "Không cần đăng ký hay mật khẩu", "Xuất ra JSON và báo cáo"]
   },
   "mock": {
     "aria": "Màn hình Tổng quan trong tiện ích",
@@ -49,7 +49,7 @@
       ["Thẻ người dùng", "lịch sử thích, điểm, thẻ và ghi chú"],
       ["Rời bỏ", "ai đã ngừng thích và từ bài nào"],
       ["Bài đăng", "ngày, giờ và định dạng tốt nhất"],
-      ["Báo cáo", "báo cáo HTML, PDF và CSV"]
+      ["Báo cáo", "báo cáo HTML và PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Quét tự động và tiếp tục", "Hồ sơ tự cập nhật. Nếu Instagram ngắt lượt quét vì giới hạn, phần còn lại sẽ được tải sau 2, 4, 8 và 16 giờ."],
       ["Thông báo", "“Bỏ qua 3 bài liên tiếp”, “đã quay lại”, “N người tích cực mới” trong bảng tin và dưới dạng thông báo hệ thống của Chrome."],
       ["So sánh hồ sơ", "Tóm tắt cho một nhóm hồ sơ và phần khán giả trùng nhau giữa hai tài khoản."],
-      ["Báo cáo và xuất dữ liệu", "Báo cáo HTML cho 7 ngày, 30 ngày hoặc toàn bộ thời gian kèm biểu đồ, in ra PDF, bảng người và bài đăng ở dạng CSV."]
+      ["Báo cáo và xuất dữ liệu", "Báo cáo HTML cho 7 ngày, 30 ngày hoặc toàn bộ thời gian kèm biểu đồ, in ra PDF."]
     ]
   },
   "privacy": {
     "h2": "Dữ liệu Instagram của bạn ở lại với bạn",
     "lead": "Tiện ích không có máy chủ riêng. Mọi thứ nó thu thập được lưu trong IndexedDB của trình duyệt, và bạn có thể xuất hoặc xóa chỉ bằng một cú nhấp bất cứ lúc nào. Chi tiết trong <a href=\"{privacyUrl}\">chính sách quyền riêng tư</a>.",
     "items": [
-      ["Không đám mây", "Không tài khoản, không phân tích, không chia sẻ dữ liệu thu thập với bên thứ ba. Với Pro, chỉ khóa giấy phép được kiểm tra trên Polar."],
+      ["Không đám mây", "Không tài khoản, không phân tích, không chia sẻ dữ liệu thu thập với bên thứ ba. Thanh toán Pro do Paddle xử lý."],
       ["Không mật khẩu", "Dùng phiên Instagram đã mở sẵn trong Chrome này."],
       ["Xuất đầy đủ", "Sao lưu toàn bộ hồ sơ và cài đặt vào một tệp JSON duy nhất."],
       ["Nhịp độ cẩn thận", "Nghỉ 1,5–3,5 giây giữa các yêu cầu; nếu Instagram giới hạn, công cụ tự tạm dừng 6–24 giờ."]
@@ -118,7 +118,7 @@
       "tag": "Ưu đãi năm mới −67%",
       "once": "thanh toán một lần",
       "lim": "Toàn quyền truy cập vĩnh viễn",
-      "items": ["Không giới hạn hồ sơ, bài đăng và lượt quét", "Mọi lượt thích và người theo dõi mà Instagram trả về", "Quét tự động, tiếp tục và thông báo", "Chấm điểm, rời bỏ và phân tích bài đăng", "So sánh hồ sơ và nhóm", "Báo cáo, CSV và JSON, ghi chú và thẻ", "Mọi bản cập nhật trong tương lai"],
+      "items": ["Không giới hạn hồ sơ, bài đăng và lượt quét", "Mọi lượt thích và người theo dõi mà Instagram trả về", "Quét tự động, tiếp tục và thông báo", "Chấm điểm, rời bỏ và phân tích bài đăng", "So sánh hồ sơ và nhóm", "Báo cáo, JSON, ghi chú và thẻ", "Mọi bản cập nhật trong tương lai"],
       "btn": "Mua Pro với giá $9.99"
     },
     "note": "<b>Thanh toán Pro qua Paddle sẽ có trong bản cập nhật tới.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
@@ -138,6 +138,7 @@
     "items": [
       ["Có an toàn cho tài khoản của tôi không?", "Tiện ích gửi đúng những yêu cầu mà trang web gửi khi bạn mở một hồ sơ và cửa sổ “Lượt thích”, có nghỉ giữa các yêu cầu. Tuy vậy, mọi hình thức thu thập tự động đều có thể vi phạm điều khoản của Instagram, vì thế đừng quét quá thường xuyên. Nếu Instagram giới hạn, công cụ tự dừng 6–24 giờ."],
       ["Tôi có cần nhập tên đăng nhập và mật khẩu không?", "Không. Bạn chỉ cần đăng nhập Instagram trong cùng trình duyệt Chrome. Tiện ích không bao giờ thấy mật khẩu của bạn."],
+      ["Tiện ích đọc những dữ liệu nào?", "Chỉ những gì Instagram vốn đã hiển thị trong tài khoản của bạn: bài viết, lượt thích, danh sách người theo dõi và đang theo dõi. Tiện ích không vượt qua hồ sơ riêng tư và không thu thập mật khẩu. Dữ liệu được lưu trong trình duyệt của bạn; chúng tôi không nhận và không bán dữ liệu đó."],
       ["Vì sao một số bài không hiện đủ người thích?", "Với bài của người khác, Instagram trên web chỉ trả về khoảng 100 tên. Phần còn lại không thể lấy được, cả trên trang web lẫn qua tiện ích. Những bài như vậy được đánh dấu, và kết luận dựa trên chúng mang trạng thái “có thể”."],
       ["Video và Reels có được tính không?", "Chưa: chỉ quét ảnh và băng chuyền ảnh. Video và Reels được bỏ qua."],
       ["Quét tự động có chạy khi đóng Chrome không?", "Không. Quét tự động kiểm tra lịch mỗi 30 phút khi Chrome đang mở và mỗi lần quét một hồ sơ trong một tab nền tự đóng lại."],

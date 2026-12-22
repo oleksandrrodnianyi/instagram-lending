@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram sbírá lajky u vašich příspěvků a ukáže, kdo tvoří jádro vašeho publika, kdo chladne, kdo odešel a kdo právě přišel. Každé další skenování ukáže, co se změnilo.",
     "cta1": "Přidat do Chromu",
     "cta2": "Jak to funguje",
-    "ticks": ["Data jen ve vašem prohlížeči", "Bez registrace a hesel", "Export do CSV, JSON a reportu"]
+    "ticks": ["Data jen ve vašem prohlížeči", "Bez registrace a hesel", "Export do JSON a reportu"]
   },
   "mock": {
     "aria": "Obrazovka Přehled v rozšíření",
@@ -49,7 +49,7 @@
       ["Karta člověka", "historie lajků, skóre, štítky a poznámka"],
       ["Odchody", "kdo přestal lajkovat a od kterého příspěvku"],
       ["Příspěvky", "nejlepší den, čas a formát"],
-      ["Reporty", "HTML report, PDF a CSV"]
+      ["Reporty", "HTML report a PDF"]
     ]
   },
   "segments": {
@@ -84,14 +84,14 @@
       ["Automatický sken a navázání", "Profil se aktualizuje sám. Pokud Instagram sken přeruší limitem, zbytek se dočte po 2, 4, 8 a 16 hodinách."],
       ["Oznámení", "„3 příspěvky v řadě bez lajku“, „vrátil se“, „N nových aktivních“ v přehledu i jako systémová oznámení Chromu."],
       ["Porovnání profilů", "Souhrn pro skupinu profilů a překryv publika dvou účtů."],
-      ["Reporty a export", "HTML report za 7 dní, 30 dní nebo celou dobu s grafy, tisk do PDF, tabulky lidí a příspěvků v CSV."]
+      ["Reporty a export", "HTML report za 7 dní, 30 dní nebo celou dobu s grafy, tisk do PDF."]
     ]
   },
   "privacy": {
     "h2": "Vaše data z Instagramu zůstávají u vás",
     "lead": "Rozšíření nemá vlastní server. Vše, co sesbírá, se ukládá do IndexedDB vašeho prohlížeče a kdykoli to můžete jedním kliknutím exportovat nebo smazat. Podrobnosti v <a href=\"{privacyUrl}\">zásadách ochrany osobních údajů</a>.",
     "items": [
-      ["Bez cloudu", "Žádné účty, žádná analytika, žádné předávání sesbíraných dat třetím stranám. U Pro se ověřuje jen licenční klíč v Polaru."],
+      ["Bez cloudu", "Žádné účty, žádná analytika, žádné předávání sesbíraných dat třetím stranám. Platby za Pro zpracovává Paddle."],
       ["Bez hesla", "Používá relaci Instagramu, která je v tomto Chromu už otevřená."],
       ["Úplný export", "Záloha všech profilů a nastavení v jediném souboru JSON."],
       ["Šetrné tempo", "Pauzy 1,5–3,5 s mezi požadavky; při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."]
@@ -118,7 +118,7 @@
       "tag": "Novoroční sleva −67 %",
       "once": "jednorázová platba",
       "lim": "Plný přístup navždy",
-      "items": ["Neomezeně profilů, příspěvků a skenů", "Všechny lajky a sledující, které Instagram vrátí", "Automatický sken, navázání a oznámení", "Skóre, odchody a analýza příspěvků", "Porovnání profilů a skupiny", "Reporty, CSV a JSON, poznámky a štítky", "Všechny budoucí aktualizace"],
+      "items": ["Neomezeně profilů, příspěvků a skenů", "Všechny lajky a sledující, které Instagram vrátí", "Automatický sken, navázání a oznámení", "Skóre, odchody a analýza příspěvků", "Porovnání profilů a skupiny", "Reporty, JSON, poznámky a štítky", "Všechny budoucí aktualizace"],
       "btn": "Získat Pro za $9.99"
     },
     "note": "<b>Platba za Pro přes Paddle přijde v příští aktualizaci.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
@@ -138,6 +138,7 @@
     "items": [
       ["Je to bezpečné pro můj účet?", "Rozšíření posílá stejné požadavky jako web, když otevřete profil a okno „To se mi líbí“, a mezi nimi dělá pauzy. Přesto může jakýkoli automatický sběr odporovat podmínkám Instagramu, takže neskenujte příliš často. Při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."],
       ["Musím zadávat jméno a heslo?", "Ne. Stačí být přihlášený k Instagramu ve stejném Chromu. Rozšíření vaše heslo nikdy nevidí."],
+      ["Jaká data rozšíření čte?", "Jen to, co vám Instagram už ukazuje ve vašem vlastním účtu: příspěvky, lajky a seznamy sledujících a sledovaných. Neobchází soukromé profily a nesbírá hesla. Data jsou uložena ve vašem prohlížeči; my je nedostáváme ani neprodáváme."],
       ["Proč u některých příspěvků chybí lajky?", "U cizích příspěvků Instagram na webu vrátí zhruba 100 jmen. Zbytek nelze získat na webu ani přes rozšíření. Takové příspěvky jsou označené a závěry z nich mají stav „pravděpodobné“."],
       ["Započítávají se videa a Reels?", "Zatím ne: skenují se fotky a fotokarusely. Videa a Reels se přeskakují."],
       ["Funguje automatický sken, když je Chrome zavřený?", "Ne. Automatický sken kontroluje plán každých 30 minut, dokud je Chrome otevřený, a při každém běhu naskenuje jeden profil v kartě na pozadí, která se sama zavře."],
