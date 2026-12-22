@@ -102,7 +102,7 @@
     "h2": "Your Instagram data stays with you",
     "lead": "The extension has no server of its own. Everything it collects is stored in your browser's IndexedDB, and you can export or delete it with one click at any time. Details are in the <a href=\"{privacyUrl}\">privacy policy</a>.",
     "items": [
-      ["No cloud", "No accounts, no analytics, no sharing of collected data with third parties. For Pro, only the license key is checked with Polar."],
+      ["No cloud", "No accounts, no analytics, no sharing of collected data with third parties. Pro payments are handled by Paddle."],
       ["No password", "It uses the Instagram session that's already open in this Chrome."],
       ["Full export", "Back up all profiles and settings into a single JSON file."],
       ["Gentle pace", "1.5–3.5 s pauses between requests; if Instagram rate-limits you, the scanner pauses itself for 6–24 hours."]

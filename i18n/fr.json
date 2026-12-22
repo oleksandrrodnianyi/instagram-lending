@@ -91,7 +91,7 @@
     "h2": "Vos données Instagram restent chez vous",
     "lead": "L'extension n'a pas de serveur. Tout ce qu'elle collecte est stocké dans l'IndexedDB de votre navigateur, et vous pouvez l'exporter ou le supprimer en un clic à tout moment. Tous les détails dans la <a href=\"{privacyUrl}\">politique de confidentialité</a>.",
     "items": [
-      ["Pas de cloud", "Ni compte, ni outil d'analyse, ni partage des données collectées avec des tiers. Pour Pro, seule la clé de licence est vérifiée auprès de Polar."],
+      ["Pas de cloud", "Ni compte, ni outil d'analyse, ni partage des données collectées avec des tiers. Les paiements Pro sont gérés par Paddle."],
       ["Pas de mot de passe", "Elle utilise la session Instagram déjà ouverte dans ce Chrome."],
       ["Export complet", "Sauvegarde de tous les profils et réglages dans un seul fichier JSON."],
       ["Rythme raisonnable", "Pauses de 1,5 à 3,5 s entre les requêtes ; si Instagram vous limite, l'outil se met en pause seul pendant 6 à 24 heures."]

@@ -91,7 +91,7 @@
     "h2": "Data Instagram-mu tetap milikmu",
     "lead": "Ekstensi ini tidak punya server sendiri. Semua yang dikumpulkannya disimpan di IndexedDB browser-mu, dan kamu bisa mengekspor atau menghapusnya dengan satu klik kapan saja. Detailnya ada di <a href=\"{privacyUrl}\">kebijakan privasi</a>.",
     "items": [
-      ["Tanpa cloud", "Tanpa akun, tanpa analitik, tanpa berbagi data yang dikumpulkan ke pihak ketiga. Untuk Pro, hanya kunci lisensi yang diperiksa di Polar."],
+      ["Tanpa cloud", "Tanpa akun, tanpa analitik, tanpa berbagi data yang dikumpulkan ke pihak ketiga. Pembayaran Pro diproses oleh Paddle."],
       ["Tanpa kata sandi", "Menggunakan sesi Instagram yang sudah terbuka di Chrome ini."],
       ["Ekspor lengkap", "Cadangan semua profil dan pengaturan dalam satu file JSON."],
       ["Tempo hati-hati", "Jeda 1,5–3,5 detik di antara permintaan; jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."]

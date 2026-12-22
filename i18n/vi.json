@@ -91,7 +91,7 @@
     "h2": "Dữ liệu Instagram của bạn ở lại với bạn",
     "lead": "Tiện ích không có máy chủ riêng. Mọi thứ nó thu thập được lưu trong IndexedDB của trình duyệt, và bạn có thể xuất hoặc xóa chỉ bằng một cú nhấp bất cứ lúc nào. Chi tiết trong <a href=\"{privacyUrl}\">chính sách quyền riêng tư</a>.",
     "items": [
-      ["Không đám mây", "Không tài khoản, không phân tích, không chia sẻ dữ liệu thu thập với bên thứ ba. Với Pro, chỉ khóa giấy phép được kiểm tra trên Polar."],
+      ["Không đám mây", "Không tài khoản, không phân tích, không chia sẻ dữ liệu thu thập với bên thứ ba. Thanh toán Pro do Paddle xử lý."],
       ["Không mật khẩu", "Dùng phiên Instagram đã mở sẵn trong Chrome này."],
       ["Xuất đầy đủ", "Sao lưu toàn bộ hồ sơ và cài đặt vào một tệp JSON duy nhất."],
       ["Nhịp độ cẩn thận", "Nghỉ 1,5–3,5 giây giữa các yêu cầu; nếu Instagram giới hạn, công cụ tự tạm dừng 6–24 giờ."]

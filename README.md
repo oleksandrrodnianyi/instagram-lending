@@ -27,6 +27,6 @@ Layout and styles: `src/page.mjs` and `src/style.css`. Do not edit the generated
 
 Before release, fill in:
 - in `privacy.html` — the effective date, the data contact email and the developer name;
-- the Polar checkout link on the “Get Pro” buttons and the Chrome Web Store link on the “Install” buttons (in `src/page.mjs`).
+- the Paddle checkout link on the “Get Pro” buttons and the Chrome Web Store link on the “Install” buttons (in `src/page.mjs`).
 
 Likes Scanner for Instagram is an independent tool, not affiliated with Instagram or Meta Platforms, Inc.

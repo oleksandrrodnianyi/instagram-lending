@@ -91,7 +91,7 @@
     "h2": "Instagram verilerin sende kalır",
     "lead": "Uzantının kendi sunucusu yok. Topladığı her şey tarayıcının IndexedDB'sinde saklanır ve istediğin zaman tek tıkla dışa aktarabilir veya silebilirsin. Ayrıntılar <a href=\"{privacyUrl}\">gizlilik politikasında</a>.",
     "items": [
-      ["Bulut yok", "Hesap yok, analiz yok, toplanan veriler üçüncü taraflarla paylaşılmaz. Pro için yalnızca lisans anahtarı Polar'da doğrulanır."],
+      ["Bulut yok", "Hesap yok, analiz yok, toplanan veriler üçüncü taraflarla paylaşılmaz. Pro ödemeleri Paddle üzerinden alınır."],
       ["Şifre yok", "Bu Chrome'da zaten açık olan Instagram oturumunu kullanır."],
       ["Tam dışa aktarma", "Tüm profillerin ve ayarların tek bir JSON dosyasında yedeği."],
       ["Özenli tempo", "İstekler arasında 1,5–3,5 sn mola; Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat ara verir."]

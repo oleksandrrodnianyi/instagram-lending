@@ -91,7 +91,7 @@
     "h2": "Je Instagram-gegevens blijven bij jou",
     "lead": "De extensie heeft geen eigen server. Alles wat ze verzamelt staat in de IndexedDB van je browser, en je kunt het op elk moment met één klik exporteren of verwijderen. Details in het <a href=\"{privacyUrl}\">privacybeleid</a>.",
     "items": [
-      ["Geen cloud", "Geen accounts, geen analytics en geen delen van verzamelde gegevens met derden. Bij Pro wordt alleen de licentiesleutel bij Polar gecontroleerd."],
+      ["Geen cloud", "Geen accounts, geen analytics en geen delen van verzamelde gegevens met derden. Betalingen voor Pro lopen via Paddle."],
       ["Geen wachtwoord", "Gebruikt de Instagram-sessie die al open is in deze Chrome."],
       ["Volledige export", "Back-up van alle profielen en instellingen in één JSON-bestand."],
       ["Rustig tempo", "Pauzes van 1,5–3,5 s tussen verzoeken; bij een limiet van Instagram pauzeert de scanner zelf 6–24 uur."]

@@ -103,7 +103,7 @@ ${css}
       <a href="#insights">${t.nav.features}</a>
       <a href="#screens">${t.nav.screens}</a>
       <a href="#privacy">${t.nav.privacy}</a>
-      <a href="#plans">${t.nav.plans}</a>
+      <a href="#pricing">${t.nav.plans}</a>
       <a href="#faq">${t.nav.faq}</a>
       <details class="lang">
         <summary aria-label="${attr(t.ui.language)}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>${current.code.split('-')[0].toUpperCase()}</summary>
@@ -210,7 +210,7 @@ ${css}
   </div>
 </section>
 
-<section class="band alt" id="plans">
+<section class="band alt" id="pricing">
   <div class="in">
     <div class="sh">
       <h2>${t.plans.h2}</h2>

@@ -91,7 +91,7 @@
     "h2": "Vaše data z Instagramu zůstávají u vás",
     "lead": "Rozšíření nemá vlastní server. Vše, co sesbírá, se ukládá do IndexedDB vašeho prohlížeče a kdykoli to můžete jedním kliknutím exportovat nebo smazat. Podrobnosti v <a href=\"{privacyUrl}\">zásadách ochrany osobních údajů</a>.",
     "items": [
-      ["Bez cloudu", "Žádné účty, žádná analytika, žádné předávání sesbíraných dat třetím stranám. U Pro se ověřuje jen licenční klíč v Polaru."],
+      ["Bez cloudu", "Žádné účty, žádná analytika, žádné předávání sesbíraných dat třetím stranám. Platby za Pro zpracovává Paddle."],
       ["Bez hesla", "Používá relaci Instagramu, která je v tomto Chromu už otevřená."],
       ["Úplný export", "Záloha všech profilů a nastavení v jediném souboru JSON."],
       ["Šetrné tempo", "Pauzy 1,5–3,5 s mezi požadavky; při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."]

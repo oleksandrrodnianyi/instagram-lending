@@ -91,7 +91,7 @@
     "h2": "Din Instagram-data stannar hos dig",
     "lead": "Tillägget har ingen egen server. Allt det samlar in lagras i webbläsarens IndexedDB, och du kan när som helst exportera eller radera det med ett klick. Detaljer finns i <a href=\"{privacyUrl}\">integritetspolicyn</a>.",
     "items": [
-      ["Inget moln", "Inga konton, ingen analys och ingen delning av insamlad data med tredje part. För Pro kontrolleras bara licensnyckeln hos Polar."],
+      ["Inget moln", "Inga konton, ingen analys och ingen delning av insamlad data med tredje part. Betalningar för Pro hanteras av Paddle."],
       ["Inget lösenord", "Använder Instagram-sessionen som redan är öppen i den här Chrome."],
       ["Full export", "Säkerhetskopia av alla profiler och inställningar i en enda JSON-fil."],
       ["Varsamt tempo", "Pauser på 1,5–3,5 s mellan förfrågningar; om Instagram begränsar dig pausar skannern själv i 6–24 timmar."]

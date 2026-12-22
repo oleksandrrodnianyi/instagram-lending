@@ -91,7 +91,7 @@
     "h2": "Datele tale de Instagram rămân la tine",
     "lead": "Extensia nu are server propriu. Tot ce colectează e stocat în IndexedDB-ul browserului tău și poți exporta sau șterge totul oricând, cu un clic. Detalii în <a href=\"{privacyUrl}\">politica de confidențialitate</a>.",
     "items": [
-      ["Fără cloud", "Fără conturi, fără analytics, fără transmiterea datelor colectate către terți. Pentru Pro se verifică doar cheia de licență la Polar."],
+      ["Fără cloud", "Fără conturi, fără analytics, fără transmiterea datelor colectate către terți. Plățile pentru Pro sunt procesate de Paddle."],
       ["Fără parolă", "Folosește sesiunea de Instagram deja deschisă în acest Chrome."],
       ["Export complet", "Copie de siguranță a tuturor profilurilor și setărilor într-un singur fișier JSON."],
       ["Ritm prudent", "Pauze de 1,5–3,5 s între cereri; dacă Instagram aplică o limită, scanerul face singur o pauză de 6–24 de ore."]

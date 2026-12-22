@@ -91,7 +91,7 @@
     "h2": "I tuoi dati di Instagram restano con te",
     "lead": "L'estensione non ha un proprio server. Tutto ciò che raccoglie resta nell'IndexedDB del tuo browser e puoi esportarlo o eliminarlo con un clic in qualsiasi momento. Dettagli nell'<a href=\"{privacyUrl}\">informativa sulla privacy</a>.",
     "items": [
-      ["Niente cloud", "Nessun account, nessuna analisi, nessuna condivisione dei dati raccolti con terzi. Per Pro viene verificata solo la chiave di licenza su Polar."],
+      ["Niente cloud", "Nessun account, nessuna analisi, nessuna condivisione dei dati raccolti con terzi. I pagamenti di Pro sono gestiti da Paddle."],
       ["Niente password", "Usa la sessione di Instagram già aperta in questo Chrome."],
       ["Esportazione completa", "Backup di tutti i profili e delle impostazioni in un unico file JSON."],
       ["Ritmo prudente", "Pause di 1,5–3,5 s tra le richieste; se Instagram applica un limite, lo scanner si ferma da solo per 6–24 ore."]

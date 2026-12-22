@@ -91,7 +91,7 @@
     "h2": "Deine Instagram-Daten bleiben bei dir",
     "lead": "Die Erweiterung hat keinen eigenen Server. Alles, was sie sammelt, liegt in der IndexedDB deines Browsers, und du kannst es jederzeit mit einem Klick exportieren oder löschen. Details in der <a href=\"{privacyUrl}\">Datenschutzerklärung</a>.",
     "items": [
-      ["Keine Cloud", "Keine Konten, kein Tracking, keine Weitergabe der gesammelten Daten an Dritte. Bei Pro wird nur der Lizenzschlüssel bei Polar geprüft."],
+      ["Keine Cloud", "Keine Konten, kein Tracking, keine Weitergabe der gesammelten Daten an Dritte. Zahlungen für Pro wickelt Paddle ab."],
       ["Kein Passwort", "Es wird die Instagram-Sitzung genutzt, die in diesem Chrome bereits offen ist."],
       ["Vollständiger Export", "Sicherung aller Profile und Einstellungen in einer einzigen JSON-Datei."],
       ["Schonendes Tempo", "1,5–3,5 s Pause zwischen Anfragen; bei einem Limit durch Instagram pausiert der Scanner selbstständig 6–24 Stunden."]

@@ -91,7 +91,7 @@
     "h2": "Twoje dane z Instagrama zostają u Ciebie",
     "lead": "Rozszerzenie nie ma własnego serwera. Wszystko, co zbiera, jest przechowywane w IndexedDB Twojej przeglądarki i w każdej chwili możesz to wyeksportować lub usunąć jednym kliknięciem. Szczegóły w <a href=\"{privacyUrl}\">polityce prywatności</a>.",
     "items": [
-      ["Bez chmury", "Bez kont, bez analityki i bez przekazywania zebranych danych osobom trzecim. W wersji Pro sprawdzany jest tylko klucz licencji w Polar."],
+      ["Bez chmury", "Bez kont, bez analityki i bez przekazywania zebranych danych osobom trzecim. Płatności za Pro obsługuje Paddle."],
       ["Bez hasła", "Wykorzystywana jest sesja Instagrama już otwarta w tym Chrome."],
       ["Pełny eksport", "Kopia zapasowa wszystkich profili i ustawień w jednym pliku JSON."],
       ["Ostrożne tempo", "Przerwy 1,5–3,5 s między zapytaniami; przy ograniczeniu ze strony Instagrama skaner sam robi przerwę na 6–24 godziny."]
