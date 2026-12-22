@@ -121,15 +121,15 @@
       "items": ["Profils, publications et analyses illimités", "Tous les likes et abonnés renvoyés par Instagram", "Analyse automatique, reprise et notifications", "Score, départs et analyse des publications", "Comparaison de profils et groupes", "Rapports, CSV et JSON, notes et tags", "Toutes les futures mises à jour"],
       "btn": "Passer à Pro pour $9.99"
     },
-    "note": "<b>Le paiement via Polar ouvrira en même temps que la sortie sur le Chrome Web Store.</b> Après le paiement, vous recevrez une clé de licence à saisir dans l'extension. Tout ce que vous avez collecté en Free est conservé ; les limites disparaissent simplement."
+    "note": "<b>Le paiement de Pro via Polar arrive dans la prochaine mise à jour.</b> Après le paiement, vous recevrez une clé de licence à saisir dans l'extension. Tout ce que vous avez collecté en Free est conservé ; les limites disparaissent simplement."
   },
   "install": {
     "h2": "Installation en une minute",
-    "lead": "Pour l'instant, l'extension est distribuée sous forme d'archive et s'installe en mode développeur. Lors d'une mise à jour, choisissez le même dossier qu'avant et cliquez sur ⟳ pour conserver tous les profils enregistrés.",
+    "lead": "Likes Scanner est sur le Chrome Web Store. Installation en un clic : les mises à jour arrivent automatiquement et vos profils enregistrés sont conservés.",
     "steps": [
-      ["Décompressez l'archive ZIP", "Dans un dossier permanent que vous ne supprimerez pas."],
-      ["Ouvrez la page des extensions", "Tapez <code>chrome://extensions</code> et activez le « Mode développeur » en haut à droite."],
-      ["Chargez l'extension non empaquetée", "Sélectionnez le dossier qui contient <code>manifest.json</code>."],
+      ["Ouvrez la page du Chrome Web Store", "Chaque bouton « Ajouter à Chrome » de ce site y mène."],
+      ["Cliquez sur « Ajouter à Chrome »", "Confirmez l'installation. Épinglez l'icône via le bouton puzzle de la barre d'outils."],
+      ["Connectez-vous à Instagram", "Dans le même Chrome, comme d'habitude. L'extension ne demande jamais votre mot de passe."],
       ["Cliquez sur l'icône de l'extension", "La page de l'outil s'ouvre. Collez le lien d'un profil et cliquez sur « Analyser »."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Pourquoi manque-t-il des likes sur certaines publications ?", "Pour les publications des autres, Instagram sur le web renvoie environ 100 noms. Le reste est inaccessible, que ce soit sur le site ou via l'extension. Ces publications sont signalées, et les constats qui en découlent ont le statut « probable »."],
       ["Les vidéos et les Reels sont-ils pris en compte ?", "Pas encore : les photos et carrousels de photos sont analysés. Les vidéos et les Reels sont ignorés."],
       ["L'analyse automatique fonctionne-t-elle quand Chrome est fermé ?", "Non. Elle vérifie le planning toutes les 30 minutes tant que Chrome est ouvert et analyse un profil par passage dans un onglet en arrière-plan qui se ferme tout seul."],
-      ["Vais-je perdre mes données lors d'une mise à jour ?", "Installez la nouvelle version dans le même dossier et cliquez sur ⟳ sur la page des extensions. Avant la mise à jour, vous pouvez télécharger une sauvegarde complète en JSON dans « Paramètres » → « Stockage »."]
+      ["Vais-je perdre mes données lors d'une mise à jour ?", "Non. Le Chrome Web Store met l'extension à jour automatiquement et vos données sont conservées. Si vous utilisiez la version en archive, téléchargez-y une sauvegarde JSON dans « Settings » → « Storage » et importez-la dans la version du store."]
     ]
   },
   "cta": {

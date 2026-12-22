@@ -121,15 +121,15 @@
       "items": ["Profil, hantaran dan imbasan tanpa had", "Semua suka dan pengikut yang dipulangkan Instagram", "Imbasan automatik, sambung semula dan pemberitahuan", "Skor, keciciran dan analitik hantaran", "Bandingkan profil dan kumpulan", "Laporan, CSV dan JSON, nota dan tag", "Semua kemas kini akan datang"],
       "btn": "Dapatkan Pro dengan $9.99"
     },
-    "note": "<b>Pembayaran melalui Polar dibuka serentak dengan pelancaran di Chrome Web Store.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."
+    "note": "<b>Pembayaran Pro melalui Polar akan tiba dalam kemas kini seterusnya.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."
   },
   "install": {
     "h2": "Siap dipasang dalam seminit",
-    "lead": "Buat masa ini sambungan diedarkan sebagai arkib dan dipasang dalam mod pembangun. Semasa mengemas kini, pilih folder yang sama seperti sebelum ini dan tekan ⟳ supaya semua profil yang disimpan kekal.",
+    "lead": "Likes Scanner kini ada di Chrome Web Store. Pasang dengan satu klik: kemas kini tiba secara automatik dan profil yang disimpan kekal.",
     "steps": [
-      ["Nyahzip arkib ZIP", "Ke dalam mana-mana folder kekal yang tidak akan anda padam."],
-      ["Buka halaman sambungan", "Taip <code>chrome://extensions</code> dan hidupkan “Mod pembangun” di bahagian atas kanan."],
-      ["Muatkan sambungan yang dinyahpek", "Pilih folder yang mengandungi <code>manifest.json</code>."],
+      ["Buka halaman Chrome Web Store", "Setiap butang “Tambah ke Chrome” di laman ini membawa ke sana."],
+      ["Klik “Tambah ke Chrome”", "Sahkan pemasangan. Sematkan ikon melalui butang teka-teki di bar alat."],
+      ["Log masuk ke Instagram", "Dalam Chrome yang sama, seperti biasa. Sambungan tidak pernah meminta kata laluan anda."],
       ["Klik ikon sambungan", "Halaman pengimbas akan dibuka. Tampal pautan profil dan tekan “Imbas”."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Mengapa sesetengah hantaran tidak menunjukkan semua yang menyukai?", "Bagi hantaran orang lain, Instagram di web hanya memulangkan kira-kira 100 nama. Selebihnya tidak boleh diperoleh, sama ada di laman web atau melalui sambungan. Hantaran sebegini ditanda, dan rumusan daripadanya mendapat status “mungkin”."],
       ["Adakah video dan Reels dikira?", "Belum lagi: foto dan karusel foto diimbas. Video dan Reels dilangkau."],
       ["Adakah imbasan automatik berfungsi apabila Chrome ditutup?", "Tidak. Imbasan automatik menyemak jadual setiap 30 minit selagi Chrome dibuka dan mengimbas satu profil setiap kali dalam tab latar yang tertutup sendiri."],
-      ["Adakah data saya hilang semasa kemas kini?", "Pasang versi baharu dalam folder yang sama dan tekan ⟳ pada halaman sambungan. Sebelum mengemas kini, anda boleh memuat turun sandaran JSON penuh di “Tetapan” → “Storan”."]
+      ["Adakah data saya hilang semasa kemas kini?", "Tidak. Chrome Web Store mengemas kini sambungan secara automatik dan data anda kekal. Jika sebelum ini anda menggunakan versi arkib, muat turun sandaran JSON di sana melalui “Settings” → “Storage” dan importnya ke versi kedai."]
     ]
   },
   "cta": {

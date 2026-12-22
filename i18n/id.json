@@ -121,15 +121,15 @@
       "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, CSV dan JSON, catatan dan tag", "Semua pembaruan mendatang"],
       "btn": "Dapatkan Pro seharga $9.99"
     },
-    "note": "<b>Pembayaran lewat Polar dibuka bersamaan dengan rilis di Chrome Web Store.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
+    "note": "<b>Pembayaran Pro melalui Polar hadir di pembaruan berikutnya.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."
   },
   "install": {
     "h2": "Terpasang dalam satu menit",
-    "lead": "Untuk sementara ekstensi dibagikan sebagai arsip dan dipasang dalam mode pengembang. Saat memperbarui, pilih folder yang sama seperti sebelumnya dan tekan ⟳ agar semua profil tersimpan tetap ada.",
+    "lead": "Likes Scanner tersedia di Chrome Web Store. Pasang dengan satu klik: pembaruan datang otomatis dan profil yang tersimpan tetap ada.",
     "steps": [
-      ["Ekstrak arsip ZIP", "Ke folder permanen yang tidak akan kamu hapus."],
-      ["Buka halaman ekstensi", "Ketik <code>chrome://extensions</code> dan aktifkan “Mode pengembang” di kanan atas."],
-      ["Muat ekstensi yang sudah diekstrak", "Pilih folder yang berisi <code>manifest.json</code>."],
+      ["Buka halaman Chrome Web Store", "Setiap tombol “Tambahkan ke Chrome” di situs ini mengarah ke sana."],
+      ["Klik “Tambahkan ke Chrome”", "Konfirmasi pemasangan. Sematkan ikon lewat tombol puzzle di bilah alat."],
+      ["Masuk ke Instagram", "Di Chrome yang sama, seperti biasa. Ekstensi tidak pernah meminta kata sandi Anda."],
       ["Klik ikon ekstensi", "Halaman pemindai akan terbuka. Tempel tautan profil dan tekan “Pindai”."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Kenapa di beberapa postingan tidak semua pemberi like muncul?", "Untuk postingan orang lain, Instagram versi web hanya mengembalikan sekitar 100 nama. Sisanya tidak bisa diambil, baik di situs maupun lewat ekstensi. Postingan seperti itu ditandai, dan kesimpulan darinya mendapat status “kemungkinan”."],
       ["Apakah video dan Reels ikut dihitung?", "Belum: yang dipindai adalah foto dan carousel foto. Video dan Reels dilewati."],
       ["Apakah pemindaian otomatis berjalan saat Chrome ditutup?", "Tidak. Pemindaian otomatis memeriksa jadwal setiap 30 menit selama Chrome terbuka dan memindai satu profil per putaran di tab latar belakang yang menutup sendiri."],
-      ["Apakah data hilang saat memperbarui?", "Pasang versi baru di folder yang sama dan tekan ⟳ di halaman ekstensi. Sebelum memperbarui, kamu bisa mengunduh cadangan JSON lengkap di “Pengaturan” → “Penyimpanan”."]
+      ["Apakah data hilang saat memperbarui?", "Tidak. Chrome Web Store memperbarui ekstensi secara otomatis dan data Anda tetap ada. Jika sebelumnya Anda memakai versi arsip, unduh cadangan JSON di sana lewat “Settings” → “Storage” lalu impor ke versi toko."]
     ]
   },
   "cta": {
