@@ -138,6 +138,7 @@
     "items": [
       ["Apakah aman untuk akunku?", "Ekstensi mengirim permintaan yang sama seperti situs saat kamu membuka profil dan jendela “Suka”, dengan jeda di antaranya. Meski begitu, pengumpulan data otomatis apa pun bisa bertentangan dengan ketentuan Instagram, jadi jangan memindai terlalu sering. Jika Instagram membatasi, pemindai berhenti sendiri selama 6–24 jam."],
       ["Apakah aku perlu memasukkan nama pengguna dan kata sandi?", "Tidak. Cukup masuk ke Instagram di Chrome yang sama. Ekstensi tidak pernah melihat kata sandimu."],
+      ["Data apa yang dibaca ekstensi ini?", "Hanya yang sudah ditampilkan Instagram di akunmu sendiri: postingan, suka, serta daftar pengikut dan yang diikuti. Ekstensi tidak menembus profil privat dan tidak mengumpulkan kata sandi. Data disimpan di browsermu; kami tidak menerima atau menjualnya."],
       ["Kenapa di beberapa postingan tidak semua pemberi like muncul?", "Untuk postingan orang lain, Instagram versi web hanya mengembalikan sekitar 100 nama. Sisanya tidak bisa diambil, baik di situs maupun lewat ekstensi. Postingan seperti itu ditandai, dan kesimpulan darinya mendapat status “kemungkinan”."],
       ["Apakah video dan Reels ikut dihitung?", "Belum: yang dipindai adalah foto dan carousel foto. Video dan Reels dilewati."],
       ["Apakah pemindaian otomatis berjalan saat Chrome ditutup?", "Tidak. Pemindaian otomatis memeriksa jadwal setiap 30 menit selama Chrome terbuka dan memindai satu profil per putaran di tab latar belakang yang menutup sendiri."],

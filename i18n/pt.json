@@ -138,6 +138,7 @@
     "items": [
       ["É seguro para a minha conta?", "A extensão faz as mesmas requisições que o site faz quando você abre um perfil e a janela de “Curtidas”, com pausas entre elas. Ainda assim, qualquer coleta automática pode contrariar os termos do Instagram, então não faça varreduras com frequência demais. Se o Instagram limitar, a ferramenta para sozinha por 6–24 horas."],
       ["Preciso informar login e senha?", "Não. Basta estar conectado ao Instagram no mesmo Chrome. A extensão nunca vê a sua senha."],
+      ["Que dados a extensão lê?", "Só o que o Instagram já mostra na sua própria conta: publicações, curtidas e listas de seguidores e seguidos. Ela não contorna perfis privados nem coleta senhas. Os dados ficam no seu navegador; nós não os recebemos nem vendemos."],
       ["Por que faltam curtidas em alguns posts?", "Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”."],
       ["Vídeos e Reels entram na análise?", "Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados."],
       ["A varredura automática funciona com o Chrome fechado?", "Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha."],

@@ -138,6 +138,7 @@
     "items": [
       ["È sicuro per il mio account?", "L'estensione fa le stesse richieste che fa il sito quando apri un profilo e la finestra «Mi piace», con pause tra una e l'altra. Tuttavia qualsiasi raccolta automatica può violare le condizioni di Instagram, quindi non scansionare troppo spesso. Se Instagram applica un limite, lo scanner si ferma da solo per 6–24 ore."],
       ["Devo inserire nome utente e password?", "No. Basta aver effettuato l'accesso a Instagram nello stesso Chrome. L'estensione non vede mai la tua password."],
+      ["Quali dati legge l'estensione?", "Solo ciò che Instagram ti mostra già nel tuo account: post, Mi piace, elenchi di follower e seguiti. Non aggira i profili privati e non raccoglie password. I dati restano nel tuo browser; noi non li riceviamo e non li vendiamo."],
       ["Perché in alcuni post mancano dei like?", "Per i post altrui, Instagram sul web restituisce circa 100 nomi. Gli altri non si possono ottenere né sul sito né con l'estensione. Questi post vengono segnalati e le relative conclusioni ricevono lo stato «probabile»."],
       ["Video e Reels sono inclusi?", "Non ancora: vengono analizzati foto e caroselli di foto. Video e Reels vengono saltati."],
       ["La scansione automatica funziona con Chrome chiuso?", "No. Controlla la pianificazione ogni 30 minuti mentre Chrome è aperto e scansiona un profilo per volta in una scheda in background che si chiude da sola."],

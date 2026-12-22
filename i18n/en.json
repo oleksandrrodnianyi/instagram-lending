@@ -149,6 +149,7 @@
     "items": [
       ["Is it safe for my account?", "The extension makes the same requests the website makes when you open a profile and the “Likes” window, and it pauses between them. Still, any automated collection may conflict with Instagram's terms, so don't scan too often. If Instagram limits you, the scanner stops on its own for 6–24 hours."],
       ["Do I need to enter my login and password?", "No. You only need to be logged in to Instagram in the same Chrome. The extension never sees your password."],
+      ["What data does the extension read?", "Only what Instagram already shows you in your own account: posts, likes, and follower and following lists. It does not bypass private profiles and does not collect passwords. The data is stored in your browser; we don't receive it or sell it."],
       ["Why are some likers missing on certain posts?", "For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status."],
       ["Are videos and Reels included?", "Not yet: photos and photo carousels are scanned. Videos and Reels are skipped."],
       ["Does auto-scan work when Chrome is closed?", "No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself."],

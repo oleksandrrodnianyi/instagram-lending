@@ -138,6 +138,7 @@
     "items": [
       ["Czy to bezpieczne dla mojego konta?", "Rozszerzenie wysyła te same zapytania co strona, gdy otwierasz profil i okno „Polubienia”, i robi przerwy między nimi. Mimo to każde automatyczne zbieranie danych może naruszać warunki Instagrama, więc nie skanuj zbyt często. Przy ograniczeniu ze strony Instagrama skaner sam zatrzymuje się na 6–24 godziny."],
       ["Czy muszę podawać login i hasło?", "Nie. Wystarczy być zalogowanym do Instagrama w tym samym Chrome. Rozszerzenie nigdy nie widzi Twojego hasła."],
+      ["Jakie dane czyta rozszerzenie?", "Tylko to, co Instagram i tak pokazuje na Twoim koncie: posty, polubienia oraz listy obserwujących i obserwowanych. Nie omija prywatnych profili i nie zbiera haseł. Dane są przechowywane w Twojej przeglądarce; my ich nie otrzymujemy ani nie sprzedajemy."],
       ["Dlaczego przy niektórych postach brakuje polubień?", "Przy cudzych postach Instagram w przeglądarce zwraca około 100 nazw. Pozostałych nie da się pobrać ani na stronie, ani przez rozszerzenie. Takie posty są oznaczone, a wnioski na ich podstawie dostają status „prawdopodobne”."],
       ["Czy uwzględniane są filmy i Reels?", "Jeszcze nie: skanowane są zdjęcia i karuzele zdjęć. Filmy i Reels są pomijane."],
       ["Czy autoskan działa, gdy Chrome jest zamknięty?", "Nie. Autoskan sprawdza harmonogram co 30 minut, gdy Chrome jest otwarty, i skanuje jeden profil na raz w karcie w tle, która sama się zamyka."],

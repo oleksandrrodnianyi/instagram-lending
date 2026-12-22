@@ -138,6 +138,7 @@
     "items": [
       ["Hesabım için güvenli mi?", "Uzantı, bir profili ve “Beğenenler” penceresini açtığında sitenin yaptığı isteklerin aynısını yapar ve aralarında mola verir. Yine de her türlü otomatik veri toplama Instagram'ın koşullarına aykırı olabilir, bu yüzden çok sık tarama yapma. Instagram sınırlarsa tarayıcı kendiliğinden 6–24 saat durur."],
       ["Kullanıcı adımı ve şifremi girmem gerekiyor mu?", "Hayır. Aynı Chrome'da Instagram'a giriş yapmış olman yeterli. Uzantı şifreni asla görmez."],
+      ["Uzantı hangi verileri okur?", "Yalnızca Instagram'ın kendi hesabında zaten gösterdiklerini: gönderiler, beğeniler, takipçi ve takip edilen listeleri. Gizli profilleri aşmaz ve parola toplamaz. Veriler tarayıcında saklanır; biz bu verileri almaz ve satmayız."],
       ["Neden bazı gönderilerde beğenenlerin hepsi yok?", "Başkalarının gönderilerinde Instagram web'de yaklaşık 100 isim döndürür. Geri kalanlar ne sitede ne de uzantıyla alınabilir. Bu gönderiler işaretlenir ve bunlara dayanan sonuçlar “muhtemel” durumunu alır."],
       ["Videolar ve Reels dahil mi?", "Henüz değil: fotoğraflar ve fotoğraf karuselleri taranır. Videolar ve Reels atlanır."],
       ["Chrome kapalıyken otomatik tarama çalışır mı?", "Hayır. Otomatik tarama, Chrome açıkken programı her 30 dakikada bir kontrol eder ve her çalışmada kendiliğinden kapanan bir arka plan sekmesinde bir profili tarar."],

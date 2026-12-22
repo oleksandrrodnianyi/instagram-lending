@@ -138,6 +138,7 @@
     "items": [
       ["¿Es seguro para mi cuenta?", "La extensión hace las mismas peticiones que la web cuando abres un perfil y la ventana «Me gusta», con pausas entre ellas. Aun así, cualquier recopilación automática puede ir en contra de las condiciones de Instagram, así que no escanees con demasiada frecuencia. Si Instagram te limita, el escáner se detiene solo durante 6–24 horas."],
       ["¿Tengo que introducir mi usuario y contraseña?", "No. Basta con tener la sesión de Instagram iniciada en el mismo Chrome. La extensión nunca ve tu contraseña."],
+      ["¿Qué datos lee la extensión?", "Solo lo que Instagram ya te muestra en tu propia cuenta: publicaciones, me gusta y listas de seguidores y seguidos. No elude los perfiles privados ni recopila contraseñas. Los datos se guardan en tu navegador; nosotros no los recibimos ni los vendemos."],
       ["¿Por qué faltan likes en algunas publicaciones?", "En publicaciones ajenas, Instagram en la web devuelve unos 100 nombres. El resto no se puede obtener ni en la web ni con la extensión. Esas publicaciones se marcan y sus conclusiones reciben el estado «probable»."],
       ["¿Se incluyen vídeos y Reels?", "Todavía no: se analizan fotos y carruseles de fotos. Los vídeos y Reels se omiten."],
       ["¿Funciona el escaneo automático con Chrome cerrado?", "No. El escaneo automático revisa la programación cada 30 minutos mientras Chrome está abierto y analiza un perfil por ejecución en una pestaña en segundo plano que se cierra sola."],

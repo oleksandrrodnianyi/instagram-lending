@@ -138,6 +138,7 @@
     "items": [
       ["Je to bezpečné pro můj účet?", "Rozšíření posílá stejné požadavky jako web, když otevřete profil a okno „To se mi líbí“, a mezi nimi dělá pauzy. Přesto může jakýkoli automatický sběr odporovat podmínkám Instagramu, takže neskenujte příliš často. Při omezení ze strany Instagramu se skener sám zastaví na 6–24 hodin."],
       ["Musím zadávat jméno a heslo?", "Ne. Stačí být přihlášený k Instagramu ve stejném Chromu. Rozšíření vaše heslo nikdy nevidí."],
+      ["Jaká data rozšíření čte?", "Jen to, co vám Instagram už ukazuje ve vašem vlastním účtu: příspěvky, lajky a seznamy sledujících a sledovaných. Neobchází soukromé profily a nesbírá hesla. Data jsou uložena ve vašem prohlížeči; my je nedostáváme ani neprodáváme."],
       ["Proč u některých příspěvků chybí lajky?", "U cizích příspěvků Instagram na webu vrátí zhruba 100 jmen. Zbytek nelze získat na webu ani přes rozšíření. Takové příspěvky jsou označené a závěry z nich mají stav „pravděpodobné“."],
       ["Započítávají se videa a Reels?", "Zatím ne: skenují se fotky a fotokarusely. Videa a Reels se přeskakují."],
       ["Funguje automatický sken, když je Chrome zavřený?", "Ne. Automatický sken kontroluje plán každých 30 minut, dokud je Chrome otevřený, a při každém běhu naskenuje jeden profil v kartě na pozadí, která se sama zavře."],
