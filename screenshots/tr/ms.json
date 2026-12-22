@@ -1,9 +1,9 @@
-["Imbas semula suka",
+[
+"Imbas semula suka",
 "Imbas semula hantaran",
 "Semak semula yang hilang",
 "Pulihkan senarai suka",
 "Set semula senarai suka",
-"Eksport CSV",
 "Eksport JSON",
 "Padam data profil",
 "Gambaran",
@@ -159,15 +159,13 @@
 "paling banyak komen",
 "Set semula",
 "Laporan dan eksport",
-"Laporan ialah halaman HTML berasingan dengan carta trend, segmen, teras, keciciran dan hantaran terbaik. Anda boleh membukanya, menghantarnya sebagai fail atau menyimpannya ke PDF melalui cetak (Ctrl+P / ⌘P → “Simpan sebagai PDF”). Fail CSV dibuka dalam Excel, Numbers dan Google Sheets.",
+"Laporan ialah halaman HTML berasingan dengan carta trend, segmen, teras, keciciran dan hantaran terbaik. Anda boleh membukanya, menghantarnya sebagai fail atau menyimpannya ke PDF melalui cetak (Ctrl+P / ⌘P → “Simpan sebagai PDF”).",
 "Tempoh",
 "7 hari terakhir",
 "30 hari terakhir",
 "sepanjang masa",
 "Buka laporan (cetak / PDF)",
 "Muat turun laporan HTML",
-"Orang CSV",
-"Hantaran CSV",
 "Untuk simpan ke PDF: Ctrl+P (⌘P) → “Simpan sebagai PDF”. Petua ini tidak dicetak.",
 "Laporan untuk @studio.lumen",
 "Tempoh: 7 hari terakhir · dijana {D} · data: 39 hantaran dengan senarai penyuka (39 lengkap). Sumber: imbasan setempat; Instagram di web memulangkan tidak lebih ~100 penyuka setiap hantaran.",
@@ -191,4 +189,5 @@
 "Berhenti sejak",
 "Terlepas berturut-turut",
 "Keyakinan",
-"{n} daripada {n}"]
+"{n} daripada {n}"
+]

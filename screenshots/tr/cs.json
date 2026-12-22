@@ -1,9 +1,9 @@
-["Znovu skenovat lajky",
+[
+"Znovu skenovat lajky",
 "Znovu skenovat příspěvky",
 "Znovu ověřit chybějící",
 "Obnovit seznamy lajků",
 "Vymazat seznamy lajků",
-"Export CSV",
 "Export JSON",
 "Smazat data profilu",
 "Přehled",
@@ -159,15 +159,13 @@
 "nejvíc komentářů",
 "Vymazat",
 "Reporty a export",
-"Report je samostatná HTML stránka s grafy vývoje, segmenty, jádrem, odchody a nejlepšími příspěvky. Můžete ho otevřít, poslat jako soubor nebo uložit do PDF přes tisk (Ctrl+P / ⌘P → „Uložit jako PDF“). CSV se otevřou v Excelu, Numbers a Tabulkách Google.",
+"Report je samostatná HTML stránka s grafy vývoje, segmenty, jádrem, odchody a nejlepšími příspěvky. Můžete ho otevřít, poslat jako soubor nebo uložit do PDF přes tisk (Ctrl+P / ⌘P → „Uložit jako PDF“).",
 "Období",
 "posledních 7 dní",
 "posledních 30 dní",
 "celé období",
 "Otevřít report (tisk / PDF)",
 "Stáhnout report HTML",
-"Lidé CSV",
-"Příspěvky CSV",
 "Pro uložení do PDF: Ctrl+P (⌘P) → „Uložit jako PDF“. Tato nápověda se netiskne.",
 "Report pro @studio.lumen",
 "Období: posledních 7 dní · vytvořeno {D} · data: 39 příspěvků se seznamy lajků (úplných 39). Zdroj: lokální skeny; Instagram na webu vrací nejvýš ~100 lajkujících na příspěvek.",
@@ -191,4 +189,5 @@
 "Přestal od příspěvku",
 "Vynecháno po sobě",
 "Spolehlivost",
-"{n} z {n}"]
+"{n} z {n}"
+]

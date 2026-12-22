@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram samlar in gillamarkeringarna på dina inlägg och visar vilka som är din kärnpublik, vilka som svalnar, vilka som har lämnat och vilka som just har kommit. Varje ny skanning visar vad som har ändrats.",
     "cta1": "Lägg till i Chrome",
     "cta2": "Så fungerar det",
-    "ticks": ["Datan stannar i din webbläsare", "Ingen registrering, inga lösenord", "Export till CSV, JSON och rapport"]
+    "ticks": ["Datan stannar i din webbläsare", "Ingen registrering, inga lösenord", "Export till JSON och rapport"]
   },
   "mock": {
     "aria": "Översiktsvyn i tillägget",
@@ -49,7 +49,7 @@
       ["Personkort", "gillningshistorik, poäng, taggar och anteckning"],
       ["Bortfall", "vem som slutade gilla och från vilket inlägg"],
       ["Inlägg", "bästa dag, tid och format"],
-      ["Rapporter", "HTML-rapport, PDF och CSV"]
+      ["Rapporter", "HTML-rapport och PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Autoskanning och återupptagning", "Profilen uppdateras av sig själv. Om Instagram avbryter en skanning med en gräns hämtas resten efter 2, 4, 8 och 16 timmar."],
       ["Aviseringar", "”Hoppade över 3 inlägg i rad”, ”är tillbaka”, ”N nya aktiva” i flödet och som systemaviseringar i Chrome."],
       ["Jämför profiler", "Sammanfattning för en grupp profiler och överlappningen i publik mellan två konton."],
-      ["Rapporter och export", "HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF och tabeller över personer och inlägg i CSV."]
+      ["Rapporter och export", "HTML-rapport för 7 dagar, 30 dagar eller hela tiden med diagram, utskrift till PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Nyårsrea −67 %",
       "once": "engångsbetalning",
       "lim": "Full åtkomst för alltid",
-      "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, CSV och JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
+      "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
       "btn": "Skaffa Pro för $9.99"
     },
     "note": "<b>Betalning för Pro via Paddle kommer i nästa uppdatering.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."

@@ -1,9 +1,9 @@
-["Rescanner les likes",
+[
+"Rescanner les likes",
 "Rescanner les publications",
 "Revérifier les absents",
 "Restaurer les listes de likes",
 "Réinitialiser les listes de likes",
-"Exporter en CSV",
 "Exporter en JSON",
 "Supprimer les données du profil",
 "Vue d'ensemble",
@@ -159,15 +159,13 @@
 "plus de commentaires",
 "Réinitialiser",
 "Rapports et export",
-"Le rapport est une page HTML autonome avec graphiques d'évolution, segments, noyau, départs et meilleures publications. Vous pouvez l'ouvrir, l'envoyer en fichier ou l'enregistrer en PDF via l'impression (Ctrl+P / ⌘P → « Enregistrer au format PDF »). Les CSV s'ouvrent dans Excel, Numbers et Google Sheets.",
+"Le rapport est une page HTML autonome avec graphiques d'évolution, segments, noyau, départs et meilleures publications. Vous pouvez l'ouvrir, l'envoyer en fichier ou l'enregistrer en PDF via l'impression (Ctrl+P / ⌘P → « Enregistrer au format PDF »).",
 "Période",
 "7 derniers jours",
 "30 derniers jours",
 "depuis le début",
 "Ouvrir le rapport (impression / PDF)",
 "Télécharger le rapport HTML",
-"Personnes CSV",
-"Publications CSV",
 "Pour enregistrer en PDF : Ctrl+P (⌘P) → « Enregistrer au format PDF ». Cette aide n'apparaît pas à l'impression.",
 "Rapport pour @studio.lumen",
 "Période : 7 derniers jours · généré le {D} · données : 39 publications avec listes de likes (39 complètes). Source : scans locaux ; Instagram sur le web ne renvoie pas plus de ~100 likeurs par publication.",
@@ -191,4 +189,5 @@
 "Arrêt à la publication",
 "Sautées d'affilée",
 "Fiabilité",
-"{n} sur {n}"]
+"{n} sur {n}"
+]

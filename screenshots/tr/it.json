@@ -1,9 +1,9 @@
-["Riscansiona i like",
+[
+"Riscansiona i like",
 "Riscansiona i post",
 "Ricontrolla i mancanti",
 "Ripristina le liste di like",
 "Azzera le liste di like",
-"Esporta CSV",
 "Esporta JSON",
 "Elimina i dati del profilo",
 "Panoramica",
@@ -159,15 +159,13 @@
 "più commenti",
 "Azzera",
 "Report ed esportazione",
-"Il report è una pagina HTML a sé con grafici dell'andamento, segmenti, pubblico fedele, abbandoni e post migliori. Puoi aprirlo, inviarlo come file o salvarlo in PDF tramite stampa (Ctrl+P / ⌘P → «Salva come PDF»). I CSV si aprono in Excel, Numbers e Fogli Google.",
+"Il report è una pagina HTML a sé con grafici dell'andamento, segmenti, pubblico fedele, abbandoni e post migliori. Puoi aprirlo, inviarlo come file o salvarlo in PDF tramite stampa (Ctrl+P / ⌘P → «Salva come PDF»).",
 "Periodo",
 "ultimi 7 giorni",
 "ultimi 30 giorni",
 "sempre",
 "Apri il report (stampa / PDF)",
 "Scarica il report HTML",
-"Persone CSV",
-"Post CSV",
 "Per salvare in PDF: Ctrl+P (⌘P) → «Salva come PDF». Questo suggerimento non compare in stampa.",
 "Report di @studio.lumen",
 "Periodo: ultimi 7 giorni · generato {D} · dati: 39 post con liste di like (39 complete). Fonte: scansioni locali; Instagram sul web restituisce al massimo ~100 persone per post.",
@@ -191,4 +189,5 @@
 "Smesso dal post",
 "Saltati di fila",
 "Affidabilità",
-"{n} su {n}"]
+"{n} su {n}"
+]

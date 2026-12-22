@@ -1,9 +1,9 @@
-["Reescanear likes",
+[
+"Reescanear likes",
 "Reescanear publicaciones",
 "Volver a comprobar faltantes",
 "Restaurar listas de likes",
 "Restablecer listas de likes",
-"Exportar CSV",
 "Exportar JSON",
 "Eliminar datos del perfil",
 "Resumen",
@@ -159,15 +159,13 @@
 "más comentarios",
 "Restablecer",
 "Informes y exportación",
-"El informe es una página HTML independiente con gráficos de evolución, segmentos, audiencia fiel, bajas y mejores publicaciones. Puedes abrirlo, enviarlo como archivo o guardarlo en PDF al imprimir (Ctrl+P / ⌘P → «Guardar como PDF»). Los CSV se abren en Excel, Numbers y Hojas de cálculo de Google.",
+"El informe es una página HTML independiente con gráficos de evolución, segmentos, audiencia fiel, bajas y mejores publicaciones. Puedes abrirlo, enviarlo como archivo o guardarlo en PDF al imprimir (Ctrl+P / ⌘P → «Guardar como PDF»).",
 "Periodo",
 "últimos 7 días",
 "últimos 30 días",
 "todo el tiempo",
 "Abrir informe (imprimir / PDF)",
 "Descargar informe HTML",
-"Personas CSV",
-"Publicaciones CSV",
 "Para guardar en PDF: Ctrl+P (⌘P) → «Guardar como PDF». Esta pista no aparece al imprimir.",
 "Informe de @studio.lumen",
 "Periodo: últimos 7 días · generado {D} · datos: 39 publicaciones con listas de likes (39 completas). Fuente: escaneos locales; Instagram en la web devuelve como máximo ~100 personas por publicación.",
@@ -191,4 +189,5 @@
 "Dejó desde",
 "Saltadas seguidas",
 "Fiabilidad",
-"{n} de {n}"]
+"{n} de {n}"
+]

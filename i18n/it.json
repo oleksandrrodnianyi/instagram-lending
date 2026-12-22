@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram raccoglie i like dei tuoi post e ti mostra chi è il tuo pubblico più fedele, chi si sta raffreddando, chi se n'è andato e chi è appena arrivato. Ogni nuova scansione mostra cosa è cambiato.",
     "cta1": "Aggiungi a Chrome",
     "cta2": "Come funziona",
-    "ticks": ["I dati restano nel tuo browser", "Senza registrazione né password", "Esportazione in CSV, JSON e report"]
+    "ticks": ["I dati restano nel tuo browser", "Senza registrazione né password", "Esportazione in JSON e report"]
   },
   "mock": {
     "aria": "La schermata Panoramica dell'estensione",
@@ -49,7 +49,7 @@
       ["Scheda persona", "storico dei like, punteggio, tag e nota"],
       ["Abbandoni", "chi ha smesso di mettere like e da quale post"],
       ["Post", "giorno, orario e formato migliori"],
-      ["Report", "report HTML, PDF e CSV"]
+      ["Report", "report HTML e PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Scansione automatica e ripresa", "I profili si aggiornano da soli. Se Instagram interrompe una scansione per un limite, il resto viene caricato dopo 2, 4, 8 e 16 ore."],
       ["Notifiche", "«3 post di fila senza like», «è tornato», «N nuovi attivi» nel feed e come notifiche di sistema di Chrome."],
       ["Confronto tra profili", "Riepilogo di un gruppo di profili e sovrapposizione del pubblico tra due account."],
-      ["Report ed esportazione", "Report HTML per 7 giorni, 30 giorni o tutto il periodo con grafici, stampa in PDF, tabelle di persone e post in CSV."]
+      ["Report ed esportazione", "Report HTML per 7 giorni, 30 giorni o tutto il periodo con grafici, stampa in PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Offerta di Capodanno −67%",
       "once": "pagamento unico",
       "lim": "Accesso completo per sempre",
-      "items": ["Profili, post e scansioni illimitati", "Tutti i like e i follower che Instagram restituisce", "Scansione automatica, ripresa e notifiche", "Punteggio, abbandoni e analisi dei post", "Confronto tra profili e gruppi", "Report, CSV e JSON, note e tag", "Tutti gli aggiornamenti futuri"],
+      "items": ["Profili, post e scansioni illimitati", "Tutti i like e i follower che Instagram restituisce", "Scansione automatica, ripresa e notifiche", "Punteggio, abbandoni e analisi dei post", "Confronto tra profili e gruppi", "Report, JSON, note e tag", "Tutti gli aggiornamenti futuri"],
       "btn": "Passa a Pro per $9.99"
     },
     "note": "<b>Il pagamento di Pro tramite Paddle arriva con il prossimo aggiornamento.</b> Dopo il pagamento riceverai una chiave di licenza da inserire nell'estensione. Tutto ciò che hai raccolto con Free resta al suo posto; semplicemente i limiti non valgono più."

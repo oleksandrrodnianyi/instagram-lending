@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram zbiera polubienia Twoich postów i pokazuje, kto tworzy trzon Twojej publiczności, kto stygnie, kto odszedł, a kto dopiero się pojawił. Każde kolejne skanowanie pokazuje, co się zmieniło.",
     "cta1": "Dodaj do Chrome",
     "cta2": "Jak to działa",
-    "ticks": ["Dane tylko w Twojej przeglądarce", "Bez rejestracji i haseł", "Eksport do CSV, JSON i raportu"]
+    "ticks": ["Dane tylko w Twojej przeglądarce", "Bez rejestracji i haseł", "Eksport do JSON i raportu"]
   },
   "mock": {
     "aria": "Ekran Przegląd w rozszerzeniu",
@@ -49,7 +49,7 @@
       ["Karta osoby", "historia polubień, wynik, tagi i notatka"],
       ["Odpływ", "kto przestał lajkować i od którego posta"],
       ["Posty", "najlepszy dzień, godzina i format"],
-      ["Raporty", "raport HTML, PDF i CSV"]
+      ["Raporty", "raport HTML i PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Autoskan i wznawianie", "Profil aktualizuje się sam. Jeśli Instagram przerwie skan limitem, reszta zostanie pobrana po 2, 4, 8 i 16 godzinach."],
       ["Powiadomienia", "„3 posty z rzędu bez polubienia”, „wrócił”, „N nowych aktywnych” w kanale i jako powiadomienia systemowe Chrome."],
       ["Porównanie profili", "Podsumowanie grupy profili i część wspólna odbiorców dwóch kont."],
-      ["Raporty i eksport", "Raport HTML za 7 dni, 30 dni lub cały okres z wykresami, druk do PDF, tabele osób i postów w CSV."]
+      ["Raporty i eksport", "Raport HTML za 7 dni, 30 dni lub cały okres z wykresami, druk do PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Noworoczna zniżka −67%",
       "once": "jednorazowa płatność",
       "lim": "Pełny dostęp na zawsze",
-      "items": ["Bez limitu profili, postów i skanów", "Wszystkie polubienia i obserwujący, których zwraca Instagram", "Autoskan, wznawianie i powiadomienia", "Scoring, odpływ i analiza postów", "Porównanie profili i grupy", "Raporty, CSV i JSON, notatki i tagi", "Wszystkie przyszłe aktualizacje"],
+      "items": ["Bez limitu profili, postów i skanów", "Wszystkie polubienia i obserwujący, których zwraca Instagram", "Autoskan, wznawianie i powiadomienia", "Scoring, odpływ i analiza postów", "Porównanie profili i grupy", "Raporty, JSON, notatki i tagi", "Wszystkie przyszłe aktualizacje"],
       "btn": "Kup Pro za $9.99"
     },
     "note": "<b>Płatność za Pro przez Paddle pojawi się w następnej aktualizacji.</b> Po zapłacie otrzymasz klucz licencji, który wpiszesz w rozszerzeniu. Wszystko, co zebrałeś w wersji Free, zostanie na miejscu, a limity po prostu przestaną obowiązywać."

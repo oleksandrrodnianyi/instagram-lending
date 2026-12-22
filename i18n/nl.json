@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram verzamelt de likes op je posts en laat zien wie je vaste publiek is, wie afhaakt, wie vertrokken is en wie net nieuw is. Elke volgende scan laat zien wat er veranderd is.",
     "cta1": "Toevoegen aan Chrome",
     "cta2": "Hoe het werkt",
-    "ticks": ["Gegevens blijven in je browser", "Geen account, geen wachtwoord", "Export naar CSV, JSON en rapport"]
+    "ticks": ["Gegevens blijven in je browser", "Geen account, geen wachtwoord", "Export naar JSON en rapport"]
   },
   "mock": {
     "aria": "Het scherm Overzicht in de extensie",
@@ -49,7 +49,7 @@
       ["Persoonskaart", "likegeschiedenis, score, tags en notitie"],
       ["Uitval", "wie gestopt is met liken en vanaf welke post"],
       ["Posts", "beste dag, tijd en formaat"],
-      ["Rapporten", "HTML-rapport, PDF en CSV"]
+      ["Rapporten", "HTML-rapport en PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Automatisch scannen en hervatten", "Profielen worden vanzelf bijgewerkt. Breekt Instagram een scan af door een limiet, dan wordt de rest na 2, 4, 8 en 16 uur geladen."],
       ["Meldingen", "‘3 posts op rij niet geliket’, ‘is terug’, ‘N nieuwe actieven’ in de feed en als systeemmeldingen van Chrome."],
       ["Profielen vergelijken", "Samenvatting van een groep profielen en de overlap in publiek tussen twee accounts."],
-      ["Rapporten en export", "HTML-rapport over 7 dagen, 30 dagen of de hele periode met grafieken, afdrukken als PDF, tabellen met mensen en posts in CSV."]
+      ["Rapporten en export", "HTML-rapport over 7 dagen, 30 dagen of de hele periode met grafieken, afdrukken als PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Nieuwjaarsactie −67%",
       "once": "eenmalige betaling",
       "lim": "Volledige toegang voor altijd",
-      "items": ["Onbeperkt profielen, posts en scans", "Alle likes en volgers die Instagram teruggeeft", "Automatisch scannen, hervatten en meldingen", "Scores, uitval en postanalyse", "Profielen vergelijken en groepen", "Rapporten, CSV en JSON, notities en tags", "Alle toekomstige updates"],
+      "items": ["Onbeperkt profielen, posts en scans", "Alle likes en volgers die Instagram teruggeeft", "Automatisch scannen, hervatten en meldingen", "Scores, uitval en postanalyse", "Profielen vergelijken en groepen", "Rapporten, JSON, notities en tags", "Alle toekomstige updates"],
       "btn": "Pro voor $9.99"
     },
     "note": "<b>Betalen voor Pro via Paddle komt in de volgende update.</b> Na betaling krijg je een licentiesleutel die je in de extensie invoert. Alles wat je met Free verzamelde blijft staan; de limieten vervallen gewoon."

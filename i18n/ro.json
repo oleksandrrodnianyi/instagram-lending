@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram adună aprecierile de la postările tale și îți arată cine formează publicul de bază, cine se răcește, cine a plecat și cine tocmai a venit. Fiecare scanare nouă arată ce s-a schimbat.",
     "cta1": "Adaugă în Chrome",
     "cta2": "Cum funcționează",
-    "ticks": ["Datele rămân în browserul tău", "Fără cont și fără parole", "Export în CSV, JSON și raport"]
+    "ticks": ["Datele rămân în browserul tău", "Fără cont și fără parole", "Export în JSON și raport"]
   },
   "mock": {
     "aria": "Ecranul Prezentare generală din extensie",
@@ -49,7 +49,7 @@
       ["Fișa persoanei", "istoricul aprecierilor, scor, etichete și notă"],
       ["Pierderi", "cine a încetat să aprecieze și de la ce postare"],
       ["Postări", "cea mai bună zi, oră și format"],
-      ["Rapoarte", "raport HTML, PDF și CSV"]
+      ["Rapoarte", "raport HTML și PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Scanare automată și reluare", "Profilul se actualizează singur. Dacă Instagram întrerupe o scanare din cauza unei limite, restul se încarcă după 2, 4, 8 și 16 ore."],
       ["Notificări", "„3 postări la rând fără apreciere”, „a revenit”, „N activi noi” în flux și ca notificări de sistem Chrome."],
       ["Compararea profilurilor", "Rezumat pentru un grup de profiluri și suprapunerea publicului dintre două conturi."],
-      ["Rapoarte și export", "Raport HTML pe 7 zile, 30 de zile sau toată perioada, cu grafice, tipărire în PDF, tabele cu persoane și postări în CSV."]
+      ["Rapoarte și export", "Raport HTML pe 7 zile, 30 de zile sau toată perioada, cu grafice, tipărire în PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Reducere de Anul Nou −67%",
       "once": "plată unică",
       "lim": "Acces complet pentru totdeauna",
-      "items": ["Profiluri, postări și scanări nelimitate", "Toate aprecierile și urmăritorii pe care îi returnează Instagram", "Scanare automată, reluare și notificări", "Scor, pierderi și analiza postărilor", "Compararea profilurilor și grupuri", "Rapoarte, CSV și JSON, note și etichete", "Toate actualizările viitoare"],
+      "items": ["Profiluri, postări și scanări nelimitate", "Toate aprecierile și urmăritorii pe care îi returnează Instagram", "Scanare automată, reluare și notificări", "Scor, pierderi și analiza postărilor", "Compararea profilurilor și grupuri", "Rapoarte, JSON, note și etichete", "Toate actualizările viitoare"],
       "btn": "Ia Pro cu $9.99"
     },
     "note": "<b>Plata pentru Pro prin Paddle vine în următoarea actualizare.</b> După plată primești o cheie de licență pe care o introduci în extensie. Tot ce ai colectat pe Free rămâne la locul lui; limitele pur și simplu dispar."

@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram mengumpulkan like dari postinganmu dan menunjukkan siapa audiens intimu, siapa yang mulai dingin, siapa yang pergi, dan siapa yang baru datang. Setiap pemindaian baru menunjukkan apa yang berubah.",
     "cta1": "Tambahkan ke Chrome",
     "cta2": "Cara kerjanya",
-    "ticks": ["Data hanya di browser-mu", "Tanpa daftar dan tanpa kata sandi", "Ekspor ke CSV, JSON, dan laporan"]
+    "ticks": ["Data hanya di browser-mu", "Tanpa daftar dan tanpa kata sandi", "Ekspor ke JSON dan laporan"]
   },
   "mock": {
     "aria": "Layar Ringkasan di ekstensi",
@@ -49,7 +49,7 @@
       ["Kartu orang", "riwayat like, skor, tag, dan catatan"],
       ["Yang pergi", "siapa yang berhenti memberi like dan sejak postingan mana"],
       ["Postingan", "hari, jam, dan format terbaik"],
-      ["Laporan", "laporan HTML, PDF, dan CSV"]
+      ["Laporan", "laporan HTML dan PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Pemindaian otomatis dan lanjutan", "Profil diperbarui sendiri. Jika Instagram memotong pemindaian karena batas, sisanya dimuat setelah 2, 4, 8, dan 16 jam."],
       ["Notifikasi", "“Melewatkan 3 postingan berturut-turut”, “kembali”, “N aktif baru” di feed dan sebagai notifikasi sistem Chrome."],
       ["Perbandingan profil", "Ringkasan untuk sekelompok profil dan irisan audiens dua akun."],
-      ["Laporan dan ekspor", "Laporan HTML untuk 7 hari, 30 hari, atau sepanjang waktu dengan grafik, cetak ke PDF, tabel orang dan postingan dalam CSV."]
+      ["Laporan dan ekspor", "Laporan HTML untuk 7 hari, 30 hari, atau sepanjang waktu dengan grafik, cetak ke PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Diskon Tahun Baru −67%",
       "once": "bayar sekali",
       "lim": "Akses penuh selamanya",
-      "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, CSV dan JSON, catatan dan tag", "Semua pembaruan mendatang"],
+      "items": ["Profil, postingan, dan pemindaian tanpa batas", "Semua like dan pengikut yang diberikan Instagram", "Pemindaian otomatis, lanjutan, dan notifikasi", "Skor, yang pergi, dan analitik postingan", "Perbandingan profil dan grup", "Laporan, JSON, catatan dan tag", "Semua pembaruan mendatang"],
       "btn": "Dapatkan Pro seharga $9.99"
     },
     "note": "<b>Pembayaran Pro melalui Paddle hadir di pembaruan berikutnya.</b> Setelah membayar, kamu akan mendapat kunci lisensi untuk dimasukkan di ekstensi. Semua yang sudah kamu kumpulkan di Free tetap ada; batasannya saja yang hilang."

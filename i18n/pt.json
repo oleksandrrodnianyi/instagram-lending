@@ -13,7 +13,7 @@
     "lead": "O Likes Scanner for Instagram reúne as curtidas dos seus posts e mostra quem é o seu público fiel, quem está esfriando, quem foi embora e quem acabou de chegar. Cada nova varredura mostra o que mudou.",
     "cta1": "Adicionar ao Chrome",
     "cta2": "Como funciona",
-    "ticks": ["Os dados ficam no seu navegador", "Sem cadastro e sem senhas", "Exporte para CSV, JSON e relatórios"]
+    "ticks": ["Os dados ficam no seu navegador", "Sem cadastro e sem senhas", "Exporte para JSON e relatórios"]
   },
   "mock": {
     "aria": "Tela Visão geral da extensão",
@@ -49,7 +49,7 @@
       ["Ficha da pessoa", "histórico de curtidas, pontuação, tags e nota"],
       ["Perdas", "quem parou de curtir e a partir de qual post"],
       ["Posts", "melhor dia, horário e formato"],
-      ["Relatórios", "relatório HTML, PDF e CSV"]
+      ["Relatórios", "relatório HTML e PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Varredura automática e retomada", "Os perfis se atualizam sozinhos. Se o Instagram interromper uma varredura por limite, o restante é carregado após 2, 4, 8 e 16 horas."],
       ["Notificações", "“Não curtiu 3 posts seguidos”, “voltou”, “N novos ativos” no feed e como notificações do Chrome."],
       ["Comparação de perfis", "Resumo de um grupo de perfis e sobreposição de público entre duas contas."],
-      ["Relatórios e exportação", "Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF e tabelas de pessoas e posts em CSV."]
+      ["Relatórios e exportação", "Relatório HTML de 7 dias, 30 dias ou todo o período com gráficos, impressão em PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Promoção de Ano-Novo −67%",
       "once": "pagamento único",
       "lim": "Acesso completo para sempre",
-      "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, CSV e JSON, notas e tags", "Todas as atualizações futuras"],
+      "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, JSON, notas e tags", "Todas as atualizações futuras"],
       "btn": "Garantir o Pro por $9.99"
     },
     "note": "<b>O pagamento do Pro via Paddle chega na próxima atualização.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."

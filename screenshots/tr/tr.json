@@ -1,9 +1,9 @@
-["Beğenileri yeniden tara",
+[
+"Beğenileri yeniden tara",
 "Gönderileri yeniden tara",
 "Eksikleri yeniden kontrol et",
 "Beğeni listelerini geri yükle",
 "Beğeni listelerini sıfırla",
-"CSV dışa aktar",
 "JSON dışa aktar",
 "Profil verilerini sil",
 "Genel bakış",
@@ -159,15 +159,13 @@
 "en çok yorum",
 "Sıfırla",
 "Raporlar ve dışa aktarma",
-"Rapor; gidişat grafikleri, segmentler, sadık kitle, kayıp ve en iyi gönderileri içeren ayrı bir HTML sayfasıdır. Açabilir, dosya olarak gönderebilir veya yazdırarak PDF olarak kaydedebilirsin (Ctrl+P / ⌘P → “PDF olarak kaydet”). CSV dosyaları Excel, Numbers ve Google E-Tablolar'da açılır.",
+"Rapor; gidişat grafikleri, segmentler, sadık kitle, kayıp ve en iyi gönderileri içeren ayrı bir HTML sayfasıdır. Açabilir, dosya olarak gönderebilir veya yazdırarak PDF olarak kaydedebilirsin (Ctrl+P / ⌘P → “PDF olarak kaydet”).",
 "Dönem",
 "son 7 gün",
 "son 30 gün",
 "tüm zamanlar",
 "Raporu aç (yazdır / PDF)",
 "HTML raporunu indir",
-"Kişiler CSV",
-"Gönderiler CSV",
 "PDF olarak kaydetmek için: Ctrl+P (⌘P) → “PDF olarak kaydet”. Bu ipucu yazdırırken görünmez.",
 "@studio.lumen raporu",
 "Dönem: son 7 gün · oluşturuldu {D} · veri: beğeni listeli 39 gönderi (39'u tam). Kaynak: yerel taramalar; web'deki Instagram gönderi başına en fazla ~100 beğenen döndürür.",
@@ -191,4 +189,5 @@
 "Bıraktığı gönderi",
 "Üst üste atlanan",
 "Güvenilirlik",
-"{n} / {n}"]
+"{n} / {n}"
+]

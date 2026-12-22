@@ -24,7 +24,7 @@
     "lead": "Likes Scanner for Instagram collects the likes on your Instagram posts and shows who your core audience is, who is cooling off, who has left and who just arrived. Every new scan shows what changed.",
     "cta1": "Add to Chrome",
     "cta2": "How it works",
-    "ticks": ["Data stays in your browser", "No sign-up, no passwords", "Export to CSV, JSON and reports"]
+    "ticks": ["Data stays in your browser", "No sign-up, no passwords", "Export to JSON and reports"]
   },
   "mock": {
     "aria": "The Overview screen in the extension",
@@ -60,7 +60,7 @@
       ["Person card", "like history, score, tags and notes"],
       ["Churn", "who stopped liking and after which post"],
       ["Posts", "best day, time and format"],
-      ["Reports", "HTML report, PDF and CSV"]
+      ["Reports", "HTML report and PDF"]
     ]
   },
   "segments": {
@@ -95,7 +95,7 @@
       ["Auto-scan and resume", "Profiles update on their own. If Instagram cuts a scan short with a limit, the rest is loaded after 2, 4, 8 and 16 hours."],
       ["Notifications", "“Skipped 3 posts in a row”, “came back”, “N new active fans” in the feed and as Chrome system notifications."],
       ["Profile comparison", "Summary for a group of profiles and the audience overlap between two accounts."],
-      ["Reports and export", "HTML report for 7 days, 30 days or all time with charts, print to PDF, people and posts tables in CSV."]
+      ["Reports and export", "HTML report for 7 days, 30 days or all time with charts, print to PDF."]
     ]
   },
   "privacy": {
@@ -129,7 +129,7 @@
       "tag": "New Year sale −67%",
       "once": "one-time payment",
       "lim": "Full access forever",
-      "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, CSV and JSON, notes and tags", "All future updates"],
+      "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, JSON, notes and tags", "All future updates"],
       "btn": "Get Pro for $9.99"
     },
     "note": "<b>Payment via Paddle for Pro is coming in the next update.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying."

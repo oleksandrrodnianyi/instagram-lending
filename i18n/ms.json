@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram mengumpul suka pada hantaran anda dan menunjukkan siapa khalayak teras anda, siapa yang semakin dingin, siapa yang sudah pergi dan siapa yang baru tiba. Setiap imbasan baharu menunjukkan apa yang berubah.",
     "cta1": "Tambah ke Chrome",
     "cta2": "Cara ia berfungsi",
-    "ticks": ["Data kekal dalam pelayar anda", "Tanpa pendaftaran, tanpa kata laluan", "Eksport ke CSV, JSON dan laporan"]
+    "ticks": ["Data kekal dalam pelayar anda", "Tanpa pendaftaran, tanpa kata laluan", "Eksport ke JSON dan laporan"]
   },
   "mock": {
     "aria": "Paparan Gambaran keseluruhan dalam sambungan",
@@ -49,7 +49,7 @@
       ["Kad individu", "sejarah suka, skor, tag dan nota"],
       ["Keciciran", "siapa berhenti menyukai dan sejak hantaran mana"],
       ["Hantaran", "hari, masa dan format terbaik"],
-      ["Laporan", "laporan HTML, PDF dan CSV"]
+      ["Laporan", "laporan HTML dan PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Imbasan automatik dan sambung semula", "Profil dikemas kini sendiri. Jika Instagram menghentikan imbasan kerana had, bakinya dimuatkan selepas 2, 4, 8 dan 16 jam."],
       ["Pemberitahuan", "“Tidak menyukai 3 hantaran berturut-turut”, “kembali”, “N aktif baharu” dalam suapan dan sebagai pemberitahuan sistem Chrome."],
       ["Bandingkan profil", "Ringkasan bagi sekumpulan profil dan pertindihan khalayak antara dua akaun."],
-      ["Laporan dan eksport", "Laporan HTML untuk 7 hari, 30 hari atau sepanjang masa dengan carta, cetak ke PDF, jadual orang dan hantaran dalam CSV."]
+      ["Laporan dan eksport", "Laporan HTML untuk 7 hari, 30 hari atau sepanjang masa dengan carta, cetak ke PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Diskaun Tahun Baharu −67%",
       "once": "bayaran sekali",
       "lim": "Akses penuh selama-lamanya",
-      "items": ["Profil, hantaran dan imbasan tanpa had", "Semua suka dan pengikut yang dipulangkan Instagram", "Imbasan automatik, sambung semula dan pemberitahuan", "Skor, keciciran dan analitik hantaran", "Bandingkan profil dan kumpulan", "Laporan, CSV dan JSON, nota dan tag", "Semua kemas kini akan datang"],
+      "items": ["Profil, hantaran dan imbasan tanpa had", "Semua suka dan pengikut yang dipulangkan Instagram", "Imbasan automatik, sambung semula dan pemberitahuan", "Skor, keciciran dan analitik hantaran", "Bandingkan profil dan kumpulan", "Laporan, JSON, nota dan tag", "Semua kemas kini akan datang"],
       "btn": "Dapatkan Pro dengan $9.99"
     },
     "note": "<b>Pembayaran Pro melalui Paddle akan tiba dalam kemas kini seterusnya.</b> Selepas membayar, anda akan menerima kunci lesen untuk dimasukkan dalam sambungan. Semua yang anda kumpul dengan Free kekal; hadnya sahaja yang hilang."

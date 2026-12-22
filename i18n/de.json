@@ -13,7 +13,7 @@
     "lead": "Likes Scanner for Instagram sammelt die Likes deiner Beiträge und zeigt, wer zu deiner Kern-Community gehört, wer abkühlt, wer weg ist und wer gerade neu dazugekommen ist. Jeder weitere Scan zeigt, was sich verändert hat.",
     "cta1": "Zu Chrome hinzufügen",
     "cta2": "So funktioniert's",
-    "ticks": ["Daten bleiben in deinem Browser", "Ohne Registrierung und Passwort", "Export als CSV, JSON und Bericht"]
+    "ticks": ["Daten bleiben in deinem Browser", "Ohne Registrierung und Passwort", "Export als JSON und Bericht"]
   },
   "mock": {
     "aria": "Die Übersicht in der Erweiterung",
@@ -49,7 +49,7 @@
       ["Personenkarte", "Like-Verlauf, Score, Tags und Notiz"],
       ["Abwanderung", "wer nicht mehr liked und ab welchem Beitrag"],
       ["Beiträge", "bester Tag, beste Uhrzeit und bestes Format"],
-      ["Berichte", "HTML-Bericht, PDF und CSV"]
+      ["Berichte", "HTML-Bericht und PDF"]
     ]
   },
   "segments": {
@@ -84,7 +84,7 @@
       ["Autoscan und Fortsetzen", "Profile aktualisieren sich selbst. Bricht Instagram einen Scan wegen eines Limits ab, wird der Rest nach 2, 4, 8 und 16 Stunden nachgeladen."],
       ["Benachrichtigungen", "„3 Beiträge in Folge nicht geliked“, „ist zurück“, „N neue Aktive“ im Feed und als Chrome-Systembenachrichtigung."],
       ["Profilvergleich", "Zusammenfassung für eine Gruppe von Profilen und Überschneidung der Communities zweier Accounts."],
-      ["Berichte und Export", "HTML-Bericht für 7 Tage, 30 Tage oder den gesamten Zeitraum mit Diagrammen, Druck als PDF, Personen- und Beitragstabellen als CSV."]
+      ["Berichte und Export", "HTML-Bericht für 7 Tage, 30 Tage oder den gesamten Zeitraum mit Diagrammen, Druck als PDF."]
     ]
   },
   "privacy": {
@@ -118,7 +118,7 @@
       "tag": "Neujahrsangebot −67 %",
       "once": "Einmalzahlung",
       "lim": "Voller Zugriff für immer",
-      "items": ["Unbegrenzt Profile, Beiträge und Scans", "Alle Likes und Follower, die Instagram liefert", "Autoscan, Fortsetzen und Benachrichtigungen", "Scoring, Abwanderung und Beitragsanalyse", "Profilvergleich und Gruppen", "Berichte, CSV und JSON, Notizen und Tags", "Alle künftigen Updates"],
+      "items": ["Unbegrenzt Profile, Beiträge und Scans", "Alle Likes und Follower, die Instagram liefert", "Autoscan, Fortsetzen und Benachrichtigungen", "Scoring, Abwanderung und Beitragsanalyse", "Profilvergleich und Gruppen", "Berichte, JSON, Notizen und Tags", "Alle künftigen Updates"],
       "btn": "Pro für $9.99 holen"
     },
     "note": "<b>Die Pro-Zahlung über Paddle kommt mit dem nächsten Update.</b> Nach dem Kauf erhältst du einen Lizenzschlüssel, den du in der Erweiterung eingibst. Alles, was du mit Free gesammelt hast, bleibt erhalten; die Limits fallen einfach weg."
