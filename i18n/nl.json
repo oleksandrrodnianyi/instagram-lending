@@ -157,5 +157,11 @@
     "termsLink": "Voorwaarden",
     "refundLink": "Terugbetalingsbeleid",
     "tos": "Automatisch verzamelen van gegevens kan ingaan tegen de voorwaarden van Instagram. Gebruik het voor je eigen profielen en scan niet te vaak."
+  },
+  "cookies": {
+    "text": "Met je toestemming gebruiken we cookies van Google Analytics om te zien hoeveel mensen deze site bezoeken en welke pagina's ze lezen. De extensie zelf bevat geen analysetools.",
+    "accept": "Toestaan",
+    "decline": "Weigeren",
+    "settings": "Cookie-instellingen"
   }
 }

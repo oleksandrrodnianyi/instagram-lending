@@ -338,5 +338,11 @@
     "termsLink": "條款",
     "refundLink": "退款政策",
     "tos": "自動收集資料可能違反 Instagram 的使用條款。請用於你自己的個人檔案，並避免過於頻繁地掃描。"
+  },
+  "cookies": {
+    "text": "經您同意後，我們會使用 Google Analytics 的 Cookie，了解有多少人造訪本網站以及閱讀了哪些頁面。擴充功能本身不含任何分析工具。",
+    "accept": "允許",
+    "decline": "拒絕",
+    "settings": "Cookie 設定"
   }
 }

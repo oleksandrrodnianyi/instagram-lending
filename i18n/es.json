@@ -157,5 +157,11 @@
     "termsLink": "Términos",
     "refundLink": "Política de reembolso",
     "tos": "La recopilación automática de datos puede ir en contra de las condiciones de Instagram. Úsala en tus propios perfiles y no escanees con demasiada frecuencia."
+  },
+  "cookies": {
+    "text": "Con tu permiso, usamos cookies de Google Analytics para saber cuántas personas visitan este sitio y qué páginas leen. La extensión en sí no incluye analítica.",
+    "accept": "Permitir",
+    "decline": "Rechazar",
+    "settings": "Configuración de cookies"
   }
 }
