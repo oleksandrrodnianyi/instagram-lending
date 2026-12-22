@@ -121,7 +121,7 @@
       "items": ["Sınırsız profil, gönderi ve tarama", "Instagram'ın döndürdüğü tüm beğeniler ve takipçiler", "Otomatik tarama, devam ve bildirimler", "Puanlama, kayıp ve gönderi analizi", "Profil karşılaştırma ve gruplar", "Raporlar, CSV ve JSON, notlar ve etiketler", "Gelecekteki tüm güncellemeler"],
       "btn": "Pro'yu $9.99'a al"
     },
-    "note": "<b>Pro için Polar ile ödeme bir sonraki güncellemede geliyor.</b> Ödemeden sonra uzantıya gireceğin bir lisans anahtarı alırsın. Free'de topladığın her şey yerinde kalır; sınırlar sadece kalkar."
+    "note": "<b>Pro için Paddle ile ödeme bir sonraki güncellemede geliyor.</b> Ödemeden sonra uzantıya gireceğin bir lisans anahtarı alırsın. Free'de topladığın her şey yerinde kalır; sınırlar sadece kalkar."
   },
   "install": {
     "h2": "Bir dakikada kurulum",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> bağımsız bir araçtır. Instagram, Meta Platforms veya Google ile bağlantılı değildir; onlar tarafından onaylanmamış veya desteklenmemiştir. Instagram, Meta Platforms, Inc.'in ticari markasıdır.",
     "privacyLink": "Gizlilik politikası",
+    "termsLink": "Koşullar",
+    "refundLink": "İade politikası",
     "tos": "Otomatik veri toplama Instagram'ın koşullarına aykırı olabilir. Kendi profillerin için kullan ve çok sık tarama yapma."
   }
 }

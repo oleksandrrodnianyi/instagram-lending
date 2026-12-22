@@ -121,7 +121,7 @@
       "items": ["Neomezeně profilů, příspěvků a skenů", "Všechny lajky a sledující, které Instagram vrátí", "Automatický sken, navázání a oznámení", "Skóre, odchody a analýza příspěvků", "Porovnání profilů a skupiny", "Reporty, CSV a JSON, poznámky a štítky", "Všechny budoucí aktualizace"],
       "btn": "Získat Pro za $9.99"
     },
-    "note": "<b>Platba za Pro přes Polar přijde v příští aktualizaci.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
+    "note": "<b>Platba za Pro přes Paddle přijde v příští aktualizaci.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
   },
   "install": {
     "h2": "Instalace za minutu",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> je nezávislý nástroj. Není spojen s Instagramem, Meta Platforms ani Googlem, ani jimi schválen či sponzorován. Instagram je ochranná známka společnosti Meta Platforms, Inc.",
     "privacyLink": "Zásady ochrany osobních údajů",
+    "termsLink": "Podmínky",
+    "refundLink": "Vrácení peněz",
     "tos": "Automatický sběr dat může odporovat podmínkám Instagramu. Používejte ho pro své profily a neskenujte příliš často."
   }
 }

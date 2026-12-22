@@ -121,7 +121,7 @@
       "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, CSV e JSON, notas e tags", "Todas as atualizações futuras"],
       "btn": "Garantir o Pro por $9.99"
     },
-    "note": "<b>O pagamento do Pro via Polar chega na próxima atualização.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
+    "note": "<b>O pagamento do Pro via Paddle chega na próxima atualização.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
   },
   "install": {
     "h2": "Instale em um minuto",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> é uma ferramenta independente. Não é afiliada, endossada nem patrocinada pelo Instagram, pela Meta Platforms ou pelo Google. Instagram é uma marca registrada da Meta Platforms, Inc.",
     "privacyLink": "Política de privacidade",
+    "termsLink": "Termos",
+    "refundLink": "Política de reembolso",
     "tos": "A coleta automática de dados pode contrariar os termos do Instagram. Use em seus próprios perfis e não faça varreduras com frequência demais."
   }
 }

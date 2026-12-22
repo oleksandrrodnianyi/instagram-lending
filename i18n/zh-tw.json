@@ -272,7 +272,7 @@
       ],
       "btn": "以 $9.99 取得 Pro"
     },
-    "note": "<b>透過 Polar 付款購買 Pro 將在下次更新推出。</b>付款後你會收到授權金鑰，輸入到擴充功能即可。在 Free 版收集的資料會全部保留，只是限制會解除。"
+    "note": "<b>透過 Paddle 付款購買 Pro 將在下次更新推出。</b>付款後你會收到授權金鑰，輸入到擴充功能即可。在 Free 版收集的資料會全部保留，只是限制會解除。"
   },
   "install": {
     "h2": "一分鐘完成安裝",
@@ -333,6 +333,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> 是獨立工具，與 Instagram、Meta Platforms 或 Google 無關，也未獲其認可或贊助。Instagram 是 Meta Platforms, Inc. 的商標。",
     "privacyLink": "隱私權政策",
+    "termsLink": "條款",
+    "refundLink": "退款政策",
     "tos": "自動收集資料可能違反 Instagram 的使用條款。請用於你自己的個人檔案，並避免過於頻繁地掃描。"
   }
 }

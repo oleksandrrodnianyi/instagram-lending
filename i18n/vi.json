@@ -121,7 +121,7 @@
       "items": ["Không giới hạn hồ sơ, bài đăng và lượt quét", "Mọi lượt thích và người theo dõi mà Instagram trả về", "Quét tự động, tiếp tục và thông báo", "Chấm điểm, rời bỏ và phân tích bài đăng", "So sánh hồ sơ và nhóm", "Báo cáo, CSV và JSON, ghi chú và thẻ", "Mọi bản cập nhật trong tương lai"],
       "btn": "Mua Pro với giá $9.99"
     },
-    "note": "<b>Thanh toán Pro qua Polar sẽ có trong bản cập nhật tới.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
+    "note": "<b>Thanh toán Pro qua Paddle sẽ có trong bản cập nhật tới.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
   },
   "install": {
     "h2": "Cài đặt trong một phút",
@@ -152,6 +152,8 @@
   "footer": {
     "disclaimer": "<b>Likes Scanner for Instagram</b> là công cụ độc lập. Công cụ không liên kết, không được chứng thực hay tài trợ bởi Instagram, Meta Platforms hoặc Google. Instagram là nhãn hiệu của Meta Platforms, Inc.",
     "privacyLink": "Chính sách quyền riêng tư",
+    "termsLink": "Điều khoản",
+    "refundLink": "Chính sách hoàn tiền",
     "tos": "Việc thu thập dữ liệu tự động có thể vi phạm điều khoản của Instagram. Hãy dùng cho hồ sơ của chính bạn và đừng quét quá thường xuyên."
   }
 }

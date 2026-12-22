@@ -269,7 +269,7 @@ ${css}
 <footer>
   <div class="in">
     <p>${t.footer.disclaimer}</p>
-    <p><a href="${privacyUrl}">${t.footer.privacyLink}</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a></p>
+    <p><a href="${privacyUrl}">${t.footer.privacyLink}</a> · <a href="/terms">${t.footer.termsLink}</a> · <a href="/refund">${t.footer.refundLink}</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a></p>
     <p>${t.footer.tos}</p>
     <p class="langs">${langFoot}</p>
   </div>
