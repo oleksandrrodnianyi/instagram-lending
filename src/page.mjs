@@ -1,6 +1,8 @@
 // Landing page template. `t` is the dictionary from i18n/<code>.json (text may contain trusted HTML).
 const C = { core: 'var(--core)', warm: 'var(--warm)', new: 'var(--new)', sleep: 'var(--sleep)', gone: 'var(--gone)' };
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Chrome Web Store listing (published 22.12.2026). Every install button points here.
+export const STORE = 'https://chromewebstore.google.com/detail/ilmhmgfefpmiljphmcceokedmkjdoinc';
 const strip = s => String(s).replace(/<[^>]+>/g, '');
 
 export function renderPage({ t, css, locale, url, alternates, languages, privacyUrl, home, site }) {
@@ -44,6 +46,7 @@ export function renderPage({ t, css, locale, url, alternates, languages, privacy
     '@context': 'https://schema.org', '@type': 'SoftwareApplication',
     name: 'Likes Scanner for Instagram', applicationCategory: 'BrowserApplication', operatingSystem: 'Chrome',
     description: t.meta.description, url, inLanguage: locale.hreflang,
+    downloadUrl: STORE, installUrl: STORE,
     offers: [
       { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
       { '@type': 'Offer', name: 'Pro', price: '9.99', priceCurrency: 'USD' }],
@@ -106,7 +109,7 @@ ${css}
         <summary aria-label="${attr(t.ui.language)}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>${current.code.split('-')[0].toUpperCase()}</summary>
         <ul>${langMenu}</ul>
       </details>
-      <a class="btn b1" href="#install">${t.nav.install}</a>
+      <a class="btn b1" href="${STORE}" target="_blank" rel="noopener">${t.nav.install}</a>
     </div>
   </div>
 </nav>
@@ -118,7 +121,7 @@ ${css}
       <h1>${t.hero.h1}</h1>
       <p class="lead">${t.hero.lead}</p>
       <div class="row">
-        <a class="btn b1" href="#install">${t.hero.cta1}</a>
+        <a class="btn b1" href="${STORE}" target="_blank" rel="noopener">${t.hero.cta1}</a>
         <a class="btn b2" href="#how">${t.hero.cta2}</a>
       </div>
       <ul class="ticks">${li(t.hero.ticks)}</ul>
@@ -219,7 +222,7 @@ ${css}
         <p class="price"><b>$0</b></p>
         <p class="lim">${t.plans.free.lim}</p>
         <ul>${li(t.plans.free.items)}</ul>
-        <a class="btn b2" href="#install">${t.plans.free.btn}</a>
+        <a class="btn b2" href="${STORE}" target="_blank" rel="noopener">${t.plans.free.btn}</a>
       </div>
       <div class="pl hot">
         <span class="tag">${t.plans.pro.tag}</span>
@@ -227,7 +230,7 @@ ${css}
         <p class="price"><s>$29.99</s> <b>$9.99</b> <span>${t.plans.pro.once}</span></p>
         <p class="lim">${t.plans.pro.lim}</p>
         <ul>${li(t.plans.pro.items)}</ul>
-        <a class="btn b1" href="#install">${t.plans.pro.btn}</a>
+        <a class="btn b1" href="${STORE}" target="_blank" rel="noopener">${t.plans.pro.btn}</a>
       </div>
     </div>
     <p class="note">${t.plans.note}</p>
@@ -239,6 +242,7 @@ ${css}
     <div>
       <h2>${t.install.h2}</h2>
       <p class="lead" style="margin-top:18px">${t.install.lead}</p>
+      <div class="row" style="margin-top:22px"><a class="btn b1" href="${STORE}" target="_blank" rel="noopener">${t.hero.cta1}</a></div>
     </div>
     <ol class="inst">${inst}</ol>
   </div>
@@ -257,7 +261,7 @@ ${css}
       <h2>${t.cta.h2}</h2>
       <p>${t.cta.p}</p>
     </div>
-    <a class="btn" href="#install">${t.cta.btn}</a>
+    <a class="btn" href="${STORE}" target="_blank" rel="noopener">${t.cta.btn}</a>
   </div>
 </section>
 </main>

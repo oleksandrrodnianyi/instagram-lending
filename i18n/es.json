@@ -121,15 +121,15 @@
       "items": ["Perfiles, publicaciones y escaneos ilimitados", "Todos los likes y seguidores que devuelve Instagram", "Escaneo automático, reanudación y notificaciones", "Puntuación, bajas y análisis de publicaciones", "Comparación de perfiles y grupos", "Informes, CSV y JSON, notas y etiquetas", "Todas las actualizaciones futuras"],
       "btn": "Obtener Pro por $9.99"
     },
-    "note": "<b>El pago con Polar se abrirá junto con el lanzamiento en Chrome Web Store.</b> Tras pagar recibirás una clave de licencia para introducir en la extensión. Todo lo que hayas recopilado en Free se conserva; simplemente desaparecen los límites."
+    "note": "<b>El pago de Pro mediante Polar llega en la próxima actualización.</b> Tras pagar recibirás una clave de licencia para introducir en la extensión. Todo lo que hayas recopilado en Free se conserva; simplemente desaparecen los límites."
   },
   "install": {
     "h2": "Se instala en un minuto",
-    "lead": "Por ahora la extensión se distribuye como archivo comprimido y se instala en modo desarrollador. Al actualizar, elige la misma carpeta de antes y pulsa ⟳ para conservar todos los perfiles guardados.",
+    "lead": "Likes Scanner está en Chrome Web Store. Se instala con un clic: las actualizaciones llegan solas y tus perfiles guardados se conservan.",
     "steps": [
-      ["Descomprime el archivo ZIP", "En cualquier carpeta permanente que no vayas a borrar."],
-      ["Abre la página de extensiones", "Escribe <code>chrome://extensions</code> y activa el «Modo de desarrollador» arriba a la derecha."],
-      ["Carga la extensión descomprimida", "Selecciona la carpeta que contiene <code>manifest.json</code>."],
+      ["Abre la página de Chrome Web Store", "Cualquier botón «Añadir a Chrome» de este sitio lleva allí."],
+      ["Haz clic en «Añadir a Chrome»", "Confirma la instalación. Fija el icono con el botón del rompecabezas en la barra de herramientas."],
+      ["Inicia sesión en Instagram", "En el mismo Chrome, como siempre. La extensión nunca pide tu contraseña."],
       ["Haz clic en el icono de la extensión", "Se abrirá el escáner. Pega el enlace de un perfil y pulsa «Escanear»."]
     ]
   },
@@ -141,7 +141,7 @@
       ["¿Por qué faltan likes en algunas publicaciones?", "En publicaciones ajenas, Instagram en la web devuelve unos 100 nombres. El resto no se puede obtener ni en la web ni con la extensión. Esas publicaciones se marcan y sus conclusiones reciben el estado «probable»."],
       ["¿Se incluyen vídeos y Reels?", "Todavía no: se analizan fotos y carruseles de fotos. Los vídeos y Reels se omiten."],
       ["¿Funciona el escaneo automático con Chrome cerrado?", "No. El escaneo automático revisa la programación cada 30 minutos mientras Chrome está abierto y analiza un perfil por ejecución en una pestaña en segundo plano que se cierra sola."],
-      ["¿Perderé datos al actualizar?", "Instala la nueva versión en la misma carpeta y pulsa ⟳ en la página de extensiones. Antes de actualizar puedes descargar una copia completa en JSON desde «Ajustes» → «Almacenamiento»."]
+      ["¿Perderé datos al actualizar?", "No. Chrome Web Store actualiza la extensión automáticamente y tus datos se conservan. Si antes usabas la versión en archivo, descarga allí una copia JSON en «Settings» → «Storage» e impórtala en la versión de la tienda."]
     ]
   },
   "cta": {

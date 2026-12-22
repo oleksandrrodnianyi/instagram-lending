@@ -132,15 +132,15 @@
       "items": ["Unlimited profiles, posts and scans", "Every liker and follower Instagram returns", "Auto-scan, resume and notifications", "Scoring, churn and post analytics", "Profile comparison and groups", "Reports, CSV and JSON, notes and tags", "All future updates"],
       "btn": "Get Pro for $9.99"
     },
-    "note": "<b>Payment via Polar opens together with the Chrome Web Store release.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying."
+    "note": "<b>Payment via Polar for Pro is coming in the next update.</b> After paying you'll get a license key to enter in the extension. Everything you collected on Free stays in place; the limits simply stop applying."
   },
   "install": {
     "h2": "Install in a minute",
-    "lead": "For now the extension is distributed as an archive and installed in developer mode. When updating, choose the same folder as before and press ⟳ so that all saved profiles stay in place.",
+    "lead": "Likes Scanner is in the Chrome Web Store. Install it in one click: updates arrive automatically and your saved profiles stay in place.",
     "steps": [
-      ["Unzip the archive", "Into any permanent folder you won't delete."],
-      ["Open the extensions page", "Type <code>chrome://extensions</code> and turn on “Developer mode” in the top right corner."],
-      ["Load the unpacked extension", "Select the folder that contains <code>manifest.json</code>."],
+      ["Open the Chrome Web Store page", "Any “Add to Chrome” button on this site leads there."],
+      ["Click “Add to Chrome”", "Confirm the installation. Pin the icon using the puzzle button in the toolbar."],
+      ["Log in to Instagram", "In the same Chrome, as usual. The extension never asks for your password."],
       ["Click the extension icon", "The scanner page opens. Paste a profile link and press “Scan”."]
     ]
   },
@@ -152,7 +152,7 @@
       ["Why are some likers missing on certain posts?", "For other people's posts, Instagram on the web returns about 100 names. The rest can't be retrieved either on the website or through the extension. Such posts are flagged, and conclusions based on them get the “likely” status."],
       ["Are videos and Reels included?", "Not yet: photos and photo carousels are scanned. Videos and Reels are skipped."],
       ["Does auto-scan work when Chrome is closed?", "No. Auto-scan checks the schedule every 30 minutes while Chrome is open and scans one profile per run in a background tab that closes itself."],
-      ["Will I lose data when updating?", "Install the new version into the same folder and press ⟳ on the extensions page. Before updating you can download a full JSON backup under “Settings” → “Storage”."]
+      ["Will I lose data when updating?", "No. The Chrome Web Store updates the extension automatically and your data stays in place. If you used the archive version before, download a JSON backup there under “Settings” → “Storage” and import it into the store version."]
     ]
   },
   "cta": {

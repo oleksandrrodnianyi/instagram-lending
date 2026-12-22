@@ -121,15 +121,15 @@
       "items": ["Unbegrenzt Profile, Beiträge und Scans", "Alle Likes und Follower, die Instagram liefert", "Autoscan, Fortsetzen und Benachrichtigungen", "Scoring, Abwanderung und Beitragsanalyse", "Profilvergleich und Gruppen", "Berichte, CSV und JSON, Notizen und Tags", "Alle künftigen Updates"],
       "btn": "Pro für $9.99 holen"
     },
-    "note": "<b>Die Zahlung über Polar startet zusammen mit dem Release im Chrome Web Store.</b> Nach dem Kauf erhältst du einen Lizenzschlüssel, den du in der Erweiterung eingibst. Alles, was du mit Free gesammelt hast, bleibt erhalten; die Limits fallen einfach weg."
+    "note": "<b>Die Pro-Zahlung über Polar kommt mit dem nächsten Update.</b> Nach dem Kauf erhältst du einen Lizenzschlüssel, den du in der Erweiterung eingibst. Alles, was du mit Free gesammelt hast, bleibt erhalten; die Limits fallen einfach weg."
   },
   "install": {
     "h2": "In einer Minute installiert",
-    "lead": "Vorerst wird die Erweiterung als Archiv verteilt und im Entwicklermodus installiert. Wähle beim Update denselben Ordner wie zuvor und klicke auf ⟳, damit alle gespeicherten Profile erhalten bleiben.",
+    "lead": "Likes Scanner ist im Chrome Web Store. Installation mit einem Klick: Updates kommen automatisch und deine gespeicherten Profile bleiben erhalten.",
     "steps": [
-      ["ZIP-Archiv entpacken", "In einen dauerhaften Ordner, den du nicht löschst."],
-      ["Erweiterungsseite öffnen", "Gib <code>chrome://extensions</code> ein und aktiviere oben rechts den „Entwicklermodus“."],
-      ["Entpackte Erweiterung laden", "Wähle den Ordner mit der Datei <code>manifest.json</code>."],
+      ["Chrome-Web-Store-Seite öffnen", "Jeder „Zu Chrome hinzufügen“-Button auf dieser Seite führt dorthin."],
+      ["Auf „Zu Chrome hinzufügen“ klicken", "Installation bestätigen. Das Symbol über den Puzzle-Button in der Symbolleiste anpinnen."],
+      ["Bei Instagram anmelden", "Im selben Chrome, wie gewohnt. Die Erweiterung fragt nie nach deinem Passwort."],
       ["Auf das Erweiterungssymbol klicken", "Die Scanner-Seite öffnet sich. Füge einen Profil-Link ein und klicke auf „Scannen“."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Warum fehlen bei manchen Beiträgen Likes?", "Bei fremden Beiträgen liefert Instagram im Web etwa 100 Namen. Die übrigen lassen sich weder auf der Website noch über die Erweiterung abrufen. Solche Beiträge werden markiert, und Aussagen dazu erhalten den Status „wahrscheinlich“."],
       ["Werden Videos und Reels berücksichtigt?", "Noch nicht: Gescannt werden Fotos und Foto-Karussells. Videos und Reels werden übersprungen."],
       ["Funktioniert der Autoscan bei geschlossenem Chrome?", "Nein. Der Autoscan prüft den Zeitplan alle 30 Minuten, solange Chrome geöffnet ist, und scannt pro Durchlauf ein Profil in einem Hintergrund-Tab, der sich selbst schließt."],
-      ["Verliere ich bei einem Update Daten?", "Installiere die neue Version in denselben Ordner und klicke auf der Erweiterungsseite auf ⟳. Vor dem Update kannst du unter „Einstellungen“ → „Speicher“ eine vollständige JSON-Sicherung herunterladen."]
+      ["Verliere ich bei einem Update Daten?", "Nein. Der Chrome Web Store aktualisiert die Erweiterung automatisch, deine Daten bleiben erhalten. Wenn du vorher die Archiv-Version genutzt hast, lade dort unter „Settings“ → „Storage“ ein JSON-Backup herunter und importiere es in die Store-Version."]
     ]
   },
   "cta": {

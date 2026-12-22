@@ -121,15 +121,15 @@
       "items": ["Không giới hạn hồ sơ, bài đăng và lượt quét", "Mọi lượt thích và người theo dõi mà Instagram trả về", "Quét tự động, tiếp tục và thông báo", "Chấm điểm, rời bỏ và phân tích bài đăng", "So sánh hồ sơ và nhóm", "Báo cáo, CSV và JSON, ghi chú và thẻ", "Mọi bản cập nhật trong tương lai"],
       "btn": "Mua Pro với giá $9.99"
     },
-    "note": "<b>Thanh toán qua Polar sẽ mở cùng lúc với bản phát hành trên Chrome Web Store.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
+    "note": "<b>Thanh toán Pro qua Polar sẽ có trong bản cập nhật tới.</b> Sau khi thanh toán, bạn sẽ nhận một khóa giấy phép để nhập vào tiện ích. Mọi dữ liệu thu thập ở bản Free vẫn được giữ nguyên; chỉ là các giới hạn không còn nữa."
   },
   "install": {
     "h2": "Cài đặt trong một phút",
-    "lead": "Hiện tại tiện ích được phát hành dưới dạng tệp nén và cài ở chế độ nhà phát triển. Khi cập nhật, hãy chọn đúng thư mục như trước và nhấn ⟳ để giữ nguyên mọi hồ sơ đã lưu.",
+    "lead": "Likes Scanner đã có trên Chrome Web Store. Cài đặt chỉ với một cú nhấp: bản cập nhật tự động đến và các hồ sơ đã lưu vẫn được giữ nguyên.",
     "steps": [
-      ["Giải nén tệp ZIP", "Vào một thư mục cố định mà bạn sẽ không xóa."],
-      ["Mở trang tiện ích", "Gõ <code>chrome://extensions</code> và bật “Chế độ dành cho nhà phát triển” ở góc trên bên phải."],
-      ["Tải tiện ích đã giải nén", "Chọn thư mục chứa <code>manifest.json</code>."],
+      ["Mở trang Chrome Web Store", "Mọi nút “Thêm vào Chrome” trên trang này đều dẫn đến đó."],
+      ["Nhấp “Thêm vào Chrome”", "Xác nhận cài đặt. Ghim biểu tượng bằng nút mảnh ghép trên thanh công cụ."],
+      ["Đăng nhập Instagram", "Trong cùng Chrome, như bình thường. Tiện ích không bao giờ hỏi mật khẩu của bạn."],
       ["Nhấp vào biểu tượng tiện ích", "Trang công cụ quét sẽ mở. Dán liên kết hồ sơ và nhấn “Quét”."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Vì sao một số bài không hiện đủ người thích?", "Với bài của người khác, Instagram trên web chỉ trả về khoảng 100 tên. Phần còn lại không thể lấy được, cả trên trang web lẫn qua tiện ích. Những bài như vậy được đánh dấu, và kết luận dựa trên chúng mang trạng thái “có thể”."],
       ["Video và Reels có được tính không?", "Chưa: chỉ quét ảnh và băng chuyền ảnh. Video và Reels được bỏ qua."],
       ["Quét tự động có chạy khi đóng Chrome không?", "Không. Quét tự động kiểm tra lịch mỗi 30 phút khi Chrome đang mở và mỗi lần quét một hồ sơ trong một tab nền tự đóng lại."],
-      ["Tôi có mất dữ liệu khi cập nhật không?", "Hãy cài phiên bản mới vào cùng thư mục và nhấn ⟳ trên trang tiện ích. Trước khi cập nhật, bạn có thể tải bản sao lưu JSON đầy đủ trong “Cài đặt” → “Bộ nhớ”."]
+      ["Tôi có mất dữ liệu khi cập nhật không?", "Không. Chrome Web Store tự động cập nhật tiện ích và dữ liệu của bạn vẫn được giữ nguyên. Nếu trước đây bạn dùng bản lưu trữ, hãy tải bản sao lưu JSON ở đó trong “Settings” → “Storage” rồi nhập vào bản trên cửa hàng."]
     ]
   },
   "cta": {

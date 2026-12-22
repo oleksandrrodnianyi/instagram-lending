@@ -121,15 +121,15 @@
       "items": ["Neomezeně profilů, příspěvků a skenů", "Všechny lajky a sledující, které Instagram vrátí", "Automatický sken, navázání a oznámení", "Skóre, odchody a analýza příspěvků", "Porovnání profilů a skupiny", "Reporty, CSV a JSON, poznámky a štítky", "Všechny budoucí aktualizace"],
       "btn": "Získat Pro za $9.99"
     },
-    "note": "<b>Platba přes Polar se spustí spolu s vydáním v Chrome Web Store.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
+    "note": "<b>Platba za Pro přes Polar přijde v příští aktualizaci.</b> Po zaplacení dostanete licenční klíč, který zadáte v rozšíření. Vše, co jste nasbírali ve Free, zůstane na místě, limity jen přestanou platit."
   },
   "install": {
     "h2": "Instalace za minutu",
-    "lead": "Zatím se rozšíření šíří jako archiv a instaluje se v režimu vývojáře. Při aktualizaci vyberte stejnou složku jako předtím a klikněte na ⟳, aby všechny uložené profily zůstaly na místě.",
+    "lead": "Likes Scanner je v Chrome Web Store. Instalace jedním kliknutím: aktualizace přicházejí samy a uložené profily zůstanou na místě.",
     "steps": [
-      ["Rozbalte archiv ZIP", "Do libovolné trvalé složky, kterou nebudete mazat."],
-      ["Otevřete stránku rozšíření", "Zadejte <code>chrome://extensions</code> a vpravo nahoře zapněte „Režim pro vývojáře“."],
-      ["Načtěte rozbalené rozšíření", "Vyberte složku se souborem <code>manifest.json</code>."],
+      ["Otevřete stránku v Chrome Web Store", "Vede tam každé tlačítko „Přidat do Chromu“ na tomto webu."],
+      ["Klikněte na „Přidat do Chromu“", "Potvrďte instalaci. Ikonu připněte tlačítkem dílku skládačky na panelu nástrojů."],
+      ["Přihlaste se do Instagramu", "Ve stejném Chromu, jako obvykle. Rozšíření nikdy nechce vaše heslo."],
       ["Klikněte na ikonu rozšíření", "Otevře se stránka skeneru. Vložte odkaz na profil a klikněte na „Skenovat“."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Proč u některých příspěvků chybí lajky?", "U cizích příspěvků Instagram na webu vrátí zhruba 100 jmen. Zbytek nelze získat na webu ani přes rozšíření. Takové příspěvky jsou označené a závěry z nich mají stav „pravděpodobné“."],
       ["Započítávají se videa a Reels?", "Zatím ne: skenují se fotky a fotokarusely. Videa a Reels se přeskakují."],
       ["Funguje automatický sken, když je Chrome zavřený?", "Ne. Automatický sken kontroluje plán každých 30 minut, dokud je Chrome otevřený, a při každém běhu naskenuje jeden profil v kartě na pozadí, která se sama zavře."],
-      ["Nepřijdu při aktualizaci o data?", "Nainstalujte novou verzi do stejné složky a na stránce rozšíření klikněte na ⟳. Před aktualizací si můžete stáhnout úplnou zálohu v JSON v sekci „Nastavení“ → „Úložiště“."]
+      ["Nepřijdu při aktualizaci o data?", "Ne. Chrome Web Store aktualizuje rozšíření automaticky a data zůstanou na místě. Pokud jste dříve používali verzi z archivu, stáhněte v ní zálohu JSON v „Settings“ → „Storage“ a naimportujte ji do verze z obchodu."]
     ]
   },
   "cta": {

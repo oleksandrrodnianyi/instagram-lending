@@ -121,15 +121,15 @@
       "items": ["Obegränsat antal profiler, inlägg och skanningar", "Alla gillningar och följare som Instagram returnerar", "Autoskanning, återupptagning och aviseringar", "Poäng, bortfall och inläggsanalys", "Jämför profiler och grupper", "Rapporter, CSV och JSON, anteckningar och taggar", "Alla framtida uppdateringar"],
       "btn": "Skaffa Pro för $9.99"
     },
-    "note": "<b>Betalning via Polar öppnar samtidigt som lanseringen i Chrome Web Store.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
+    "note": "<b>Betalning för Pro via Polar kommer i nästa uppdatering.</b> Efter betalningen får du en licensnyckel som du anger i tillägget. Allt du samlat in med Free finns kvar; gränserna slutar bara gälla."
   },
   "install": {
     "h2": "Installerat på en minut",
-    "lead": "Tills vidare distribueras tillägget som ett arkiv och installeras i utvecklarläge. När du uppdaterar väljer du samma mapp som tidigare och klickar på ⟳, så finns alla sparade profiler kvar.",
+    "lead": "Likes Scanner finns i Chrome Web Store. Installera med ett klick: uppdateringar kommer automatiskt och dina sparade profiler finns kvar.",
     "steps": [
-      ["Packa upp ZIP-arkivet", "Till en permanent mapp som du inte tar bort."],
-      ["Öppna sidan för tillägg", "Skriv <code>chrome://extensions</code> och slå på ”Utvecklarläge” uppe till höger."],
-      ["Läs in det uppackade tillägget", "Välj mappen som innehåller <code>manifest.json</code>."],
+      ["Öppna sidan i Chrome Web Store", "Alla ”Lägg till i Chrome”-knappar på den här webbplatsen leder dit."],
+      ["Klicka på ”Lägg till i Chrome”", "Bekräfta installationen. Fäst ikonen med pusselknappen i verktygsfältet."],
+      ["Logga in på Instagram", "I samma Chrome, som vanligt. Tillägget frågar aldrig efter ditt lösenord."],
       ["Klicka på tilläggets ikon", "Skannersidan öppnas. Klistra in en profillänk och klicka på ”Skanna”."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Varför saknas gillningar på vissa inlägg?", "För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”."],
       ["Räknas videor och Reels?", "Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över."],
       ["Fungerar autoskanning när Chrome är stängt?", "Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv."],
-      ["Förlorar jag data när jag uppdaterar?", "Installera den nya versionen i samma mapp och klicka på ⟳ på sidan för tillägg. Före uppdateringen kan du ladda ner en fullständig JSON-säkerhetskopia under ”Inställningar” → ”Lagring”."]
+      ["Förlorar jag data när jag uppdaterar?", "Nej. Chrome Web Store uppdaterar tillägget automatiskt och dina data finns kvar. Om du tidigare använde arkivversionen, ladda ner en JSON-säkerhetskopia där under ”Settings” → ”Storage” och importera den i butiksversionen."]
     ]
   },
   "cta": {

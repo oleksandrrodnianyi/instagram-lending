@@ -121,15 +121,15 @@
       "items": ["Perfis, posts e varreduras ilimitados", "Todas as curtidas e seguidores que o Instagram retorna", "Varredura automática, retomada e notificações", "Pontuação, perdas e análise de posts", "Comparação de perfis e grupos", "Relatórios, CSV e JSON, notas e tags", "Todas as atualizações futuras"],
       "btn": "Garantir o Pro por $9.99"
     },
-    "note": "<b>O pagamento via Polar será liberado junto com o lançamento na Chrome Web Store.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
+    "note": "<b>O pagamento do Pro via Polar chega na próxima atualização.</b> Depois de pagar, você recebe uma chave de licença para inserir na extensão. Tudo o que você coletou no Free continua lá; os limites simplesmente deixam de valer."
   },
   "install": {
     "h2": "Instale em um minuto",
-    "lead": "Por enquanto a extensão é distribuída como arquivo compactado e instalada no modo de desenvolvedor. Ao atualizar, escolha a mesma pasta de antes e clique em ⟳ para manter todos os perfis salvos.",
+    "lead": "O Likes Scanner está na Chrome Web Store. Instale com um clique: as atualizações chegam sozinhas e seus perfis salvos continuam no lugar.",
     "steps": [
-      ["Descompacte o arquivo ZIP", "Em qualquer pasta permanente que você não vá apagar."],
-      ["Abra a página de extensões", "Digite <code>chrome://extensions</code> e ative o “Modo do desenvolvedor” no canto superior direito."],
-      ["Carregue a extensão descompactada", "Selecione a pasta que contém <code>manifest.json</code>."],
+      ["Abra a página da Chrome Web Store", "Qualquer botão “Adicionar ao Chrome” deste site leva até lá."],
+      ["Clique em “Adicionar ao Chrome”", "Confirme a instalação. Fixe o ícone pelo botão de quebra-cabeça na barra de ferramentas."],
+      ["Entre no Instagram", "No mesmo Chrome, como sempre. A extensão nunca pede sua senha."],
       ["Clique no ícone da extensão", "A página do scanner abre. Cole o link de um perfil e clique em “Analisar”."]
     ]
   },
@@ -141,7 +141,7 @@
       ["Por que faltam curtidas em alguns posts?", "Em posts de outras pessoas, o Instagram na web retorna cerca de 100 nomes. O restante não pode ser obtido nem pelo site nem pela extensão. Esses posts são sinalizados, e as conclusões sobre eles recebem o status “provável”."],
       ["Vídeos e Reels entram na análise?", "Ainda não: são analisadas fotos e carrosséis de fotos. Vídeos e Reels são ignorados."],
       ["A varredura automática funciona com o Chrome fechado?", "Não. Ela verifica o agendamento a cada 30 minutos enquanto o Chrome está aberto e analisa um perfil por vez em uma aba em segundo plano que se fecha sozinha."],
-      ["Vou perder dados ao atualizar?", "Instale a nova versão na mesma pasta e clique em ⟳ na página de extensões. Antes de atualizar, você pode baixar um backup completo em JSON em “Configurações” → “Armazenamento”."]
+      ["Vou perder dados ao atualizar?", "Não. A Chrome Web Store atualiza a extensão automaticamente e seus dados continuam no lugar. Se você usava a versão em arquivo, baixe lá um backup JSON em “Settings” → “Storage” e importe-o na versão da loja."]
     ]
   },
   "cta": {
