@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Allt du behöver för att arbeta med din publik",
+    "h2": "Vad du kan få veta om din publik",
     "items": [
       ["Personkort", "Hur många inlägg av hur många de gillat, första och senaste gillning, missade i rad, trend, miniatyrer, taggar och en anteckning."],
       ["Bortfall", "Vem som slutade gilla, efter vilket inlägg flest lämnade och vem som kom tillbaka."],
@@ -139,6 +139,7 @@
       ["Är det säkert för mitt konto?", "Tillägget gör samma förfrågningar som webbplatsen när du öppnar en profil och fönstret ”Gillamarkeringar”, med pauser emellan. Ändå kan all automatisk insamling strida mot Instagrams villkor, så skanna inte för ofta. Om Instagram begränsar dig stannar skannern själv i 6–24 timmar."],
       ["Måste jag ange användarnamn och lösenord?", "Nej. Du behöver bara vara inloggad på Instagram i samma Chrome. Tillägget ser aldrig ditt lösenord."],
       ["Vilka data läser tillägget?", "Bara det som Instagram redan visar i ditt eget konto: inlägg, gillanden samt listor över följare och följda. Det kringgår inte privata profiler och samlar inte in lösenord. Data lagras i din webbläsare; vi tar inte emot eller säljer dem."],
+      ["Skickar det meddelanden, gillar eller följer åt mig?", "Nej. Tillägget läser och visar bara data. Det kan inte skicka meddelanden, gilla, kommentera eller följa och samlar inte in e-postadresser eller telefonnummer. Använd inte listorna för oönskade meddelanden."],
       ["Varför saknas gillningar på vissa inlägg?", "För andras inlägg returnerar Instagram på webben ungefär 100 namn. Resten går inte att hämta, varken på webbplatsen eller via tillägget. Sådana inlägg markeras och slutsatser om dem får statusen ”troligt”."],
       ["Räknas videor och Reels?", "Inte än: foton och fotokaruseller skannas. Videor och Reels hoppas över."],
       ["Fungerar autoskanning när Chrome är stängt?", "Nej. Autoskanningen kontrollerar schemat var 30:e minut medan Chrome är öppet och skannar en profil per körning i en bakgrundsflik som stänger sig själv."],

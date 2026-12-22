@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Tot ce îți trebuie ca să lucrezi cu publicul",
+    "h2": "Ce poți afla despre publicul tău",
     "items": [
       ["Fișa persoanei", "Câte postări a apreciat din câte, prima și ultima apreciere, seria de ratări, tendința, miniaturi, etichete și o notă."],
       ["Pierderi", "Cine a încetat să aprecieze, după ce postare au plecat cei mai mulți și cine a revenit."],
@@ -139,6 +139,7 @@
       ["Este sigur pentru contul meu?", "Extensia face aceleași cereri ca site-ul atunci când deschizi un profil și fereastra „Aprecieri”, cu pauze între ele. Totuși, orice colectare automată poate contraveni termenilor Instagram, așa că nu scana prea des. Dacă Instagram aplică o limită, scanerul se oprește singur pentru 6–24 de ore."],
       ["Trebuie să introduc utilizatorul și parola?", "Nu. Ajunge să fii conectat la Instagram în același Chrome. Extensia nu îți vede niciodată parola."],
       ["Ce date citește extensia?", "Doar ceea ce Instagram îți arată deja în propriul cont: postări, aprecieri și listele de urmăritori și urmăriți. Nu ocolește profilurile private și nu colectează parole. Datele sunt stocate în browserul tău; noi nu le primim și nu le vindem."],
+      ["Trimite mesaje, dă aprecieri sau urmărește conturi în locul meu?", "Nu. Extensia doar citește și afișează date. Nu poate trimite mesaje, aprecia, comenta sau urmări conturi și nu colectează e-mailuri sau numere de telefon. Nu folosi listele ei pentru mesaje nesolicitate."],
       ["De ce lipsesc aprecieri la unele postări?", "La postările altora, Instagram pe web returnează aproximativ 100 de nume. Restul nu pot fi obținute nici pe site, nici prin extensie. Aceste postări sunt marcate, iar concluziile bazate pe ele primesc statusul „probabil”."],
       ["Sunt incluse videoclipurile și Reels?", "Încă nu: se scanează fotografiile și caruselele foto. Videoclipurile și Reels sunt omise."],
       ["Funcționează scanarea automată cu Chrome închis?", "Nu. Scanarea automată verifică programul la fiecare 30 de minute cât timp Chrome e deschis și scanează câte un profil, într-o filă de fundal care se închide singură."],

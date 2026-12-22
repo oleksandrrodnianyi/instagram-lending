@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Alles, was du für die Arbeit mit deiner Community brauchst",
+    "h2": "Was du über deine Community erfahren kannst",
     "items": [
       ["Personenkarte", "Wie viele Beiträge von wie vielen geliked, erster und letzter Like, Serie ohne Like, Trend, Miniaturansichten, Tags und Notiz."],
       ["Abwanderung", "Wer nicht mehr liked, nach welchem Beitrag die meisten gegangen sind und wer zurückgekommen ist."],
@@ -139,6 +139,7 @@
       ["Ist das sicher für meinen Account?", "Die Erweiterung stellt dieselben Anfragen wie die Website, wenn du ein Profil und das Fenster „Gefällt mir“ öffnest, und macht Pausen dazwischen. Trotzdem kann jede automatisierte Erfassung gegen die Nutzungsbedingungen von Instagram verstoßen, also scanne nicht zu oft. Bei einem Limit durch Instagram stoppt der Scanner selbstständig für 6–24 Stunden."],
       ["Muss ich Login und Passwort eingeben?", "Nein. Du musst nur im selben Chrome bei Instagram angemeldet sein. Die Erweiterung sieht dein Passwort nie."],
       ["Welche Daten liest die Erweiterung?", "Nur das, was Instagram dir in deinem eigenen Konto ohnehin zeigt: Beiträge, Likes sowie Follower- und Gefolgt-Listen. Sie umgeht keine privaten Profile und sammelt keine Passwörter. Die Daten liegen in deinem Browser; wir erhalten und verkaufen sie nicht."],
+      ["Verschickt sie Nachrichten, likt oder folgt sie für mich?", "Nein. Die Erweiterung liest und zeigt nur Daten. Sie kann keine Nachrichten senden, nicht liken, kommentieren oder folgen und sammelt keine E-Mail-Adressen oder Telefonnummern. Nutze ihre Listen nicht für unerwünschte Nachrichten."],
       ["Warum fehlen bei manchen Beiträgen Likes?", "Bei fremden Beiträgen liefert Instagram im Web etwa 100 Namen. Die übrigen lassen sich weder auf der Website noch über die Erweiterung abrufen. Solche Beiträge werden markiert, und Aussagen dazu erhalten den Status „wahrscheinlich“."],
       ["Werden Videos und Reels berücksichtigt?", "Noch nicht: Gescannt werden Fotos und Foto-Karussells. Videos und Reels werden übersprungen."],
       ["Funktioniert der Autoscan bei geschlossenem Chrome?", "Nein. Der Autoscan prüft den Zeitplan alle 30 Minuten, solange Chrome geöffnet ist, und scannt pro Durchlauf ein Profil in einem Hintergrund-Tab, der sich selbst schließt."],

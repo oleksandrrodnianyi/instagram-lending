@@ -75,7 +75,7 @@
     ]
   },
   "features": {
-    "h2": "Tutto ciò che serve per lavorare con il tuo pubblico",
+    "h2": "Cosa puoi sapere del tuo pubblico",
     "items": [
       ["Scheda persona", "Quanti post ha apprezzato su quanti, primo e ultimo like, serie senza like, tendenza, miniature, tag e nota."],
       ["Abbandoni", "Chi ha smesso di mettere like, dopo quale post se n'è andata più gente e chi è tornato."],
@@ -139,6 +139,7 @@
       ["È sicuro per il mio account?", "L'estensione fa le stesse richieste che fa il sito quando apri un profilo e la finestra «Mi piace», con pause tra una e l'altra. Tuttavia qualsiasi raccolta automatica può violare le condizioni di Instagram, quindi non scansionare troppo spesso. Se Instagram applica un limite, lo scanner si ferma da solo per 6–24 ore."],
       ["Devo inserire nome utente e password?", "No. Basta aver effettuato l'accesso a Instagram nello stesso Chrome. L'estensione non vede mai la tua password."],
       ["Quali dati legge l'estensione?", "Solo ciò che Instagram ti mostra già nel tuo account: post, Mi piace, elenchi di follower e seguiti. Non aggira i profili privati e non raccoglie password. I dati restano nel tuo browser; noi non li riceviamo e non li vendiamo."],
+      ["Invia messaggi, mette Mi piace o segue account al posto mio?", "No. L'estensione si limita a leggere e mostrare i dati. Non può inviare messaggi, mettere Mi piace, commentare o seguire account e non raccoglie e-mail né numeri di telefono. Non usare i suoi elenchi per messaggi indesiderati."],
       ["Perché in alcuni post mancano dei like?", "Per i post altrui, Instagram sul web restituisce circa 100 nomi. Gli altri non si possono ottenere né sul sito né con l'estensione. Questi post vengono segnalati e le relative conclusioni ricevono lo stato «probabile»."],
       ["Video e Reels sono inclusi?", "Non ancora: vengono analizzati foto e caroselli di foto. Video e Reels vengono saltati."],
       ["La scansione automatica funziona con Chrome chiuso?", "No. Controlla la pianificazione ogni 30 minuti mentre Chrome è aperto e scansiona un profilo per volta in una scheda in background che si chiude da sola."],
