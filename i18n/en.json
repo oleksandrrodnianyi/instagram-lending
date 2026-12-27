@@ -168,5 +168,11 @@
     "termsLink": "Terms",
     "refundLink": "Refund policy",
     "tos": "Automated data collection may conflict with Instagram's terms. Use it for your own profiles and don't run scans too often."
+  },
+  "cookies": {
+    "text": "With your permission we use Google Analytics cookies to see how many people visit this site and which pages they read. The extension itself has no analytics.",
+    "accept": "Allow",
+    "decline": "Decline",
+    "settings": "Cookie settings"
   }
 }

@@ -157,5 +157,11 @@
     "termsLink": "Termos",
     "refundLink": "Política de reembolso",
     "tos": "A coleta automática de dados pode contrariar os termos do Instagram. Use em seus próprios perfis e não faça varreduras com frequência demais."
+  },
+  "cookies": {
+    "text": "Com sua permissão, usamos cookies do Google Analytics para saber quantas pessoas visitam este site e quais páginas leem. A extensão em si não tem nenhuma ferramenta de análise.",
+    "accept": "Permitir",
+    "decline": "Recusar",
+    "settings": "Configurações de cookies"
   }
 }

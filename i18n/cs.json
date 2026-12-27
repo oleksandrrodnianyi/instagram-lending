@@ -157,5 +157,11 @@
     "termsLink": "Podmínky",
     "refundLink": "Vrácení peněz",
     "tos": "Automatický sběr dat může odporovat podmínkám Instagramu. Používejte ho pro své profily a neskenujte příliš často."
+  },
+  "cookies": {
+    "text": "S vaším souhlasem používáme soubory cookie Google Analytics, abychom věděli, kolik lidí tento web navštěvuje a které stránky čtou. Samotné rozšíření žádnou analytiku neobsahuje.",
+    "accept": "Povolit",
+    "decline": "Odmítnout",
+    "settings": "Nastavení cookies"
   }
 }

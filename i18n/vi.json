@@ -157,5 +157,11 @@
     "termsLink": "Điều khoản",
     "refundLink": "Chính sách hoàn tiền",
     "tos": "Việc thu thập dữ liệu tự động có thể vi phạm điều khoản của Instagram. Hãy dùng cho hồ sơ của chính bạn và đừng quét quá thường xuyên."
+  },
+  "cookies": {
+    "text": "Nếu bạn đồng ý, chúng tôi dùng cookie Google Analytics để biết có bao nhiêu người truy cập trang web này và họ đọc những trang nào. Bản thân tiện ích không có công cụ phân tích nào.",
+    "accept": "Cho phép",
+    "decline": "Từ chối",
+    "settings": "Cài đặt cookie"
   }
 }

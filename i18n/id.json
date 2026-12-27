@@ -157,5 +157,11 @@
     "termsLink": "Ketentuan",
     "refundLink": "Kebijakan pengembalian dana",
     "tos": "Pengumpulan data otomatis bisa bertentangan dengan ketentuan Instagram. Gunakan untuk profilmu sendiri dan jangan memindai terlalu sering."
+  },
+  "cookies": {
+    "text": "Dengan izin Anda, kami memakai cookie Google Analytics untuk mengetahui berapa banyak orang yang mengunjungi situs ini dan halaman mana yang mereka baca. Ekstensinya sendiri tidak memiliki analitik.",
+    "accept": "Izinkan",
+    "decline": "Tolak",
+    "settings": "Pengaturan cookie"
   }
 }

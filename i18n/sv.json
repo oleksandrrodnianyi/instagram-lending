@@ -157,5 +157,11 @@
     "termsLink": "Villkor",
     "refundLink": "Återbetalningspolicy",
     "tos": "Automatisk datainsamling kan strida mot Instagrams villkor. Använd det för dina egna profiler och skanna inte för ofta."
+  },
+  "cookies": {
+    "text": "Med ditt samtycke använder vi cookies från Google Analytics för att se hur många som besöker webbplatsen och vilka sidor de läser. Själva tillägget innehåller inga analysverktyg.",
+    "accept": "Tillåt",
+    "decline": "Avböj",
+    "settings": "Cookie-inställningar"
   }
 }

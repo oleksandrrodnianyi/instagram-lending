@@ -157,5 +157,11 @@
     "termsLink": "Terma",
     "refundLink": "Dasar bayaran balik",
     "tos": "Pengumpulan data automatik mungkin bercanggah dengan terma Instagram. Gunakannya untuk profil anda sendiri dan jangan imbas terlalu kerap."
+  },
+  "cookies": {
+    "text": "Dengan kebenaran anda, kami menggunakan kuki Google Analytics untuk mengetahui jumlah pelawat laman ini dan halaman yang mereka baca. Sambungan itu sendiri tidak mempunyai analitis.",
+    "accept": "Benarkan",
+    "decline": "Tolak",
+    "settings": "Tetapan kuki"
   }
 }

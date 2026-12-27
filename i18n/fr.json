@@ -157,5 +157,11 @@
     "termsLink": "Conditions d’utilisation",
     "refundLink": "Politique de remboursement",
     "tos": "La collecte automatique de données peut aller à l'encontre des conditions d'Instagram. Utilisez l'outil pour vos propres profils et ne lancez pas d'analyses trop souvent."
+  },
+  "cookies": {
+    "text": "Avec votre accord, nous utilisons des cookies Google Analytics pour savoir combien de personnes visitent ce site et quelles pages elles lisent. L’extension elle-même ne contient aucun outil d’analyse.",
+    "accept": "Autoriser",
+    "decline": "Refuser",
+    "settings": "Paramètres des cookies"
   }
 }

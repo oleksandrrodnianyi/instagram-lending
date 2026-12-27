@@ -269,7 +269,7 @@ ${css}
 <footer>
   <div class="in">
     <p>${t.footer.disclaimer}</p>
-    <p><a href="${privacyUrl}">${t.footer.privacyLink}</a> · <a href="/terms">${t.footer.termsLink}</a> · <a href="/refund">${t.footer.refundLink}</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a></p>
+    <p><a href="${privacyUrl}">${t.footer.privacyLink}</a> · <a href="/terms">${t.footer.termsLink}</a> · <a href="/refund">${t.footer.refundLink}</a> · <a href="mailto:support@likesscanner.com">support@likesscanner.com</a> · <button class="cks" type="button">${t.cookies.settings}</button></p>
     <p>${t.footer.tos}</p>
     <p class="langs">${langFoot}</p>
   </div>
@@ -285,6 +285,7 @@ gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();g
 document.addEventListener('click',e=>{const d=document.querySelector('details.lang[open]');if(d&&!d.contains(e.target))d.open=false});
 }
 </script>
+<script src="/consent.js" data-text="${attr(t.cookies.text)}" data-accept="${attr(t.cookies.accept)}" data-decline="${attr(t.cookies.decline)}" data-settings="${attr(t.cookies.settings)}" data-privacy="${attr(t.footer.privacyLink)}"></script>
 </body>
 </html>
 `;
